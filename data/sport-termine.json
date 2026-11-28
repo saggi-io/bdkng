@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T19:40",
+ "stand": "2026-11-28T21:40",
  "quelle": "FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -883,6 +883,14 @@
    "away": "HSG Sulzbach/Leidersbach"
   },
   {
+   "date": "2026-11-28",
+   "time": "45:28",
+   "liga": "M-BL",
+   "team": "Männer",
+   "home": "HSG Stockstadt/Mainaschaff",
+   "away": "HSG Odenwald II"
+  },
+  {
    "date": "2026-12-04",
    "time": "20:00",
    "liga": "F-BL",
@@ -965,8 +973,8 @@
    "team": "Männer",
    "home": "HSG Odenwald",
    "away": "HSG Sulzbach/Leidersbach",
-   "hg": 5,
-   "ag": 5
+   "hg": 43,
+   "ag": 29
   },
   {
    "date": "2026-11-28",
@@ -974,8 +982,8 @@
    "team": "Männer",
    "home": "HSG Stockstadt/Mainaschaff",
    "away": "HSG Odenwald II",
-   "hg": 8,
-   "ag": 3
+   "hg": 45,
+   "ag": 28
   },
   {
    "date": "2026-11-21",
@@ -1049,7 +1057,7 @@
    "verein": "RV-TTC Fürstengrund",
    "home": "SG Sandbach VI",
    "away": "RV-TTC Fürstengrund III",
-   "erg": ""
+   "erg": "1:9"
   },
   {
    "date": "2026-11-28",
@@ -1058,7 +1066,7 @@
    "verein": "TSG Bad König",
    "home": "TSG Bad König 1863",
    "away": "RV-TTC Fürstengrund",
-   "erg": ""
+   "erg": "6:4"
   },
   {
    "date": "2026-12-01",
