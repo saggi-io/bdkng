@@ -16,14 +16,16 @@
     });
     if (leer) leer.hidden = treffer > 0;
   });
-  var z = document.querySelector('.sk-zoom'); if (!z) return;
-  z.addEventListener('click', function () {
-    var o = document.createElement('div'); o.className = 'sk-voll';
-    o.innerHTML = '<img src="' + z.querySelector('img').getAttribute('src') + '" alt="Speisekarte groß">';
-    var b = document.createElement('button'); b.type = 'button'; b.className = 'sk-voll-zu'; b.textContent = '✕ Schließen';
-    function zu() { o.remove(); b.remove(); document.documentElement.style.overflow = ''; }
-    b.addEventListener('click', zu);
-    document.addEventListener('keydown', function k(ev) { if (ev.key === 'Escape') { zu(); document.removeEventListener('keydown', k); } });
-    document.body.appendChild(o); document.body.appendChild(b); document.documentElement.style.overflow = 'hidden';
+  // Alle Bilder (Karten-Seiten, Flyer) zum Vergrößern antippbar
+  document.querySelectorAll('.sk-zoom').forEach(function (z) {
+    z.addEventListener('click', function () {
+      var o = document.createElement('div'); o.className = 'sk-voll';
+      o.innerHTML = '<img src="' + z.querySelector('img').getAttribute('src') + '" alt="Groß">';
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'sk-voll-zu'; b.textContent = '✕ Schließen';
+      function zu() { o.remove(); b.remove(); document.documentElement.style.overflow = ''; }
+      b.addEventListener('click', zu);
+      document.addEventListener('keydown', function k(ev) { if (ev.key === 'Escape') { zu(); document.removeEventListener('keydown', k); } });
+      document.body.appendChild(o); document.body.appendChild(b); document.documentElement.style.overflow = 'hidden';
+    });
   });
 })();

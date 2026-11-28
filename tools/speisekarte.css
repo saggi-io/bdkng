@@ -36,3 +36,4 @@
 .sk-voll-zu{position:fixed;top:12px;right:12px;z-index:101;background:#fff;color:#111;border:0;border-radius:999px;padding:10px 16px;font-weight:800;box-shadow:0 4px 14px rgba(0,0,0,.4)}
 .sk-bild .sk-sek{background:#141414;color:#fff;margin-top:10px}
 .sk-tag{margin:14px 0 4px;font-size:1.05rem;color:#b45309}.sk-mittag{border:2px solid #f59e0b}
+.sk-termin{padding:14px 0;border-top:1px solid #eee}.sk-termin:first-of-type{border-top:0}.sk-t-dat{margin:0;font-weight:800;color:#C2456B;font-size:15px}.sk-termin h3{margin:4px 0 6px}.sk-termin .sk-zoom{max-width:420px;margin-top:8px}.sk-folgt{background:#fff8ec}

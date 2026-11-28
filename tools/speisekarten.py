@@ -38,7 +38,7 @@ def kopf_fuss(titel, desc, url):
     kopf = re.sub(r'(<link rel="canonical" href=")[^"]*', lambda m: m.group(1) + url, kopf)
     kopf = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda m: m.group(1) + url, kopf)
     kopf = re.sub(r'<style>\.wi-karte[^<]*</style>', '', kopf)
-    kopf = kopf.replace(' aria-current="page"', '').replace('</head>', '<script src="/assets/bdkng-speisekarte.js?v=20261120a" defer></script><style>' + CSS + '</style></head>', 1)
+    kopf = kopf.replace(' aria-current="page"', '').replace('</head>', '<script src="/assets/bdkng-speisekarte.js?v=20261128a" defer></script><style>' + CSS + '</style></head>', 1)
     return kopf, fuss
 
 
@@ -77,6 +77,21 @@ def seite(slug, d):
     info = [x for x in [('🕘 ' + d['zeiten']) if d.get('zeiten') else '', ('🛵 ' + d['liefer']) if d.get('liefer') else '', ('🚫 ' + d['ruhetage']) if d.get('ruhetage') else ''] if x]
     if info: h.append('<ul class="sk-info">' + ''.join('<li>' + e(x) + '</li>' for x in info) + '</ul>')
     h.append('</section>')
+    # Termine & Aktionen der Wirtschaft (nur kommende), z. B. aus Flyern
+    heute_iso = datetime.date.today().isoformat()
+    kommend = [t for t in d.get('termine', []) if (t.get('bis') or t.get('datum', '')) >= heute_iso]
+    if kommend:
+        WTG = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So']
+        def dat(t):
+            x = datetime.date.fromisoformat(t['datum']); return WTG[x.weekday()] + ' ' + x.strftime('%d.%m.')
+        h.append('<section class="subpanel sk-gruppe sk-termine" id="termine"><h2>📅 Termine &amp; Aktionen</h2>')
+        for t in kommend:
+            h.append('<div class="sk-termin"><p class="sk-t-dat">' + e(dat(t)) + (' · ' + e(t['uhrzeit']) if t.get('uhrzeit') else '') + '</p><h3>' + e(t['titel']) + '</h3>'
+                     + ('<p>' + e(t['text']) + '</p>' if t.get('text') else '')
+                     + ('<button type="button" class="sk-zoom" aria-label="Flyer vergrößern"><img src="' + e(t['bild']) + '" alt="Flyer: ' + e(t['titel']) + '" loading="lazy"></button>' if t.get('bild') else '') + '</div>')
+        h.append('<p class="sk-hin"><a href="/termine.html">Alle Termine in Bad König →</a></p></section>')
+    if d.get('folgt'):
+        h.append('<section class="subpanel sk-gruppe sk-folgt"><h2>📋 Speisekarte folgt</h2><p>Die Speisekarte von ' + e(d['name']) + ' kommt in Kürze hierher – mit allen Gerichten und Preisen.</p></section>')
     m = d.get('mittagstisch')
     if mittag_gueltig(m):
         zeit = ('vom ' + de(m['gueltig_von']) + ' ' if m.get('gueltig_von') else '') + ('bis ' + de(m['gueltig_bis']) if m.get('gueltig_bis') else '')
@@ -157,7 +172,7 @@ def uebersicht(karten):
         h.append('<p>Gerade hat uns noch keine Wirtschaft einen aktuellen Mittagstisch geschickt.</p>')
     h.append('</section>')
     h.append('<section class="subpanel sk-gruppe"><h2>📋 Mit Speisekarte auf BDKNG</h2><div class="sk-kacheln">' + ''.join(
-        '<a class="sk-kachel" href="' + ziel(slug, d) + '"' + ext_attr(d) + '><span class="sk-k-em">' + d.get('emoji', '🍽️') + '</span><b>' + e(d['name']) + '</b><small>' + e(d.get('untertitel', '') + (' · Karte bei ' + d.get('extern_name', 'externer Seite') if d.get('extern') else '')) + '</small></a>' for slug, d in karten.items()) + '</div></section>')
+        '<a class="sk-kachel" href="' + ziel(slug, d) + '"' + ext_attr(d) + '><span class="sk-k-em">' + d.get('emoji', '🍽️') + '</span><b>' + e(d['name']) + '</b><small>' + e(d.get('untertitel', '') + (' · Karte bei ' + d.get('extern_name', 'externer Seite') if d.get('extern') else '') + (' · Speisekarte folgt' if d.get('folgt') else '')) + '</small></a>' for slug, d in karten.items()) + '</div></section>')
     for gm in re.finditer(r'<div class="wi-gruppe"><h3>(.*?)</h3><ul>(.*?)</ul></div>', g, re.S):
         items = re.findall(r'<li><a href="([^"]*)"[^>]*><b>(.*?)</b></a><span>(.*?)</span>', gm.group(2))
         if not items: continue

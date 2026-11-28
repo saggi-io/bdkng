@@ -1,0 +1,20 @@
+{
+ "name": "Ristorante Wandelhalle",
+ "untertitel": "Italienisch · apulische Küche",
+ "adresse": "Elisabethenstraße 7, 64732 Bad König",
+ "telefon": "01516 8593998",
+ "genuss_name": "Wandelhalle",
+ "emoji": "🍕",
+ "folgt": true,
+ "stand": "Stand 28.11.2026.",
+ "hinweis": "Termin laut Flyer des Ristorante Wandelhalle.",
+ "termine": [
+  {
+   "datum": "2026-12-04",
+   "uhrzeit": "",
+   "titel": "Fritto, forno e Peroni? – Ein Abend voller apulischer Genüsse",
+   "text": "Eine Kostprobe pugliesischer Panzerotto, Focaccia und Francesina (Pizza Focaccia) mit einem Peroni-Bier für 15,90 €. Tisch reservieren unter 01516 8593998.",
+   "bild": "/assets/termine/wandelhalle-2026-12-04.jpg"
+  }
+ ]
+}

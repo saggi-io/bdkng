@@ -190,6 +190,12 @@
    "url": "https://www.google.com/maps/search/Gastst%C3%A4tte+Biergarten+Bad+K%C3%B6nig"
   },
   {
+   "titel": "Speisekarte Café ENDLICH (Gerichte, Preise, Öffnungszeiten)",
+   "text": "Café ENDLICH, Schulstraße 3, 64732 Bad König. Termin laut Flyer des Café ENDLICH. Stand 28.11.2026.",
+   "url": "https://bdkng.de/speisekarte-cafe-endlich.html",
+   "fest": true
+  },
+  {
    "titel": "Speisekarte Pizzeria Da Persio (Gerichte, Preise, Öffnungszeiten)",
    "text": "Pizzeria Da Persio, Bahnhofsplatz 2, 64732 Bad König, Telefon 06063 5031625. Stand 22.11.2026 – Angaben ohne Gewähr. Komplette Speisekarte online bei da-persio.com: https://da-persio.com/.",
    "url": "https://bdkng.de/speisekarte-da-persio.html",
@@ -229,6 +235,12 @@
    "titel": "Speisekarte Pizzeria Wacht am Rhein (Gerichte, Preise, Öffnungszeiten)",
    "text": "Pizzeria Wacht am Rhein, Bahnhofstraße 8, 64732 Bad König. Eine kleine Auswahl: Pizza Parma (Parmaschinken, Mozzarella, Rucola, Parmesan): 8,90 €; Pizza Texas (Speck, Mais, Bolognese, BBQ-Sauce): 8,50 €; Spaghetti Carbonara: 10,50 €; Jägerschnitzel: 12,90 €; Butter Chicken (mit Reis): 13,90 €. Auswahl von der Website der Wacht am Rhein, Stand 22.11.2026 – Preise ohne Gewähr. Komplette Speisekarte online bei Lieferando: https://www.lieferando.de/speisekarte/wacht-am-rhein-bad-knig.",
    "url": "https://bdkng.de/speisekarte-wacht-am-rhein.html",
+   "fest": true
+  },
+  {
+   "titel": "Speisekarte Ristorante Wandelhalle (Gerichte, Preise, Öffnungszeiten)",
+   "text": "Ristorante Wandelhalle, Elisabethenstraße 7, 64732 Bad König, Telefon 01516 8593998. Termin laut Flyer des Ristorante Wandelhalle. Stand 28.11.2026.",
+   "url": "https://bdkng.de/speisekarte-wandelhalle.html",
    "fest": true
   }
  ]

@@ -2,6 +2,16 @@
  "stand": "2026-11-28",
  "karten": [
   {
+   "slug": "cafe-endlich",
+   "name": "Café ENDLICH",
+   "url": "/speisekarte-cafe-endlich.html",
+   "extern": false,
+   "emoji": "☕",
+   "telefon": "",
+   "mittagstisch": null,
+   "stand": "Stand 28.11.2026."
+  },
+  {
    "slug": "da-persio",
    "name": "Pizzeria Da Persio",
    "url": "/speisekarte-da-persio.html",
@@ -70,6 +80,16 @@
    "telefon": "",
    "mittagstisch": null,
    "stand": "Auswahl von der Website der Wacht am Rhein, Stand 22.11.2026 – Preise ohne Gewähr."
+  },
+  {
+   "slug": "wandelhalle",
+   "name": "Ristorante Wandelhalle",
+   "url": "/speisekarte-wandelhalle.html",
+   "extern": false,
+   "emoji": "🍕",
+   "telefon": "01516 8593998",
+   "mittagstisch": null,
+   "stand": "Stand 28.11.2026."
   }
  ]
 }

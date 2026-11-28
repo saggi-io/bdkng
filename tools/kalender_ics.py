@@ -63,7 +63,8 @@ def ganztags(d, bis=None):
 
 
 def zeitlich(d, t, stunden=2):
-    start = datetime.fromisoformat(d + 'T' + t)
+    try: start = datetime.fromisoformat(d + 'T' + t)
+    except ValueError: return ganztags(d)  # unplausible Uhrzeit (z. B. Ergebnis statt Zeit)
     ende = start + timedelta(hours=stunden)
     return ['DTSTART;TZID=Europe/Berlin:' + dt_lokal(d, t), 'DTEND;TZID=Europe/Berlin:' + ende.strftime('%Y%m%dT%H%M00')]
 

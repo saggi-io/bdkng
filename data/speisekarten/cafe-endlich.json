@@ -1,0 +1,20 @@
+{
+ "name": "Café ENDLICH",
+ "untertitel": "Café · Schulstraße 3",
+ "adresse": "Schulstraße 3, 64732 Bad König",
+ "telefon": "",
+ "genuss_name": "ENDLICH",
+ "emoji": "☕",
+ "folgt": true,
+ "stand": "Stand 28.11.2026.",
+ "hinweis": "Termin laut Flyer des Café ENDLICH.",
+ "termine": [
+  {
+   "datum": "2026-12-05",
+   "uhrzeit": "17–21 Uhr",
+   "titel": "Büdchenzauber am Café ENDLICH – Endlich Advent",
+   "text": "Glühwein, Schmalzbrote, heiße Würstchen und Brezeln.",
+   "bild": "/assets/termine/cafe-endlich-2026-12-05.jpg"
+  }
+ ]
+}
