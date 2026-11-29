@@ -162,6 +162,7 @@ def uebersicht(karten):
     kopf, fuss = kopf_fuss(titel, desc, url)
     g = (R / 'genuss.html').read_text()
     nach_name = {e(d.get('genuss_name') or d['name']): (slug, d) for slug, d in karten.items()}
+    nach_name.update({html.escape(str(d.get('genuss_name') or d['name']), quote=False): (slug, d) for slug, d in karten.items()})  # Apostroph unescaped
     h = ['<main class="wrap subpage sk"><p class="eyebrow"><a href="/genuss.html">Genuss &amp; Gewerbe</a> / Speisekarten</p>',
          '<section class="sk-hero"><p class="sk-kicker">🍽️ Essen gehen in Bad König</p><h1>Speisekarten in Bad König</h1><p class="sk-sub">Was gibt’s wo – mit Preisen, Mittagstisch und Öffnungszeiten. Tippe auf einen Gastronomiebetrieb.</p></section>']
     mittag = [(slug, d) for slug, d in karten.items() if mittag_gueltig(d.get('mittagstisch'))]
