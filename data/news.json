@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-11-29-wetter",
+    "checked": "2026-11-29",
+    "zeit": "19:00",
+    "valid_until": "2026-12-02",
+    "categories": [
+      "wetter"
+    ],
+    "title": "WETTER · Die nächsten 3 Tage",
+    "paragraphs": [
+      "Montag, 30.11.: bedeckt, 0 bis 3 °C  Dienstag, 01.12.: bedeckt, 1 bis 3 °C  Mittwoch, 02.12.: bedeckt, 1 bis 4 °C",
+      "Amtliche WARNUNG vor MARKANTER GLÄTTE (So 18:00 bis Mo 06:00 Uhr)  Amtliche WARNUNG vor FROST (So 16:00 bis Mo 08:00 Uhr)"
+    ],
+    "source": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "2026-11-29-sport",
     "checked": "2026-11-29",
     "zeit": "18:31",
