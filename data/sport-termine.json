@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T21:40",
+ "stand": "2026-11-29T06:00",
  "quelle": "FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -851,46 +851,6 @@
  ],
  "handball": [
   {
-   "date": "2026-11-28",
-   "time": "15:30",
-   "liga": "F-BL",
-   "team": "Frauen",
-   "home": "HSG Odenwald II",
-   "away": "HSG Sulzbach/Leidersbach II"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "17:30",
-   "liga": "M-BK-2",
-   "team": "Männer",
-   "home": "HSG Stockstadt/Mainaschaff II",
-   "away": "HSG Odenwald III"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "17:30",
-   "liga": "F-BOL",
-   "team": "Frauen",
-   "home": "HSG Odenwald",
-   "away": "HSG Sulzbach/Leidersbach"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "19:30",
-   "liga": "M-BOL",
-   "team": "Männer",
-   "home": "HSG Odenwald",
-   "away": "HSG Sulzbach/Leidersbach"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "45:28",
-   "liga": "M-BL",
-   "team": "Männer",
-   "home": "HSG Stockstadt/Mainaschaff",
-   "away": "HSG Odenwald II"
-  },
-  {
    "date": "2026-12-04",
    "time": "20:00",
    "liga": "F-BL",
@@ -1015,22 +975,13 @@
  ],
  "tischtennis": [
   {
-   "date": "2026-11-20",
-   "time": "20:00",
-   "liga": "E3KK",
-   "verein": "TTC Kimbach",
-   "home": "SV Ober-Kainsbach IV",
-   "away": "TTC Kimbach V",
-   "erg": "4:6"
-  },
-  {
-   "date": "2026-11-20",
+   "date": "2026-11-26",
    "time": "20:00",
    "liga": "E2KK",
    "verein": "TTC Kimbach",
-   "home": "TV 1924 Gammelsbach II",
-   "away": "TTC Kimbach III",
-   "erg": "7:3"
+   "home": "KSG Hetschbach",
+   "away": "TTC Kimbach II",
+   "erg": "6:4"
   },
   {
    "date": "2026-11-26",
@@ -1040,15 +991,6 @@
    "home": "TTC Kimbach IV",
    "away": "SV 1908 Falken-Gesäß III",
    "erg": "5:5"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "20:00",
-   "liga": "E2KK",
-   "verein": "TTC Kimbach",
-   "home": "KSG Hetschbach",
-   "away": "TTC Kimbach II",
-   "erg": "6:4"
   },
   {
    "date": "2026-11-28",
@@ -1170,19 +1112,19 @@
   {
    "date": "2026-12-10",
    "time": "20:00",
-   "liga": "E2KK",
+   "liga": "E3KK",
    "verein": "TTC Kimbach",
-   "home": "TV 07 Stockheim V",
-   "away": "TTC Kimbach III",
+   "home": "TTC Kimbach IV",
+   "away": "TV 07 Stockheim VI",
    "erg": ""
   },
   {
    "date": "2026-12-10",
    "time": "20:00",
-   "liga": "E3KK",
+   "liga": "E2KK",
    "verein": "TTC Kimbach",
-   "home": "TTC Kimbach IV",
-   "away": "TV 07 Stockheim VI",
+   "home": "TV 07 Stockheim V",
+   "away": "TTC Kimbach III",
    "erg": ""
   },
   {
