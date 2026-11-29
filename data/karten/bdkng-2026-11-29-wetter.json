@@ -1,0 +1,29 @@
+{
+ "rubrik": "wetter",
+ "titel": "Achtung: Warnung vor Markanter Glätte",
+ "ueber": "So. 29.11. · 19:00 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Montag, 30.11.: bedeckt, 0 bis 3 °C",
+   "e": "☁️"
+  },
+  {
+   "t": "Dienstag, 01.12.: bedeckt, 1 bis 3 °C",
+   "e": "☁️"
+  },
+  {
+   "t": "Mittwoch, 02.12.: bedeckt, 1 bis 4 °C",
+   "e": "☁️"
+  },
+  {
+   "t": "Amtliche WARNUNG vor MARKANTER GLÄTTE (So 18:00 bis Mo 06:00 Uhr)",
+   "e": "⚠️"
+  },
+  {
+   "t": "Amtliche WARNUNG vor FROST (So 16:00 bis Mo 08:00 Uhr)",
+   "e": "⚠️"
+  }
+ ],
+ "quelle": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev"
+}
