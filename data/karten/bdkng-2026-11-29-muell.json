@@ -1,0 +1,41 @@
+{
+ "rubrik": "muell",
+ "titel": "Welche Tonne ist diese Woche dran?",
+ "ueber": "So. 29.11. · 19:05 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Biotonne – Dienstag, 01.12.",
+   "e": "🟤"
+  },
+  {
+   "t": "überall (Kernstadt und alle Ortsteile)",
+   "e": "📍"
+  },
+  {
+   "t": "Gelbe Säcke – Mittwoch, 02.12.",
+   "e": "🟡"
+  },
+  {
+   "t": "nur in: Kernstadt, Kimbach",
+   "e": "📍"
+  },
+  {
+   "t": "Danach: Nächste Woche (07.12.–13.12.)",
+   "e": "📆"
+  },
+  {
+   "t": "Restmüll – Dienstag, 08.12.",
+   "e": "⚫"
+  },
+  {
+   "t": "nur in: Kernstadt, Kimbach, Momart, Zell",
+   "e": "📍"
+  },
+  {
+   "t": "Papier – Mittwoch, 09.12.",
+   "e": "🔵"
+  }
+ ],
+ "quelle": "BDKNG"
+}
