@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-11-29-news-211292130",
+    "checked": "2026-11-29",
+    "zeit": "21:31",
+    "valid_until": "2026-12-06",
+    "categories": [
+      "sport"
+    ],
+    "title": "Handball: Die Ergebnisse vom Wochenende",
+    "paragraphs": [
+      "Handball\n• Sa 28.11. · Frauen II: HSG Odenwald II – HSG Sulzbach/Leidersbach II 38:31\n• Sa 28.11. · Frauen: HSG Odenwald – HSG Sulzbach/Leidersbach 24:35\n• Sa 28.11. · Männer III: HSG Stockstadt/Mainaschaff II – HSG Odenwald III 32:30\n• Sa 28.11. · Männer: HSG Odenwald – HSG Sulzbach/Leidersbach 43:29\n• Sa 28.11. · Männer II: HSG Stockstadt/Mainaschaff – HSG Odenwald II 45:28"
+    ],
+    "source": "nuLiga Handball (HHV)",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "2026-11-29-muell",
     "checked": "2026-11-29",
     "zeit": "19:05",
