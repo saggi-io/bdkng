@@ -1,0 +1,33 @@
+{
+ "rubrik": "sport",
+ "titel": "Fußball: Ergebnisse vom Wochenende",
+ "ueber": "So. 29.11. · 18:31 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "So 29.11. · SG 1a: FSV Erbach – SG Bad König/Zell 6:1",
+   "e": "⚽"
+  },
+  {
+   "t": "Nächste Fußballspiele",
+   "e": "📅"
+  },
+  {
+   "t": "So 06.12., 14:00 Uhr: SG Bad König/Zell – VfL Michelstadt",
+   "e": "⚽"
+  },
+  {
+   "t": "Do 18.02., 19:30 Uhr: FC Finkenbachtal II – SpVgg Kinzigtal II",
+   "e": "⚽"
+  },
+  {
+   "t": "So 21.02., 14:30 Uhr: GSV Breitenbrunn – SG Bad König/Zell",
+   "e": "⚽"
+  },
+  {
+   "t": "So 21.02., 14:30 Uhr: SpVgg Kinzigtal – TSV Bullau",
+   "e": "⚽"
+  }
+ ],
+ "quelle": "FuPa"
+}
