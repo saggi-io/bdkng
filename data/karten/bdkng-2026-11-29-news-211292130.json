@@ -1,0 +1,29 @@
+{
+ "rubrik": "sport",
+ "titel": "Handball: Ergebnisse vom Wochenende",
+ "ueber": "So. 29.11. · 21:31 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Sa 28.11. · Frauen II: HSG Odenwald II – HSG Sulzbach/Leidersbach II 38:31",
+   "e": "🤾"
+  },
+  {
+   "t": "Sa 28.11. · Frauen: HSG Odenwald – HSG Sulzbach/Leidersbach 24:35",
+   "e": "🤾"
+  },
+  {
+   "t": "Sa 28.11. · Männer III: HSG Stockstadt/Mainaschaff II – HSG Odenwald III 32:30",
+   "e": "🤾"
+  },
+  {
+   "t": "Sa 28.11. · Männer: HSG Odenwald – HSG Sulzbach/Leidersbach 43:29",
+   "e": "🤾"
+  },
+  {
+   "t": "Sa 28.11. · Männer II: HSG Stockstadt/Mainaschaff – HSG Odenwald II 45:28",
+   "e": "🤾"
+  }
+ ],
+ "quelle": "nuLiga Handball (HHV)"
+}
