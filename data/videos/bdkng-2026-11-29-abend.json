@@ -1,0 +1,47 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "So. 29.11. · 19:30 Uhr",
+ "quelle": "FuPa, Echo Online",
+ "zeilen": [
+  {
+   "t": "Fußball: Die Ergebnisse vom Wochenende",
+   "r": "sport",
+   "k": "Sport"
+  },
+  {
+   "t": "Neue Odenwald-Sauna: Bad Königer Therme erweitert ihr Angebot",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  }
+ ],
+ "morgen_ueber": "Mo. 30.11.",
+ "morgen": [
+  [
+   "☁️",
+   "Wetter",
+   "Bedeckt, 0 bis 2 °C"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,67 € (Reichelsheim), Diesel ab 1,96 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
