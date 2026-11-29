@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-11-29-sport",
+    "checked": "2026-11-29",
+    "zeit": "18:31",
+    "valid_until": "2026-12-06",
+    "categories": [
+      "sport"
+    ],
+    "title": "Fußball: Die Ergebnisse vom Wochenende",
+    "paragraphs": [
+      "Fußball\n• So 29.11. · SG 1a: FSV Erbach – SG Bad König/Zell 6:1",
+      "Nächste Fußballspiele\n• So 06.12., 14:00 Uhr: SG Bad König/Zell – VfL Michelstadt\n• Do 18.02., 19:30 Uhr: FC Finkenbachtal II – SpVgg Kinzigtal II\n• So 21.02., 14:30 Uhr: GSV Breitenbrunn – SG Bad König/Zell\n• So 21.02., 14:30 Uhr: SpVgg Kinzigtal – TSV Bullau"
+    ],
+    "source": "FuPa",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "medien-2026-11-29-946917206",
     "checked": "2026-11-29",
     "valid_until": "2026-12-09",
