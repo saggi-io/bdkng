@@ -276,17 +276,17 @@
     var h = '<div class="bs-hit"><h3>🍽️ Speisekarten in Bad König</h3>';
     if (M.length) h += '<p><strong>🍲 Mittagstisch:</strong> ' + M.map(function (k) { return '<a href="' + esc(k.url) + '#mittag">' + esc(k.name) + '</a>'; }).join(', ') + '</p>';
     h += '<p>' + L.map(function (k) { return '<a class="bs-kaffee-btn bs-link-btn" href="' + esc(k.url) + '">' + esc(k.emoji || '🍽️') + ' ' + esc(k.name) + '</a>'; }).join(' ') + '</p>';
-    return h + '<p><a class="bs-kaffee-btn bs-link-btn" href="/speisekarten.html">Alle Wirtschaften &amp; Speisekarten</a></p><p><small>Frag auch einfach: „Was kostet ein Dürüm?“ oder „Wo gibt es Mittagstisch?“</small></p></div>';
+    return h + '<p><a class="bs-kaffee-btn bs-link-btn" href="/speisekarten.html">Alle Gastronomiebetriebe &amp; Speisekarten</a></p><p><small>Frag auch einfach: „Was kostet ein Dürüm?“ oder „Wo gibt es Mittagstisch?“</small></p></div>';
   }
-  // Mittagstisch: aktuelle Wochen-/Tageskarten aller Wirtschaften (kommen per Mail an info@bdkng.de)
+  // Mittagstisch: aktuelle Wochen-/Tageskarten aller Gastronomiebetriebe (kommen per Mail an info@bdkng.de)
   function mittagAntwort(q) {
     if (!/mittagstisch|mittagessen|mittagsangebot|mittagskarte|wochenkarte|tagesessen|tagesgericht|was gibt.{0,20}mittag/i.test(q)) return null;
     var L = (data.karten || []).filter(function (k) { return k.mittagstisch; });
-    if (!L.length) return '<div class="bs-hit"><h3>🍲 Mittagstisch in Bad König</h3><p>Gerade hat uns noch keine Wirtschaft einen aktuellen Mittagstisch geschickt. Alle Wirtschaften mit Link findest du unter Genuss.</p><p><a class="bs-kaffee-btn bs-link-btn" href="/genuss.html#wirtschaften">🍽️ Wirtschaften in Bad König</a></p></div>';
+    if (!L.length) return '<div class="bs-hit"><h3>🍲 Mittagstisch in Bad König</h3><p>Gerade hat uns noch kein Gastronomiebetrieb einen aktuellen Mittagstisch geschickt. Die ganze Gastronomie mit Link findest du unter Genuss.</p><p><a class="bs-kaffee-btn bs-link-btn" href="/genuss.html#wirtschaften">🍽️ Gastronomie in Bad König</a></p></div>';
     return L.map(function (k) {
       var m = k.mittagstisch, tage = (m.tage || []).map(function (t) { return '<li><strong>' + esc(t.tag || '') + ':</strong> ' + (t.gerichte || []).map(function (g) { return esc(g[1] || '') + (g[3] ? ' (' + esc(g[3]) + ' €)' : ''); }).join(', ') + '</li>'; }).join('');
       return '<div class="bs-hit"><h3>' + esc(k.emoji || '🍲') + ' ' + esc(m.titel || 'Mittagstisch') + ' – ' + esc(k.name) + '</h3>' + (tage ? '<ul>' + tage + '</ul>' : '') + (m.text ? '<p>' + esc(m.text) + '</p>' : '') + '<p><a class="bs-kaffee-btn bs-link-btn" href="' + esc(k.url) + '#mittag">Ganze Karte</a>' + (k.telefon ? ' <a class="bs-kaffee-btn bs-link-btn" href="tel:' + esc(k.telefon.replace(/[^\d+]/g, '')) + '">📞 ' + esc(k.telefon) + '</a>' : '') + '</p></div>';
-    }).join('') + '<p class="bs-src">Quelle: die Wirtschaften selbst (per Mail an BDKNG) · Angaben ohne Gewähr</p>';
+    }).join('') + '<p class="bs-src">Quelle: die Gastronomiebetriebe selbst (per Mail an BDKNG) · Angaben ohne Gewähr</p>';
   }
   function karteAntwort(q) {
     var k = data.karte; if (!k) return null;

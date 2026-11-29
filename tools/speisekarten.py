@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Speisekarten aller Wirtschaften rendern (idempotent).
+"""Speisekarten aller Gastronomiebetriebe rendern (idempotent).
 
 Quelle: data/speisekarten/<slug>.json  (kommt per Mail über n8n oder von Hand)
 Erzeugt:
-  speisekarte-<slug>.html          eigene Seite je Wirtschaft (Karte, Mittagstisch, Bilder/PDF)
+  speisekarte-<slug>.html          eigene Seite je Gastronomiebetrieb (Karte, Mittagstisch, Bilder/PDF)
   data/speisekarten/index.json     Kurzliste für die KI-Suche (Mittagstisch, Links)
   data/speisekarte-kebab.json      Kopie für die bestehenden Such-Buttons
   genuss.html                      Knopf „Speisekarte ansehen“ beim passenden Eintrag
-  data/wissen-badkoenig.json       je Wirtschaft ein Eintrag „Speisekarte …“ (KI-Wissen)
+  data/wissen-badkoenig.json       je Gastronomiebetrieb ein Eintrag „Speisekarte …“ (KI-Wissen)
 """
 import json, re, html, datetime
 from pathlib import Path
@@ -77,7 +77,7 @@ def seite(slug, d):
     info = [x for x in [('🕘 ' + d['zeiten']) if d.get('zeiten') else '', ('🛵 ' + d['liefer']) if d.get('liefer') else '', ('🚫 ' + d['ruhetage']) if d.get('ruhetage') else ''] if x]
     if info: h.append('<ul class="sk-info">' + ''.join('<li>' + e(x) + '</li>' for x in info) + '</ul>')
     h.append('</section>')
-    # Termine & Aktionen der Wirtschaft (nur kommende), z. B. aus Flyern
+    # Termine & Aktionen des Betriebs (nur kommende), z. B. aus Flyern
     heute_iso = datetime.date.today().isoformat()
     kommend = [t for t in d.get('termine', []) if (t.get('bis') or t.get('datum', '')) >= heute_iso]
     if kommend:
@@ -155,7 +155,7 @@ def ext_attr(d):
 
 
 def uebersicht(karten):
-    """speisekarten.html: alle Wirtschaften (aus genuss.html), Speisekarten und Mittagstische auf einen Blick."""
+    """speisekarten.html: alle Gastronomiebetriebe (aus genuss.html), Speisekarten und Mittagstische auf einen Blick."""
     url = 'https://bdkng.de/speisekarten.html'
     titel = 'Speisekarten in Bad König – Restaurants, Mittagstisch & Preise | BDKNG'
     desc = 'Alle Speisekarten in Bad König auf einen Blick: Restaurants, Döner, Pizza, Cafés und Biergärten mit Preisen, Mittagstisch und Öffnungszeiten – kostenlos auf BDKNG.'
@@ -163,13 +163,13 @@ def uebersicht(karten):
     g = (R / 'genuss.html').read_text()
     nach_name = {e(d.get('genuss_name') or d['name']): (slug, d) for slug, d in karten.items()}
     h = ['<main class="wrap subpage sk"><p class="eyebrow"><a href="/genuss.html">Genuss &amp; Gewerbe</a> / Speisekarten</p>',
-         '<section class="sk-hero"><p class="sk-kicker">🍽️ Essen gehen in Bad König</p><h1>Speisekarten in Bad König</h1><p class="sk-sub">Was gibt’s wo – mit Preisen, Mittagstisch und Öffnungszeiten. Tippe auf eine Wirtschaft.</p></section>']
+         '<section class="sk-hero"><p class="sk-kicker">🍽️ Essen gehen in Bad König</p><h1>Speisekarten in Bad König</h1><p class="sk-sub">Was gibt’s wo – mit Preisen, Mittagstisch und Öffnungszeiten. Tippe auf einen Gastronomiebetrieb.</p></section>']
     mittag = [(slug, d) for slug, d in karten.items() if mittag_gueltig(d.get('mittagstisch'))]
     h.append('<section class="subpanel sk-gruppe sk-mittag" id="mittag"><h2>🍲 Mittagstisch diese Woche</h2>')
     if mittag:
         h.append('<ul class="sk-liste">' + ''.join('<li><span class="sk-nr">' + d.get('emoji', '🍲') + '</span><div class="sk-t"><b><a href="' + ziel(slug, d) + ('' if d.get('extern') else '#mittag') + '"' + ext_attr(d) + '>' + e(d['name']) + '</a></b><span>' + e((d['mittagstisch'].get('titel') or 'Mittagstisch') + (' · bis ' + de(d['mittagstisch']['gueltig_bis']) if d['mittagstisch'].get('gueltig_bis') else '')) + '</span></div><div class="sk-pr"></div></li>' for slug, d in mittag) + '</ul>')
     else:
-        h.append('<p>Gerade hat uns noch keine Wirtschaft einen aktuellen Mittagstisch geschickt.</p>')
+        h.append('<p>Gerade hat uns noch kein Gastronomiebetrieb einen aktuellen Mittagstisch geschickt.</p>')
     h.append('</section>')
     h.append('<section class="subpanel sk-gruppe"><h2>📋 Mit Speisekarte auf BDKNG</h2><div class="sk-kacheln">' + ''.join(
         '<a class="sk-kachel" href="' + ziel(slug, d) + '"' + ext_attr(d) + '><span class="sk-k-em">' + d.get('emoji', '🍽️') + '</span><b>' + e(d['name']) + '</b><small>' + e(d.get('untertitel', '') + (' · Karte bei ' + d.get('extern_name', 'externer Seite') if d.get('extern') else '') + (' · Speisekarte folgt' if d.get('folgt') else '')) + '</small></a>' for slug, d in karten.items()) + '</div></section>')
@@ -182,7 +182,7 @@ def uebersicht(karten):
             knopf = ('<a class="wi-karte" href="' + ziel(k[0], k[1]) + '"' + ext_attr(k[1]) + '>' + k[1].get('emoji', '🍽️') + ' Speisekarte' + '</a>') if k else '<small class="sk-fehlt">Karte folgt</small>'
             h.append('<li><span class="sk-nr">' + (k[1].get('emoji', '🍽️') if k else '📍') + '</span><div class="sk-t"><b><a href="' + (ziel(k[0], k[1]) if k else href) + '"' + ('' if k else ' target="_blank" rel="noopener"') + '>' + nm + '</a></b><span>' + info + '</span></div><div class="sk-pr">' + knopf + '</div></li>')
         h.append('</ul></section>')
-    h.append('<p class="editorial-note">Du betreibst eine Wirtschaft in Bad König? Schick deine Speisekarte oder deinen Mittagstisch als JPG oder PDF an <a href="mailto:info@bdkng.de">info@bdkng.de</a> – kurz darauf ist sie hier online und die BDKNG KI kennt sie. Kostenlos. Angaben ohne Gewähr.</p></main>')
+    h.append('<p class="editorial-note">Du betreibst eine Gastronomie in Bad König? Schick deine Speisekarte oder deinen Mittagstisch als JPG oder PDF an <a href="mailto:info@bdkng.de">info@bdkng.de</a> – kurz darauf ist sie hier online und die BDKNG KI kennt sie. Kostenlos. Angaben ohne Gewähr.</p></main>')
     kopf = kopf.replace('</head>', '<style>.sk-kacheln{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}.sk-kachel{display:flex;flex-direction:column;gap:2px;padding:14px;border-radius:16px;background:#141414;color:#fff!important;text-decoration:none}.sk-kachel:hover{background:#2a1d10}.sk-k-em{font-size:1.8rem}.sk-kachel small{color:#d4d4d4}.sk-fehlt{color:#999}.wi-karte{display:inline-block;background:#141414;color:#fff!important;border-radius:999px;padding:6px 12px;font-weight:700;font-size:.85rem;text-decoration:none;white-space:nowrap}</style></head>', 1)
     (R / 'speisekarten.html').write_text(kopf + ''.join(h) + fuss)
 
