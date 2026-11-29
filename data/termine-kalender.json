@@ -1,19 +1,10 @@
 {
- "stand": "2026-11-28T05:30",
- "von": "2026-11-28",
- "bis": "2027-03-28",
+ "stand": "2026-11-29T05:30",
+ "von": "2026-11-29",
+ "bis": "2027-03-29",
  "quelle": "Stadt Bad König, Veranstaltungskalender; Freilichtbühne Bad König (freilichtbuehne-bad-koenig.de)",
  "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/",
  "termine": [
-  {
-   "datum": "2026-11-28",
-   "bis": "",
-   "uhrzeit": "16:30",
-   "titel": "Weihnachtsmarkt Kimbach",
-   "ort": "Am und im Gemeinschaftshaus",
-   "veranstalter": "",
-   "info": "mit Kinderbelustigung und Weihnachtsmannsuche"
-  },
   {
    "datum": "2026-11-28",
    "bis": "2026-11-29",
@@ -22,15 +13,6 @@
    "ort": "",
    "veranstalter": "",
    "info": "Samstag, 28.11.2026 von 17.00 Uhr - 22.00 Uhr Sonntag: 29.11.2026 von 16.00 Uhr - 20.00 Uhr An beiden Tagen ca. 19.30 Uhr: Der Dampfsonderzug fährt am Weihnachtsmarkt vorbei"
-  },
-  {
-   "datum": "2026-11-28",
-   "bis": "",
-   "uhrzeit": "18:00",
-   "titel": "Offenes Singen der NaturFreunde Bad König",
-   "ort": "Alte Schule Bad König, Schulstraße 7",
-   "veranstalter": "NaturFreunde Bad König",
-   "info": "Anmeldung unter: 06062/5208; www.naturfreunde-bad-koenig.de"
   },
   {
    "datum": "2026-11-29",
