@@ -1,5 +1,20 @@
 [
   {
+    "id": "medien-2026-11-29-946917206",
+    "checked": "2026-11-29",
+    "valid_until": "2026-12-09",
+    "categories": [
+      "aktuell"
+    ],
+    "title": "Neue Odenwald-Sauna: Bad Königer Therme erweitert ihr Angebot",
+    "paragraphs": [
+      "Nach Umbau hat der Wellnessbereich der Odenwald Therme in Bad König mehr zu bieten: So sieht die Saunalandschaft jetzt aus."
+    ],
+    "source": "Echo Online",
+    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/walderlebnis-in-neuer-saunalandschaft-der-bad-koeniger-therme-7035241",
+    "zeit": "17:00"
+  },
+  {
     "id": "2026-11-28-wetter",
     "checked": "2026-11-28",
     "zeit": "19:00",
