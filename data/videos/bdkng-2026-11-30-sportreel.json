@@ -1,0 +1,57 @@
+{
+ "typ": "sport",
+ "titel": "Die Ergebnisse",
+ "ueber": "Wochenende 27.–29.11.",
+ "quelle": "FuPa, nuLiga Handball, click-TT",
+ "kopfzeile": "Sport-Wochenende in Bad König",
+ "hook": "FSV Erbach – SG Bad König/Zell 6:1",
+ "hook_label": "Fußball · SG 1a",
+ "unten": "+ 8 weitere Ergebnisse",
+ "zeilen": [
+  {
+   "t": "FSV Erbach – SG Bad König/Zell 6:1",
+   "r": "sport",
+   "k": "Fußball · SG 1a · So"
+  },
+  {
+   "t": "HSG Odenwald II – HSG Sulzbach/Leidersbach II 38:31",
+   "r": "sport",
+   "k": "Handball · Frauen II · Sa"
+  },
+  {
+   "t": "HSG Odenwald – HSG Sulzbach/Leidersbach 24:35",
+   "r": "sport",
+   "k": "Handball · Frauen · Sa"
+  },
+  {
+   "t": "HSG Stockstadt/Mainaschaff II – HSG Odenwald III 32:30",
+   "r": "sport",
+   "k": "Handball · Männer III · Sa"
+  },
+  {
+   "t": "HSG Stockstadt/Mainaschaff – HSG Odenwald II 45:28",
+   "r": "sport",
+   "k": "Handball · Männer II · Sa"
+  },
+  {
+   "t": "TSG Bad König 1863 – RV-TTC Fürstengrund 6:4",
+   "r": "sport",
+   "k": "Tischtennis · EKL · Sa"
+  },
+  {
+   "t": "KSG Hetschbach – TTC Kimbach II 6:4",
+   "r": "sport",
+   "k": "Tischtennis · E2KK · Do"
+  },
+  {
+   "t": "TTC Kimbach IV – SV 1908 Falken-Gesäß III 5:5",
+   "r": "sport",
+   "k": "Tischtennis · E3KK · Do"
+  },
+  {
+   "t": "SG Sandbach VI – RV-TTC Fürstengrund III 1:9",
+   "r": "sport",
+   "k": "Tischtennis · E3KK · Sa"
+  }
+ ]
+}
