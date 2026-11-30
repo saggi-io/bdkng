@@ -1,0 +1,25 @@
+{
+ "rubrik": "wetter",
+ "titel": "Achtung: Warnung vor Frost",
+ "ueber": "Mo. 30.11. · 19:00 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Dienstag, 01.12.: bedeckt, 1 bis 3 °C",
+   "e": "☁️"
+  },
+  {
+   "t": "Mittwoch, 02.12.: bedeckt, 0 bis 3 °C. Frost möglich",
+   "e": "☁️"
+  },
+  {
+   "t": "Donnerstag, 03.12.: bedeckt, 1 bis 4 °C",
+   "e": "☁️"
+  },
+  {
+   "t": "Amtliche WARNUNG vor FROST (Mo 20:00 bis Di 10:00 Uhr)",
+   "e": "⚠️"
+  }
+ ],
+ "quelle": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev"
+}
