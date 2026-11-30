@@ -84,22 +84,6 @@
     "zeit": "17:00"
   },
   {
-    "id": "2026-11-28-wetter",
-    "checked": "2026-11-28",
-    "zeit": "19:00",
-    "valid_until": "2026-12-01",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Sonntag, 29.11.: bedeckt, -2 bis 1 °C. Frost möglich  Montag, 30.11.: bedeckt, 0 bis 3 °C  Dienstag, 01.12.: bedeckt, 0 bis 2 °C. Frost möglich",
-      "Amtliche WARNUNG vor FROST (Sa 16:00 bis So 11:00 Uhr)"
-    ],
-    "source": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev",
-    "url": "https://bdkng.de"
-  },
-  {
     "id": "medien-2026-11-28-322647917",
     "checked": "2026-11-28",
     "valid_until": "2026-12-08",
@@ -428,53 +412,6 @@
     "url": "https://brightsky.dev/"
   },
   {
-    "id": "2026-11-22-sport",
-    "checked": "2026-11-22",
-    "zeit": "18:31",
-    "valid_until": "2026-11-29",
-    "categories": [
-      "sport"
-    ],
-    "title": "Fußball: Die Ergebnisse vom Wochenende",
-    "paragraphs": [
-      "Fußball\n• So 22.11. · SG 1a: SG Bad König/Zell – SV Gammelsbach 4:2\n• So 22.11. · Kinzigtal: VfR Würzberg – SpVgg Kinzigtal 7:0\n• So 22.11. · Kinzigtal II: SG Vielbrunn/Würzberg II – SpVgg Kinzigtal II 8:2",
-      "Nächste Fußballspiele\n• Do 26.11., 19:30 Uhr: FC Finkenbachtal II – SpVgg Kinzigtal II\n• So 29.11., 12:30 Uhr: SpVgg Kinzigtal II – SG Rothenberg II\n• So 29.11., 14:30 Uhr: FSV Erbach – SG Bad König/Zell\n• So 29.11., 14:30 Uhr: SG Rimhorn/Neustadt II – SG Bad König/Zell II"
-    ],
-    "source": "FuPa",
-    "url": "https://bdkng.de"
-  },
-  {
-    "id": "medien-2026-11-19-265388595",
-    "checked": "2026-11-19",
-    "valid_until": "2026-11-29",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Neue Anlaufstelle: Nicole Hix berät als Gemeindepflegerin in Bad König",
-    "paragraphs": [
-      "Wenn Pflege, Gesundheit oder Einsamkeit den Alltag belasten, hilft die neue Gemeindepflegerin der Kurstadt, Nicole Hix, beim Sortieren und vermittelt passende Angebote."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/bad-koenig-hat-nun-eine-gemeindepflegerin-6796274",
-    "zeit": "12:00"
-  },
-  {
-    "id": "medien-2026-11-19-314371725",
-    "checked": "2026-11-19",
-    "valid_until": "2026-11-29",
-    "categories": [
-      "verkehr",
-      "aktuell"
-    ],
-    "title": "Erstmals hakt es bei der Zeller Brücke: Betonage wird auf Januar verschoben",
-    "paragraphs": [
-      "An der Zeller B45-Brücke wird das Betonieren des Überbaus verschoben. Auf die angestrebte Verkehrsfreigabe im Juni soll das aber keine Auswirkungen haben."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/erstmals-hakt-es-bei-der-zeller-bruecke-6907973",
-    "zeit": "12:00"
-  },
-  {
     "id": "hand-2026-11-22-324900447",
     "checked": "2026-11-22",
     "valid_until": "2026-12-02",
@@ -623,21 +560,6 @@
     ],
     "source": "Bad Königer Stadtnachrichten (meinOrt)",
     "url": "https://meinort.de/bad-koenig/neues/veranstaltungen-2173-2026-48-0-55576623"
-  },
-  {
-    "id": "q-2026-11-19-mo529400179",
-    "checked": "2026-11-19",
-    "zeit": "07:00",
-    "valid_until": "2026-11-29",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Stellenausschreibung Mitarbeiter Öffentlichkeitsarbeit",
-    "paragraphs": [
-      "Alle Details stehen in der Quelle – siehe Link."
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/stellenausschreibung-mitarbeiter-oeffentlichkeitsarbeit-2173-2026-48-0-46982916"
   },
   {
     "id": "q-2026-11-18-926336287",
