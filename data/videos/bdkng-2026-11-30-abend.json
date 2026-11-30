@@ -1,0 +1,72 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Mo. 30.11. · 19:30 Uhr",
+ "quelle": "click-TT, Bad Königer Stadtnachrichten, Echo Online",
+ "zeilen": [
+  {
+   "t": "Der Wochenend-Rückblick",
+   "r": "sport",
+   "k": "Sport"
+  },
+  {
+   "t": "Bereitschaftsdienste",
+   "r": "verkehr",
+   "k": "Verkehr"
+  },
+  {
+   "t": "Termine dieser Woche – alle auf bdkng.de",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Update: Papier: Montag, 14.12.2026 - Kernstadt, Etzen-Gesäß, Fürstengrund …",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Titelseite",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Großer Zuspruch für Streuobstaktion",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  }
+ ],
+ "morgen_ueber": "Di. 01.12.",
+ "morgen": [
+  [
+   "☁️",
+   "Wetter",
+   "Bedeckt, 1 bis 3 °C"
+  ],
+  [
+   "🗑️",
+   "Müll",
+   "Biotonne: mehrere Ortsteile"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,69 € (Reichelsheim), Diesel ab 1,99 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
