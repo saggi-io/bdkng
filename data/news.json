@@ -1,5 +1,20 @@
 [
   {
+    "id": "medien-2026-11-29-322648723",
+    "checked": "2026-11-29",
+    "valid_until": "2026-12-09",
+    "categories": [
+      "sport"
+    ],
+    "title": "Fußball-Kreisliga: FSV Erbach überwintert als Spitzenreiter",
+    "paragraphs": [
+      "Die FSV Erbach bleibt mit einem deutlichen Sieg gegen die SG Bad König/Zell auf dem ersten Platz. B-Liga-Tabellenführer SG Hainstadt/Rai-Breitenbach stolpert beim TV Hetzbach."
+    ],
+    "source": "Echo Online",
+    "url": "https://www.echo-online.de/sport/fussball/fussball-odenwald/fsv-erbach-ueberwintert-als-spitzenreiter-6996441",
+    "zeit": "07:00"
+  },
+  {
     "id": "wetter-rueckblick-2026-11-23",
     "checked": "2026-11-30",
     "zeit": "06:30",
