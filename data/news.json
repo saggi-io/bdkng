@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-11-30-wetter",
+    "checked": "2026-11-30",
+    "zeit": "19:00",
+    "valid_until": "2026-12-03",
+    "categories": [
+      "wetter"
+    ],
+    "title": "WETTER · Die nächsten 3 Tage",
+    "paragraphs": [
+      "Dienstag, 01.12.: bedeckt, 1 bis 3 °C  Mittwoch, 02.12.: bedeckt, 0 bis 3 °C. Frost möglich  Donnerstag, 03.12.: bedeckt, 1 bis 4 °C",
+      "Amtliche WARNUNG vor FROST (Mo 20:00 bis Di 10:00 Uhr)"
+    ],
+    "source": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "q-2026-11-30-mo204251673",
     "checked": "2026-11-30",
     "zeit": "17:00",
