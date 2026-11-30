@@ -1,37 +1,10 @@
 {
- "stand": "2026-11-29T05:30",
- "von": "2026-11-29",
- "bis": "2027-03-29",
+ "stand": "2026-11-30T05:30",
+ "von": "2026-11-30",
+ "bis": "2027-03-30",
  "quelle": "Stadt Bad König, Veranstaltungskalender; Freilichtbühne Bad König (freilichtbuehne-bad-koenig.de)",
  "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/",
  "termine": [
-  {
-   "datum": "2026-11-28",
-   "bis": "2026-11-29",
-   "uhrzeit": "17:00",
-   "titel": "Zeller Weihnachtsmarkt am Dorfhaus",
-   "ort": "",
-   "veranstalter": "",
-   "info": "Samstag, 28.11.2026 von 17.00 Uhr - 22.00 Uhr Sonntag: 29.11.2026 von 16.00 Uhr - 20.00 Uhr An beiden Tagen ca. 19.30 Uhr: Der Dampfsonderzug fährt am Weihnachtsmarkt vorbei"
-  },
-  {
-   "datum": "2026-11-29",
-   "bis": "",
-   "uhrzeit": "10:30",
-   "titel": "Georg-Vetter-Museum",
-   "ort": "Georg-Vetter-Museum, Alexanderstraße 2",
-   "veranstalter": "",
-   "info": "Frau Traudel Uhrig führt Sie gerne durch die Ausstellung"
-  },
-  {
-   "datum": "2026-11-29",
-   "bis": "",
-   "uhrzeit": "14:00",
-   "titel": "Tanz & Tee",
-   "ort": "Wandelhalle Bad König",
-   "veranstalter": "Kurgesellschaft Bad König",
-   "info": ""
-  },
   {
    "datum": "2026-12-05",
    "bis": "",
