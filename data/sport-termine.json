@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T17:40",
+ "stand": "2026-11-30T06:00",
  "quelle": "FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -922,15 +922,6 @@
   },
   {
    "date": "2026-11-28",
-   "liga": "M-BOL",
-   "team": "Männer",
-   "home": "HSG Odenwald",
-   "away": "HSG Sulzbach/Leidersbach",
-   "hg": 43,
-   "ag": 29
-  },
-  {
-   "date": "2026-11-28",
    "liga": "M-BL",
    "team": "Männer",
    "home": "HSG Stockstadt/Mainaschaff",
@@ -939,31 +930,13 @@
    "ag": 28
   },
   {
-   "date": "2026-11-21",
-   "liga": "F-BL",
-   "team": "Frauen",
-   "home": "HSG Odenwald II",
-   "away": "TuSpo Obernburg II",
-   "hg": 34,
-   "ag": 21
-  },
-  {
-   "date": "2026-11-21",
-   "liga": "F-BOL",
-   "team": "Frauen",
-   "home": "HSG Odenwald",
-   "away": "TuSpo Obernburg",
-   "hg": 35,
-   "ag": 24
-  },
-  {
-   "date": "2026-11-21",
-   "liga": "M-BL",
+   "date": "2026-11-28",
+   "liga": "M-BOL",
    "team": "Männer",
-   "home": "HSG Odenwald II",
-   "away": "TV Bürgstadt",
-   "hg": 34,
-   "ag": 50
+   "home": "HSG Odenwald",
+   "away": "HSG Sulzbach/Leidersbach",
+   "hg": 43,
+   "ag": 29
   }
  ],
  "tischtennis": [
@@ -1069,6 +1042,15 @@
   {
    "date": "2026-12-04",
    "time": "20:00",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach II",
+   "away": "KSV Reichelsheim 1892",
+   "erg": ""
+  },
+  {
+   "date": "2026-12-04",
+   "time": "20:00",
    "liga": "E1KK",
    "verein": "RV-TTC Fürstengrund",
    "home": "SV Ober-Kainsbach II",
@@ -1132,15 +1114,6 @@
   {
    "date": "2026-12-11",
    "time": "20:00",
-   "liga": "E2KK",
-   "verein": "TTC Kimbach",
-   "home": "TTC Kimbach II",
-   "away": "KSV Reichelsheim 1892",
-   "erg": ""
-  },
-  {
-   "date": "2026-12-11",
-   "time": "20:00",
    "liga": "E3KK",
    "verein": "RV-TTC Fürstengrund",
    "home": "SV Ober-Kainsbach IV",
@@ -1173,6 +1146,14 @@
    "titel": "Hallensportfest Bad König",
    "veranstalter": "TSG Bad König",
    "ort": "Sportzentrum Bad König",
+   "url": "https://odenwald.hlv.de/home/veranstaltungen/sportveranstaltungen"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "08:00",
+   "titel": "Nikolaussportfest",
+   "veranstalter": "TG 1837 Hanau",
+   "ort": "August-Schärttner Halle Hanau 05.12.2026 Hallensportfest Bad König",
    "url": "https://odenwald.hlv.de/home/veranstaltungen/sportveranstaltungen"
   },
   {
