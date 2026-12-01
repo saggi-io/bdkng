@@ -82,9 +82,9 @@ def leuchten(lay, box, t, staerke=1.0):
         d.rounded_rectangle([x - g, y - g, x + w + g, y + h + g], 14 + g, outline=GOLD + (min(255, int(a * staerke)),), width=5 + i * 3)
 
 
-def fuss(im, a=1.0):
+def fuss(im, a=1.0, titel='bdkng.de/advent'):
     d = ImageDraw.Draw(im); y = H - 330
-    mitte(d, y, 'bdkng.de/advent', f('InterDisplay-Black.otf', 70), WEISS, a, im)
+    mitte(d, y, titel, f('InterDisplay-Black.otf', 70), WEISS, a, im)
     x = (W - (4 * 84 + 3 * 26)) // 2
     for ic in ICONS:
         c = ic.copy(); c.putalpha(c.getchannel('A').point(lambda v: int(v * a))); im.alpha_composite(c, (x, y + 110)); x += 110
@@ -184,9 +184,9 @@ def s_ende(t):  # Abspann: Lösung im Kalender, Link
     k = KRONE.copy(); s = 1 + 0.03 * math.sin(t * 2 * math.pi * 0.9); k.thumbnail((int(360 * s), int(360 * s)), Image.LANCZOS)
     im.alpha_composite(k, ((W - k.width) // 2, 230 + (360 - k.height) // 2))
     mitte(d, 680, 'Die Lösung', f('InterDisplay-Black.otf', 96), WEISS, a, im)
-    mitte(d, 790, 'steckt im Kalender', f('InterDisplay-Black.otf', 96), WEISS, a, im)
+    mitte(d, 790, 'gibt\'s auf', f('InterDisplay-Black.otf', 96), WEISS, a, im)
     b = ease((t - 0.4) / 0.4)
-    fl = f('InterDisplay-Black.otf', 64); txt = 'Link in der Bio'; lw = d.textlength(txt, font=fl) + 100
+    fl = f('InterDisplay-Black.otf', 72); txt = 'bdkng.de/advent'; lw = d.textlength(txt, font=fl) + 100
     lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
     ld.rounded_rectangle([W / 2 - lw / 2, 960, W / 2 + lw / 2, 1080], 60, fill=GOLD + (int(255 * b),))
     ld.text((W // 2, 1020), txt, font=fl, fill=DUNKEL + (int(255 * b),), anchor='mm')
@@ -194,7 +194,7 @@ def s_ende(t):  # Abspann: Lösung im Kalender, Link
     c = ease((t - 0.8) / 0.4)
     mitte(d, 1160, 'Entdecken • Erinnern • Rätseln', f('Inter-Bold.otf', 50), GOLD, c, im)
     mitte(d, 1240, 'Jeden Tag ein neues Türchen ab 7 Uhr', f('Inter-Medium.otf', 40), WEISS, c, im)
-    fuss(im, c)
+    fuss(im, c, 'Folge BDKNG!')
     return im.convert('RGB')
 
 
