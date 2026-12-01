@@ -16,22 +16,6 @@
     "url": "https://bdkng.de"
   },
   {
-    "id": "q-2026-11-30-mo204251673",
-    "checked": "2026-11-30",
-    "zeit": "17:00",
-    "valid_until": "2026-12-14",
-    "categories": [
-      "verkehr",
-      "aktuell"
-    ],
-    "title": "Bereitschaftsdienste",
-    "paragraphs": [
-      "Donnerstag, 03.12.2026 Apotheke Reichelsheim Tel.: 06164/1305 Darmstädter Str. 11, 64385 Reichelsheim (Odenwald) Ratioapotheke Tel.: 06162/72458 Habitzheimer Straße 12, 64853 Otzberg Sonnen-Apotheke Tel.: O6O22 / 896O Marienstr. 6, 63820 Elsenfeld Park Apotheke Tel.: O9371 / 98958OO Bürgstädter Str. 26, 63897 Miltenberg Freitag, 04.12.2026 Neue Schloss Apotheke Tel.: …"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/bereitschaftsdienste-2173-2026-50-0-47172267"
-  },
-  {
     "id": "q-2026-11-30-mo203541489",
     "checked": "2026-11-30",
     "zeit": "17:00",
@@ -202,22 +186,6 @@
     ],
     "source": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2026",
     "url": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2026"
-  },
-  {
-    "id": "2026-11-29-wetter",
-    "checked": "2026-11-29",
-    "zeit": "19:00",
-    "valid_until": "2026-12-02",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Montag, 30.11.: bedeckt, 0 bis 3 °C  Dienstag, 01.12.: bedeckt, 1 bis 3 °C  Mittwoch, 02.12.: bedeckt, 1 bis 4 °C",
-      "Amtliche WARNUNG vor MARKANTER GLÄTTE (So 18:00 bis Mo 06:00 Uhr)  Amtliche WARNUNG vor FROST (So 16:00 bis Mo 08:00 Uhr)"
-    ],
-    "source": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev",
-    "url": "https://bdkng.de"
   },
   {
     "id": "2026-11-29-sport",
@@ -509,22 +477,6 @@
     "url": "https://www.presseportal.de/blaulicht/pm/4969/6395680"
   },
   {
-    "id": "2026-11-23-sport",
-    "checked": "2026-11-23",
-    "zeit": "09:02",
-    "valid_until": "2026-11-30",
-    "categories": [
-      "sport"
-    ],
-    "title": "SPORT & VEREINE · Der Wochenend-Rückblick",
-    "paragraphs": [
-      "Tischtennis\n• Di 17.11. · Herren, 2.Kreisklasse: TV 1858 Beerfelden III – TTC Kimbach III 4:0\n• Di 17.11. · E3KK: TTC Kimbach VI – KSV Reichelsheim 1892 III 1:9\n• Di 17.11. · E3KK: RV-TTC Fürstengrund III – TSV 1875 Höchst VI 7:3\n• Fr 20.11. · E3KK: SV Ober-Kainsbach IV – TTC Kimbach V 4:6\n• Fr 20.11. · E2KK: TV 1924 Gammelsbach II – TTC Kimbach III 7:3",
-      "Tennis\n• Sa 21.11. · Damen 30: TC Bad König – SVS Griesheim 2:1\n• Sa 21.11. · Herren: TuS Makkabi Ffm – TC Bad König (Ergebnis noch offen)"
-    ],
-    "source": "click-TT (HeTTV), nuLiga Tennis (HTV)",
-    "url": "https://bdkng.de"
-  },
-  {
     "id": "q-2026-11-23-mo995373643",
     "checked": "2026-11-23",
     "zeit": "07:00",
@@ -628,66 +580,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/zeitgeschichte-aus-der-schublade-echo-erstausgabe-entdeckt-6888666",
     "zeit": "20:00"
-  },
-  {
-    "id": "q-2026-11-20-613838823",
-    "checked": "2026-11-20",
-    "zeit": "09:00",
-    "valid_until": "2026-11-30",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Gemeindepflegerin für Bad König",
-    "paragraphs": [
-      "Wir freuen uns, dass wir seit dem 01. Oktober 2026 eine Gemeindepflegerin in Bad König haben. Sie berät und unterstützt Bürgerinnen und Bürger, besonders ältere und hilfsbedürftige Menschen sowie deren Angehörige zu Themen wie Gesundheit, Prävention, Pflege und Pflegebedürftigkeit, Unterstützungsmöglichkeiten und vielem mehr."
-    ],
-    "source": "Stadt Bad König",
-    "url": "https://www.badkoenig.de/aktuelle-nachrichten/gemeindepflegerin/"
-  },
-  {
-    "id": "q-2026-11-20-mo995370913",
-    "checked": "2026-11-20",
-    "zeit": "07:00",
-    "valid_until": "2026-11-30",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Zeit der Stille – „Glück“ Eine adventliche Stunde zum Innehalten und Auftanken",
-    "paragraphs": [
-      "Gerade in der oft lebhaften und manchmal hektischen Adventszeit tut es gut, für einen Moment innezuhalten. Zur Ruhe kommen, den Alltag hinter sich lassen und sich Zeit nehmen – für sich selbst, für Gott und für das, was wirklich glücklich macht. Dazu laden wir herzlich ein: am Montag, 30. November 2026, um 19 Uhr in der katholischen Kirche Johannes der Täufer in Bad König. …"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/zeit-der-stille-glueck-eine-adventliche-stunde-zum-innehalten-und-auftanken-2173-2026-48-0-55761492"
-  },
-  {
-    "id": "q-2026-11-20-mo934449064",
-    "checked": "2026-11-20",
-    "zeit": "07:00",
-    "valid_until": "2026-11-30",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Die TSG Bad König sucht Verstärkung für ihre Leichtathletikabteilung.",
-    "paragraphs": [
-      "Die TSG Bad König sucht Verstärkung für ihre Leichtathletikabteilung. Gesucht wird ein Übungsleiter (m/w/d) für die Kinderleichtathletik im Alter von vier bis sieben Jahren. Das Training findet montags von 17:15 bis 18:45 Uhr im Sportzentrum Bad König statt. Im Mittelpunkt stehen Bewegung, Spiel und Spaß sowie die Freude daran, Kinder für den Sport zu begeistern. Sportliche …"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/veranstaltungen-2173-2026-48-0-55522524"
-  },
-  {
-    "id": "q-2026-11-20-mo939186793",
-    "checked": "2026-11-20",
-    "zeit": "07:00",
-    "valid_until": "2026-11-30",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "TSG Bad König: Gemeinsam hoch hinaus – für unsere Turnkinder!",
-    "paragraphs": [
-      "TSG Bad König: Gemeinsam hoch hinaus – für unsere Turnkinder! Das Kinderturnen der TSG Bad König erfreut sich großer Beliebtheit. Damit die Kinder auch künftig sicher, abwechslungsreich und mit viel Freude turnen können, sollen zwei neue Sprungkästen sowie ein passender Transportwagen angeschafft werden. Die neuen Sportgeräte schaffen zusätzliche Bewegungsmöglichkeiten, …"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/veranstaltungen-2173-2026-48-0-55576623"
   },
   {
     "id": "q-2026-11-18-926336287",
