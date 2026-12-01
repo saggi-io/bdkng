@@ -1,5 +1,21 @@
 [
   {
+    "id": "medien-2026-12-01-972835322",
+    "checked": "2026-12-01",
+    "valid_until": "2026-12-08",
+    "categories": [
+      "verkehr",
+      "aktuell"
+    ],
+    "title": "Zeller Brücke: Auf Sperrung der Odenwaldbahn im Januar folgt viel Nachtarbeit",
+    "paragraphs": [
+      "Im Januar wird wegen des Brückenbaus bei Zell noch einmal die Odenwaldbahn gesperrt. Anschließend steht der Baufirma viel Nachtarbeit ins Haus."
+    ],
+    "source": "Echo Online",
+    "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/zeller-bruecke-neubau-bremst-odenwaldbahn-noch-einmal-aus-7107229",
+    "zeit": "15:00"
+  },
+  {
     "id": "q-2026-12-01-605677058",
     "checked": "2026-12-01",
     "zeit": "13:00",
