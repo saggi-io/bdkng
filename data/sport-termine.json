@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T06:00",
+ "stand": "2026-12-01T06:00",
  "quelle": "FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -17,11 +17,25 @@
    "team": "k2"
   },
   {
+   "time": "12:30",
+   "date": "2027-02-21",
+   "home": "Spvgg Kinzigtal II",
+   "away": "SG Rothenberg II",
+   "team": "k2"
+  },
+  {
    "date": "2027-02-21",
    "time": "14:30",
    "home": "GSV Breitenbrunn",
    "away": "SG Bad König/Zell",
    "team": "m1"
+  },
+  {
+   "date": "2027-02-21",
+   "time": "14:30",
+   "home": "SG Rimhorn/Neustadt II",
+   "away": "SG Bad König/Zell II",
+   "team": "m2"
   },
   {
    "time": "14:30",
@@ -922,21 +936,21 @@
   },
   {
    "date": "2026-11-28",
-   "liga": "M-BL",
-   "team": "Männer",
-   "home": "HSG Stockstadt/Mainaschaff",
-   "away": "HSG Odenwald II",
-   "hg": 45,
-   "ag": 28
-  },
-  {
-   "date": "2026-11-28",
    "liga": "M-BOL",
    "team": "Männer",
    "home": "HSG Odenwald",
    "away": "HSG Sulzbach/Leidersbach",
    "hg": 43,
    "ag": 29
+  },
+  {
+   "date": "2026-11-28",
+   "liga": "M-BL",
+   "team": "Männer",
+   "home": "HSG Stockstadt/Mainaschaff",
+   "away": "HSG Odenwald II",
+   "hg": 45,
+   "ag": 28
   }
  ],
  "tischtennis": [
@@ -1150,10 +1164,10 @@
   },
   {
    "date": "2026-12-12",
-   "time": "08:00",
-   "titel": "Nikolaussportfest",
-   "veranstalter": "TG 1837 Hanau",
-   "ort": "August-Schärttner Halle Hanau 05.12.2026 Hallensportfest Bad König",
+   "time": "16:00",
+   "titel": "LANDESOFFENES HALLEN-FERIENSPORTFEST",
+   "veranstalter": "Wiesbadener LV",
+   "ort": "Neue Sporthalle an der Brunhildenstraße Wiesbaden - Hallensportfest Bad König",
    "url": "https://odenwald.hlv.de/home/veranstaltungen/sportveranstaltungen"
   },
   {
