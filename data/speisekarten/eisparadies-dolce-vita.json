@@ -1,0 +1,21 @@
+{
+ "name": "Eisparadies Dolce Vita",
+ "untertitel": "Eiscafé · Schloßplatz 1",
+ "adresse": "Schloßplatz 1, 64732 Bad König",
+ "telefon": "",
+ "genuss_name": "Eisparadies Dolce Vita",
+ "emoji": "🍨",
+ "folgt": true,
+ "zeiten": "Bis einschließlich Sonntag, 06.12.2026: täglich 12–17 Uhr",
+ "ruhetage": "Winterpause ab Montag, 07.12.2026 – Neustart am ersten Februar-Wochenende 2027",
+ "stand": "Stand 01.12.2026.",
+ "hinweis": "Öffnungszeiten und Winterpause laut Facebook-Beitrag des Eisparadies Dolce Vita.",
+ "termine": [
+  {
+   "datum": "2026-12-06",
+   "uhrzeit": "12–17 Uhr",
+   "titel": "Letzter Eis-Tag vor der Winterpause",
+   "text": "Bis einschließlich Sonntag täglich von 12 bis 17 Uhr geöffnet. Ab Montag, 7. Dezember, ist Winterpause – weiter geht's am ersten Februar-Wochenende."
+  }
+ ]
+}
