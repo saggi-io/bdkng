@@ -1,5 +1,21 @@
 [
   {
+    "id": "hand-2026-12-01-758375598",
+    "checked": "2026-12-01",
+    "valid_until": "2026-12-11",
+    "categories": [
+      "wichtig",
+      "aktuell"
+    ],
+    "title": "Feuerwehreinsatz in der Kernstadt: Kaminofen statt Zimmerbrand",
+    "paragraphs": [
+      "Am Sonntagabend wurde der Feuerwehr ein Zimmerbrand in der Kernstadt gemeldet. Die Wehren aus Bad König und Zell rückten zusammen mit dem Rettungsdienst aus. Vor Ort zeigte sich zum Glück kein Brand: Ein defekter Kaminofen hatte etwas Rauch in der Wohnung verursacht. Nach kräftigem Lüften war die Lage schnell erledigt."
+    ],
+    "source": "Feuerwehr Bad König (Facebook)",
+    "url": "https://bdkng.de",
+    "zeit": "21:45"
+  },
+  {
     "id": "hand-2026-12-01-426928372",
     "checked": "2026-12-01",
     "valid_until": "2026-12-11",
