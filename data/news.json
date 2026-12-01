@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-01-wetter",
+    "checked": "2026-12-01",
+    "zeit": "19:00",
+    "valid_until": "2026-12-04",
+    "categories": [
+      "wetter"
+    ],
+    "title": "WETTER · Die nächsten 3 Tage",
+    "paragraphs": [
+      "Mittwoch, 02.12.: bedeckt, 1 bis 3 °C  Donnerstag, 03.12.: bedeckt, 2 bis 4 °C, Regenrisiko 32 %  Freitag, 04.12.: bedeckt, 2 bis 5 °C"
+    ],
+    "source": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "medien-2026-12-01-972835322",
     "checked": "2026-12-01",
     "valid_until": "2026-12-08",
