@@ -1,0 +1,30 @@
+name: Advent-Türchen-Video rendern
+on:
+  push:
+    paths: ['data/advent-videos/**.json', 'tools/adventvideo.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: videos
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: python3 tools/adventvideo.py
+      - run: |
+          git config user.name "bdkng-bot"
+          git config user.email "bot@bdkng.de"
+          git add -A assets/social/videos
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "Advent-Video gerendert"
+          for i in 1 2 3 4 5 6; do
+            if git pull -q --rebase origin main && git push -q origin HEAD:main; then echo "gepusht"; exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            echo "Push abgelehnt, neuer Versuch $i"; sleep $((i*4))
+          done
+          exit 1
