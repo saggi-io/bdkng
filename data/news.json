@@ -1,5 +1,20 @@
 [
   {
+    "id": "hand-2026-12-01-426928372",
+    "checked": "2026-12-01",
+    "valid_until": "2026-12-11",
+    "categories": [
+      "aktuell"
+    ],
+    "title": "Eisparadies Dolce Vita geht in die Winterpause",
+    "paragraphs": [
+      "Das Eisparadies Dolce Vita am Schloßplatz hat bis einschließlich Sonntag, 6. Dezember, noch täglich von 12 bis 17 Uhr geöffnet. Ab Montag, 7. Dezember, ist Winterpause. Neustart ist am ersten Februar-Wochenende 2027."
+    ],
+    "source": "Eisparadies Dolce Vita Bad König (Facebook)",
+    "url": "https://bdkng.de/speisekarte-eisparadies-dolce-vita.html",
+    "zeit": "21:45"
+  },
+  {
     "id": "2026-12-01-wetter",
     "checked": "2026-12-01",
     "zeit": "19:00",
