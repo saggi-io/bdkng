@@ -1,5 +1,21 @@
 [
   {
+    "id": "medien-2026-12-02-236789269",
+    "checked": "2026-12-02",
+    "valid_until": "2026-12-12",
+    "categories": [
+      "verkehr",
+      "aktuell"
+    ],
+    "title": "Neue Nutzung: Bäckerei Schäfer zieht in die ehemalige Erbacher Postbank",
+    "paragraphs": [
+      "Brot statt Päckchen: Das Limburger Familienunternehmen baut die Räume an der B45 derzeit um. Die Bäckereikette ist auf Expansionskurs und plant weitere Filialen im Odenwaldkreis."
+    ],
+    "source": "Echo Online",
+    "url": "https://www.echo-online.de/lokales/odenwaldkreis/erbach-odenwaldkreis/baeckerei-schaefer-zieht-in-die-alte-erbacher-postbank-6697287",
+    "zeit": "11:00"
+  },
+  {
     "id": "bahn-2026-12-02",
     "checked": "2026-12-02",
     "zeit": "11:00",
