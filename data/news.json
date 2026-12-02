@@ -1,5 +1,21 @@
 [
   {
+    "id": "bahn-2026-12-02",
+    "checked": "2026-12-02",
+    "zeit": "05:00",
+    "valid_until": "2026-12-02",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "Odenwaldbahn: Zugausfall ab Bad König",
+    "paragraphs": [
+      "RB 81 (Zug 25214) Bad König → Darmstadt Hbf, 05:47: fällt aus – Kurzfristiger Personalausfall",
+      "Stand: 02.12.2026, 05:00 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
+    ],
+    "source": "Echtzeitdaten der Deutschen Bahn",
+    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
+  },
+  {
     "id": "hk-2026-12-01-758375598",
     "checked": "2026-12-01",
     "valid_until": "2026-12-11",
