@@ -1,0 +1,21 @@
+{
+ "rubrik": "wetter",
+ "titel": "Morgen: bedeckt, 1 bis 3 °C",
+ "ueber": "Mi. 02.12. · 19:00 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Donnerstag, 03.12.: bedeckt, 1 bis 3 °C, Regenrisiko 42 % (ca. 3 l/m²)",
+   "e": "☁️"
+  },
+  {
+   "t": "Freitag, 04.12.: bedeckt, 2 bis 4 °C",
+   "e": "☁️"
+  },
+  {
+   "t": "Samstag, 05.12.: wechselnd bewölkt, -1 bis 2 °C. Frost möglich",
+   "e": "⛅"
+  }
+ ],
+ "quelle": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev"
+}
