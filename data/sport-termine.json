@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T06:00",
+ "stand": "2026-12-02T06:00",
  "quelle": "FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -8,6 +8,13 @@
    "home": "SG Bad König/Zell",
    "away": "VfL Michelstadt",
    "team": "m1"
+  },
+  {
+   "date": "2027-02-14",
+   "time": "13:00",
+   "home": "SG Bad König/Zell II",
+   "away": "SV Beerfelden",
+   "team": "m2"
   },
   {
    "time": "19:30",
