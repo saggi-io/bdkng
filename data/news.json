@@ -1,5 +1,21 @@
 [
   {
+    "id": "hk-2026-12-02-341278857",
+    "checked": "2026-12-02",
+    "valid_until": "2026-12-12",
+    "categories": [
+      "wichtig",
+      "aktuell"
+    ],
+    "title": "Fehlalarm: Zimmerbrand in der Kernstadt war Kaminofen-Defekt",
+    "paragraphs": [
+      "Am Sonntagabend ging bei der Leitstelle die Meldung eines Zimmerbrands in der Bad Königer Kernstadt ein. Die Feuerwehr Bad König rückte zusammen mit den Kräften aus Zell und dem Rettungsdienst sofort aus. Vor Ort zeigte sich, dass es nicht brannte: Ein defekter Kaminofen hatte für etwas Rauch in der Wohnung gesorgt. Durch Lüften war das Problem schnell behoben."
+    ],
+    "source": "Feuerwehr Bad König (Facebook)",
+    "url": "https://bdkng.de",
+    "zeit": "20:30"
+  },
+  {
     "id": "hk-2026-12-02-237379357",
     "checked": "2026-12-02",
     "valid_until": "2026-12-12",
