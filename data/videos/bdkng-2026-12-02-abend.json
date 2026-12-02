@@ -1,0 +1,42 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Mi. 02.12. · 19:30 Uhr",
+ "quelle": "Echo Online",
+ "zeilen": [
+  {
+   "t": "Neue Nutzung: Bäckerei Schäfer zieht in die ehemalige Erbacher Postbank",
+   "r": "verkehr",
+   "k": "Verkehr"
+  }
+ ],
+ "morgen_ueber": "Do. 03.12.",
+ "morgen": [
+  [
+   "☁️",
+   "Wetter",
+   "Bedeckt, 1 bis 3 °C, 2,4 l/m²"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,71 € (Reichelsheim), Diesel ab 2,01 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
