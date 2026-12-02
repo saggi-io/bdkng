@@ -1,5 +1,20 @@
 [
   {
+    "id": "hk-2026-12-02-855348619",
+    "checked": "2026-12-02",
+    "valid_until": "2026-12-12",
+    "categories": [
+      "termine"
+    ],
+    "title": "XL-Hähnchen-Tag im Eulbacher Hof am 3. Dezember",
+    "paragraphs": [
+      "Im Eulbacher Hof in Bad König-Zell gibt es am Donnerstag, 3. Dezember 2026, wieder die XL-Hähnchen. Ein halbes Brathähnchen kostet 9,90 Euro, mit Pommes 12,80 Euro, dazu gibt es hausgemachten Krautsalat für 3,20 Euro. Bestellt werden muss vorab bis 14:00 Uhr unter 06063-1281. Abgeholt wird zwischen 17:00 und 20:00 Uhr, das Essen kann auch vor Ort im Haus verzehrt werden. Der nächste Hähnchen-Tag danach ist am 17. Dezember 2026."
+    ],
+    "source": "Eulbacher Hof (Facebook)",
+    "url": "https://bdkng.de",
+    "zeit": "20:26"
+  },
+  {
     "id": "2026-12-02-wetter",
     "checked": "2026-12-02",
     "zeit": "19:00",
