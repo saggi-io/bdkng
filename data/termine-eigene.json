@@ -1,31 +1,7 @@
 {
- "stand": "2026-11-28",
+ "stand": "2026-12-02",
  "quelle": "Von BDKNG eingetragen (z. B. aus Beiträgen von Vereinen und Geschäften)",
  "termine": [
-  {
-   "datum": "2026-11-26",
-   "bis": "",
-   "uhrzeit": "16:00",
-   "titel": "Workshop Chromatographie (bis 17:30 Uhr, 15 €)",
-   "ort": "",
-   "quelle": "Das verrückte Kinderlabor"
-  },
-  {
-   "datum": "2026-12-01",
-   "bis": "",
-   "uhrzeit": "",
-   "titel": "Start der Weihnachtslotterie im Restaurant Wandelhalle",
-   "ort": "Restaurant Wandelhalle, Bad König",
-   "quelle": "Restaurant Wandelhalle"
-  },
-  {
-   "datum": "2026-12-01",
-   "bis": "",
-   "uhrzeit": "15:30",
-   "titel": "Blutspende (bis 19:30 Uhr, nur mit Terminreservierung)",
-   "ort": "Sporthalle Grundschule, Martin-Luther-Straße 3, Bad König",
-   "quelle": "Blutspende Bad König (Plakat, Quelle im Screenshot nicht erkennbar)"
-  },
   {
    "datum": "2026-12-02",
    "bis": "",
@@ -33,6 +9,14 @@
    "titel": "Budenzauber auf der Weihnachtsmarkt-Terrasse (bis 19 Uhr) – Weihnachtsmusik, Leckereien wie auf dem Weihnachtsmarkt, warme Decken; bei Kälte auch drinnen im Café & Restaurant „Parkblick“",
    "ort": "Residenz & Hotel „Am Kurpark“ Bad König",
    "quelle": "Residenz & Hotel „Am Kurpark“ (Facebook)"
+  },
+  {
+   "datum": "2026-12-03",
+   "bis": "",
+   "uhrzeit": "17:00",
+   "titel": "XL-Hähnchen-Tag (Abholung 17-20 Uhr, Vorbestellung bis 14 Uhr)",
+   "ort": "Eulbacher Hof, Königer Straße 16, Bad König-Zell",
+   "quelle": "Eulbacher Hof (Facebook)"
   },
   {
    "datum": "2026-12-04",
@@ -73,6 +57,14 @@
    "titel": "Budenzauber auf der Weihnachtsmarkt-Terrasse (bis 19 Uhr) – Weihnachtsmusik, Leckereien wie auf dem Weihnachtsmarkt, warme Decken; bei Kälte auch drinnen im Café & Restaurant „Parkblick“",
    "ort": "Residenz & Hotel „Am Kurpark“ Bad König",
    "quelle": "Residenz & Hotel „Am Kurpark“ (Facebook)"
+  },
+  {
+   "datum": "2026-12-17",
+   "bis": "",
+   "uhrzeit": "17:00",
+   "titel": "XL-Hähnchen-Tag (Abholung 17-20 Uhr, Vorbestellung bis 14 Uhr)",
+   "ort": "Eulbacher Hof, Königer Straße 16, Bad König-Zell",
+   "quelle": "Eulbacher Hof (Facebook)"
   },
   {
    "datum": "2026-12-23",
