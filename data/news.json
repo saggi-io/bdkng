@@ -77,22 +77,6 @@
     "url": "https://www.badkoenig.de/aktuelle-nachrichten/weihnachtsbaeume-zum-selbstschlagen/"
   },
   {
-    "id": "bahn-2026-12-01",
-    "checked": "2026-12-01",
-    "zeit": "07:30",
-    "valid_until": "2026-12-01",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Störung ab Bad König",
-    "paragraphs": [
-      "RE 85 (Zug 25121) Bad König → Erbach, 07:51: +1 Min – Defekt an einem Signal",
-      "Stand: 01.12.2026, 07:30 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
-  },
-  {
     "id": "medien-2026-11-30-322651735",
     "checked": "2026-11-30",
     "valid_until": "2026-12-10",
@@ -121,22 +105,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/sport/handball/handball-odenwald-spessart/odenwaelder-handballerinnen-verlieren-deutlich-6996827",
     "zeit": "07:00"
-  },
-  {
-    "id": "2026-11-30-wetter",
-    "checked": "2026-11-30",
-    "zeit": "19:00",
-    "valid_until": "2026-12-03",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Dienstag, 01.12.: bedeckt, 1 bis 3 °C  Mittwoch, 02.12.: bedeckt, 0 bis 3 °C. Frost möglich  Donnerstag, 03.12.: bedeckt, 1 bis 4 °C",
-      "Amtliche WARNUNG vor FROST (Mo 20:00 bis Di 10:00 Uhr)"
-    ],
-    "source": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev",
-    "url": "https://bdkng.de"
   },
   {
     "id": "q-2026-11-30-mo203541489",
@@ -690,21 +658,6 @@
     "zeit": "11:10"
   },
   {
-    "id": "medien-2026-11-21-293157622",
-    "checked": "2026-11-21",
-    "valid_until": "2026-12-01",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Fund in Bad König: Erste Ausgabe des Darmstädter Echo taucht auf",
-    "paragraphs": [
-      "Beim Aufräumen findet die 92-jährige Luise Neumeier aus Bad König die historische Zeitung vom 21. November 1945 – ein bewegendes Zeitdokument aus der Stunde null."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/zeitgeschichte-aus-der-schublade-echo-erstausgabe-entdeckt-6888666",
-    "zeit": "20:00"
-  },
-  {
     "id": "q-2026-11-18-926336287",
     "checked": "2026-11-18",
     "zeit": "14:00",
@@ -719,21 +672,6 @@
     ],
     "source": "Hessen Mobil",
     "url": "https://mobil.hessen.de/presse/b-45-neubau-der-talbruecke-bei-bad-koenigzell-5"
-  },
-  {
-    "id": "q-2026-11-17-615276112",
-    "checked": "2026-11-17",
-    "valid_until": "2026-12-01",
-    "categories": [
-      "verkehr",
-      "aktuell"
-    ],
-    "title": "Vollsperrung in der Leipziger Straße",
-    "paragraphs": [
-      "Ab dem 23.11.2026 ist die Durchfahrt in der Leipziger Straße aufgrund einer Kran-Aufstellung (Neubau Wohnhaus) nicht möglich. Die Zufahrt in von beiden Seiten bis zur Baustelle frei."
-    ],
-    "source": "Stadt Bad König",
-    "url": "https://www.badkoenig.de/aktuelle-nachrichten/vollsperrung-in-der-leipziger-strasse/"
   },
   {
     "id": "genuss-hinweise",
