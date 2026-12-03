@@ -1,0 +1,34 @@
+{
+ "rubrik": "aktuell",
+ "titel": "Heute früh in Bad König: 5 Neuigkeiten",
+ "ueber": "Do. 03.12. · 07:30 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Kurseelsorge - Türe auf!",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "TSG Bad König beim Nikolausmarkt vertreten Die TSG Bad König 1863 e.",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Update: Fehlalarm: Zimmerbrand in der Kernstadt war Kaminofen-Defekt",
+   "r": "wichtig",
+   "k": "Wichtig"
+  },
+  {
+   "t": "Bockbier-Anstich im Fafnirkeller am 4. Dezember",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "XL-Hähnchen-Tag im Eulbacher Hof am 3. Dezember",
+   "r": "termine",
+   "k": "Termine"
+  }
+ ],
+ "quelle": "BDKNG"
+}
