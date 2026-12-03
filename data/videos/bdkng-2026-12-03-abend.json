@@ -1,0 +1,52 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Do. 03.12. · 19:30 Uhr",
+ "quelle": "Echo Online, Bad Königer Stadtnachrichten",
+ "zeilen": [
+  {
+   "t": "Scharfe Kritik: B45-Radweg in Höchst sorgt weiter für Streit",
+   "r": "verkehr",
+   "k": "Verkehr"
+  },
+  {
+   "t": "Kurseelsorge - Türe auf!",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "TSG Bad König beim Nikolausmarkt vertreten Die TSG Bad König 1863 e.",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  }
+ ],
+ "morgen_ueber": "Fr. 04.12.",
+ "morgen": [
+  [
+   "☁️",
+   "Wetter",
+   "Bedeckt, 2 bis 4 °C"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,73 € (Michelstadt), Diesel ab 2,00 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
