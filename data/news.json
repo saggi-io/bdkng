@@ -76,23 +76,6 @@
     "url": "https://bdkng.de"
   },
   {
-    "id": "bahn-2026-12-02",
-    "checked": "2026-12-02",
-    "zeit": "18:40",
-    "valid_until": "2026-12-02",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Zugausfall ab Bad König",
-    "paragraphs": [
-      "RB 82 (Zug 25179) Bad König → Erbach, 18:35: +16 Min – Defekt an einer Weiche",
-      "RB 81 (Zug 25224) Bad König → Darmstadt Hbf, 20:19: fällt aus",
-      "Stand: 02.12.2026, 18:40 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
-  },
-  {
     "id": "medien-2026-12-02-236789269",
     "checked": "2026-12-02",
     "valid_until": "2026-12-12",
@@ -138,21 +121,6 @@
     "source": "Eisparadies Dolce Vita Bad König (Facebook)",
     "url": "https://bdkng.de/speisekarte-eisparadies-dolce-vita.html",
     "zeit": "21:45"
-  },
-  {
-    "id": "2026-12-01-wetter",
-    "checked": "2026-12-01",
-    "zeit": "19:00",
-    "valid_until": "2026-12-04",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Mittwoch, 02.12.: bedeckt, 1 bis 3 °C  Donnerstag, 03.12.: bedeckt, 2 bis 4 °C, Regenrisiko 32 %  Freitag, 04.12.: bedeckt, 2 bis 5 °C"
-    ],
-    "source": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev",
-    "url": "https://bdkng.de"
   },
   {
     "id": "medien-2026-12-01-972835322",
@@ -690,97 +658,6 @@
     ],
     "source": "Bad Königer Stadtnachrichten (meinOrt)",
     "url": "https://meinort.de/bad-koenig/neues/veranstaltungen-2173-2026-48-0-55761744"
-  },
-  {
-    "id": "hand-2026-11-22-324900447",
-    "checked": "2026-11-22",
-    "valid_until": "2026-12-02",
-    "categories": [
-      "termine"
-    ],
-    "title": "Weihnachtslotterie in der Wandelhalle ab 1. Dezember",
-    "paragraphs": [
-      "Das Restaurant Wandelhalle startet am 1. Dezember 2026 eine Weihnachtslotterie. Ein Los kostet 3,50 Euro, und es gibt Gewinne im Wert von bis zu 100 Euro. Die Preise kommen vom Restaurant selbst und von den Partnern La Calabrisella, Odenwald-Therme und Bannenberger Brauerei."
-    ],
-    "source": "Restaurant Wandelhalle",
-    "url": "https://bdkng.de",
-    "zeit": "11:42"
-  },
-  {
-    "id": "hand-2026-11-22-476765519",
-    "checked": "2026-11-22",
-    "valid_until": "2026-12-02",
-    "categories": [
-      "termine"
-    ],
-    "title": "TSG Bad König lädt zur außerordentlichen Versammlung",
-    "paragraphs": [
-      "Die TSG Bad König 1863 e.V. lädt ihre Mitglieder zu einer außerordentlichen Mitgliederversammlung ein. Sie findet am Donnerstag, 14. Januar 2027, um 19:30 Uhr im Sportzentrum Bad König in der Schwimmbadstraße 38 statt. Auf der Tagesordnung stehen Informationen zur geplanten Rasenplatzsanierung sowie die Beratung und Abstimmung über ein Darlehen von 100.000 Euro für den Eigenanteil der Sanierung. Der Verein bittet um zahlreiche Teilnahme."
-    ],
-    "source": "TSG Bad König 1863 e.V.",
-    "url": "https://bdkng.de",
-    "zeit": "11:21"
-  },
-  {
-    "id": "hand-2026-11-22-486440396",
-    "checked": "2026-11-22",
-    "valid_until": "2026-12-02",
-    "categories": [
-      "termine"
-    ],
-    "title": "Blutspende am 1. Dezember in der Sporthalle Grundschule",
-    "paragraphs": [
-      "Am Dienstag, 01.12.2026, findet in Bad König eine Blutspendeaktion statt. Sie läuft von 15:30 bis 19:30 Uhr in der Sporthalle der Grundschule in der Martin-Luther-Straße 3. Die Teilnahme ist nur mit vorheriger Terminreservierung möglich. Unter allen Spenderinnen und Spendern werden 10 Gutscheine für die Odenwaldtherme verlost."
-    ],
-    "source": "Blutspende Bad König (Plakat, Quelle im Screenshot nicht erkennbar)",
-    "url": "https://bdkng.de",
-    "zeit": "11:20"
-  },
-  {
-    "id": "hand-2026-11-22-406826216",
-    "checked": "2026-11-22",
-    "valid_until": "2026-12-02",
-    "categories": [
-      "termine"
-    ],
-    "title": "Workshop Chromatographie am 26.11.2026",
-    "paragraphs": [
-      "Das verrückte Kinderlabor lädt zu einem Workshop zum Thema Chromatographie ein. Dabei geht es darum, Farben aufzutrennen und zu erforschen. Der Workshop findet am 26.11.2026 von 16:00 bis 17:30 Uhr statt und kostet 15 Euro Teilnahmegebühr. Die Anmeldung läuft per WhatsApp, weitere Infos gibt es auf der Website des Anbieters."
-    ],
-    "source": "Das verrückte Kinderlabor",
-    "url": "https://bdkng.de",
-    "zeit": "11:19"
-  },
-  {
-    "id": "hand-2026-11-22-949352053",
-    "checked": "2026-11-22",
-    "valid_until": "2026-12-02",
-    "categories": [
-      "termine"
-    ],
-    "title": "Annorlunda Dekoladen: Verkauf am 5. Dezember",
-    "paragraphs": [
-      "Der Annorlunda Dekoladen verkauft bei Holztechnik Kling in der Schwimmbadstraße 20 in Bad König, denn nach vielen Jahren soll Raum für Neues entstehen. Der nächste Termin ist Samstag, 5. Dezember, ab 14 Uhr. Es gibt auch Lebkuchen aus Rodgau und selbstgemachten Glögg. Weitere Termine sind nach Absprache möglich."
-    ],
-    "source": "Annorlunda Dekoladen Bad König (Facebook)",
-    "url": "https://bdkng.de",
-    "zeit": "11:10"
-  },
-  {
-    "id": "q-2026-11-18-926336287",
-    "checked": "2026-11-18",
-    "zeit": "14:00",
-    "valid_until": "2026-12-02",
-    "categories": [
-      "verkehr",
-      "aktuell"
-    ],
-    "title": "B 45: Neubau der Talbrücke bei Bad König/Zell",
-    "paragraphs": [
-      "Betonage des Brückenüberbaus findet im Januar statt – Verkehrsfreigabetermin bleibt davon unberührt"
-    ],
-    "source": "Hessen Mobil",
-    "url": "https://mobil.hessen.de/presse/b-45-neubau-der-talbruecke-bei-bad-koenigzell-5"
   },
   {
     "id": "genuss-hinweise",
