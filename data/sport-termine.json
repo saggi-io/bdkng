@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03T06:00",
+ "stand": "2026-12-04T06:00",
  "quelle": "FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -1022,7 +1022,7 @@
    "verein": "RV-TTC Fürstengrund",
    "home": "TTC Mümling-Grumbach II",
    "away": "RV-TTC Fürstengrund",
-   "erg": ""
+   "erg": "8:2"
   },
   {
    "date": "2026-12-03",
@@ -1031,7 +1031,7 @@
    "verein": "RV-TTC Fürstengrund",
    "home": "RV-TTC Fürstengrund III",
    "away": "SG Sandbach V",
-   "erg": ""
+   "erg": "4:6"
   },
   {
    "date": "2026-12-03",
@@ -1040,7 +1040,7 @@
    "verein": "TTC Kimbach",
    "home": "TSV 1875 Höchst III",
    "away": "TTC Kimbach",
-   "erg": ""
+   "erg": "8:2"
   },
   {
    "date": "2026-12-04",
@@ -1170,11 +1170,11 @@
    "url": "https://odenwald.hlv.de/home/veranstaltungen/sportveranstaltungen"
   },
   {
-   "date": "2026-12-12",
-   "time": "16:00",
-   "titel": "LANDESOFFENES HALLEN-FERIENSPORTFEST",
-   "veranstalter": "Wiesbadener LV",
-   "ort": "Neue Sporthalle an der Brunhildenstraße Wiesbaden - Hallensportfest Bad König",
+   "date": "2026-12-20",
+   "time": "11:00",
+   "titel": "Hammerwettkampf",
+   "veranstalter": "LSG Goldener Grund Selters/Ts.",
+   "ort": "Alter Sportplatz Selters (Taunus) - Hallensportfest Bad König",
    "url": "https://odenwald.hlv.de/home/veranstaltungen/sportveranstaltungen"
   },
   {
