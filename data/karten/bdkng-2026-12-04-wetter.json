@@ -1,0 +1,21 @@
+{
+ "rubrik": "wetter",
+ "titel": "Morgen: bedeckt, -2 bis 3 °C. Frost möglich",
+ "ueber": "Fr. 04.12. · 19:00 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Samstag, 05.12.: bedeckt, -2 bis 3 °C. Frost möglich",
+   "e": "☁️"
+  },
+  {
+   "t": "Sonntag, 06.12.: wechselnd bewölkt, -4 bis 1 °C. Frost möglich",
+   "e": "⛅"
+  },
+  {
+   "t": "Montag, 07.12.: wechselnd bewölkt, -3 bis 0 °C. Frost möglich",
+   "e": "⛅"
+  }
+ ],
+ "quelle": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev"
+}
