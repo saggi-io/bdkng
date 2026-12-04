@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-02T05:30",
- "von": "2026-12-02",
- "bis": "2027-04-01",
+ "stand": "2026-12-04T05:30",
+ "von": "2026-12-04",
+ "bis": "2027-04-03",
  "quelle": "Stadt Bad König, Veranstaltungskalender; Freilichtbühne Bad König (freilichtbuehne-bad-koenig.de)",
  "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/",
  "termine": [
@@ -274,6 +274,15 @@
    "ort": "Rentmeisterei, Schlossplatz 2",
    "veranstalter": "Literaturhandlung Paperback",
    "info": "Wenn sich die politische Geschichte der Bundesrepublik seit den 1960er-Jahren in einer Biografie wiederfindet, dann in der des Intellektuellen, Historikers und bekennenden Sozialisten Peter Brandt – des 1948 geborenen ältesten Sohns von Willy Brandt. Früh ging er eigene Wege, war Teil der Protestbew"
+  },
+  {
+   "datum": "2027-04-03",
+   "bis": "",
+   "uhrzeit": "19:30",
+   "titel": "Gunnar Leue: \"Der Doppelagent\". Wie Peter Schimmelpfennig die Puhdys in den Westen und James Brown nach Ostberlin brachte.",
+   "ort": "Rentmeisterei, Schlossplatz 2",
+   "veranstalter": "Literaturhandlung Paperback",
+   "info": "Wie schafften es DDR-Bands wie die Puhdys, City oder Karat, in der damaligen BRD live aufzutreten und hunderttausende Platten zu verkaufen? Hinter diesen Erfolgen steht vor allem ein Mann: Peter Schimmelpfennig. Der leidenschaftliche Musikfan, Manager und Verleger, der den Ostrock in den Westen brac"
   },
   {
    "datum": "2027-06-11",
