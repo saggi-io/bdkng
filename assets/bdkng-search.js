@@ -225,7 +225,10 @@
       var st = aktuell('verkehr', /(bahn|zug|vias|rmv|schiene)/i, 3).filter(function (x) { var tx = x.title + ' ' + (x.paragraphs || []).join(' '); return /(störung|ausfall|fällt aus|ersatzverkehr|verspät|sperr|gesperrt|bauarbeit)/i.test(tx) && !/(fährt wieder|wieder frei|endet|beendet|freigabe)/i.test(tx); });
       var h = st.length ? '<p><strong>🚆 Aktuelle Meldungen zur Odenwaldbahn</strong></p>' + treffer(st.slice(0, 3), 'verkehr')
         : '<div class="bs-hit"><h3>🚆 Odenwaldbahn</h3><p>✅ Derzeit liegen uns keine Infos über Störungen vor (Stand ' + esc(standJetzt()) + ').</p></div>';
-      return h + '<p class="bs-src">Live-Fahrplan und kurzfristige Ausfälle: <a href="https://www.vias-online.de/" target="_blank" rel="noopener">VIAS</a> · <a href="https://www.rmv.de/" target="_blank" rel="noopener">RMV</a></p>';
+      return h + '<p class="bs-src">Live-Fahrplan und kurzfristige Ausfälle: <a href="https://www.vias-online.de/" target="_blank" rel="noopener">VIAS</a> · <a href="https://www.rmv.de/" target="_blank" rel="noopener">RMV</a> · <a href="https://www.odenwaldmobil.de/news/" target="_blank" rel="noopener">odenwaldmobil</a></p>';
+    }
+    if (/\bbus(se)?\b|buslinie|busfahr|bushalte|schulbus|haltestelle|öpnv|oepnv|nahverkehr/i.test(q) && !/bürgerbus|buergerbus/i.test(q)) {
+      return '<div class="bs-hit"><h3>🚌 Bus im Odenwaldkreis</h3><p>Aktuelle Störungen und Fahrpläne findest du direkt bei odenwaldmobil.</p></div><p class="bs-src">Quelle: <a href="https://www.odenwaldmobil.de/news/" target="_blank" rel="noopener">Störungen &amp; Hinweise</a> · <a href="https://www.odenwaldmobil.de/fahrplaene/" target="_blank" rel="noopener">Fahrpläne</a></p>';
     }
     if (/sperrung|gesperrt|stau|verkehr|baustelle|umleitung|b ?45|unfall/i.test(q)) {
       var live = aktuell('verkehr', null, 2).filter(function (x) { return /^verkehr-live/.test(x.id) && !/bis Ende|202[7-9]/.test(x.title + (x.paragraphs || []).join(' ')); });
