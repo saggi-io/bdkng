@@ -121,21 +121,6 @@
     "zeit": "20:26"
   },
   {
-    "id": "2026-12-02-wetter",
-    "checked": "2026-12-02",
-    "zeit": "19:00",
-    "valid_until": "2026-12-05",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Donnerstag, 03.12.: bedeckt, 1 bis 3 °C, Regenrisiko 42 % (ca. 3 l/m²)  Freitag, 04.12.: bedeckt, 2 bis 4 °C  Samstag, 05.12.: wechselnd bewölkt, -1 bis 2 °C. Frost möglich"
-    ],
-    "source": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev",
-    "url": "https://bdkng.de"
-  },
-  {
     "id": "medien-2026-12-02-236789269",
     "checked": "2026-12-02",
     "valid_until": "2026-12-12",
@@ -614,21 +599,6 @@
     "zeit": "17:00"
   },
   {
-    "id": "medien-2026-11-23-293122031",
-    "checked": "2026-11-23",
-    "valid_until": "2026-12-03",
-    "categories": [
-      "sport"
-    ],
-    "title": "HSG Odenwald bleibt oben dran, Rodenstein verliert an Boden",
-    "paragraphs": [
-      "Die HSG Odenwald setzt sich gegen Obernburg nach der Pause ab und bleibt am Führungsquartett dran. Rodenstein verliert in Wallstadt trotz starker erster Hälfte den Anschluss."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/sport/handball/handball-odenwald-spessart/odenwald-bleibt-oben-dran-rodenstein-verliert-an-boden-6887053",
-    "zeit": "10:00"
-  },
-  {
     "id": "q-2026-11-24-mo254894855",
     "checked": "2026-11-24",
     "zeit": "10:00",
@@ -659,36 +629,6 @@
     "zeit": "07:00"
   },
   {
-    "id": "medien-2026-11-23-316098613",
-    "checked": "2026-11-23",
-    "valid_until": "2026-12-03",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Kinderbetreuung in Bad Königer Kitas soll 2027 in zwei Schritten teurer werden",
-    "paragraphs": [
-      "Eine Steigerung der Kita-Gebühren um zehn Prozent winkt das Bad Königer Parlament nicht ohne Diskussionen durch. Weitere Themen: Toilettenanlage im Kurpark und Müllblitzer."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/kinderbetreuung-in-bad-koenig-soll-teurer-werden-6923865",
-    "zeit": "20:00"
-  },
-  {
-    "id": "medien-2026-11-23-322559234",
-    "checked": "2026-11-23",
-    "valid_until": "2026-12-03",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Scheunenbrand in Bad König: Hunde retten Familie das Leben",
-    "paragraphs": [
-      "Ein verheerendes Feuer zerstörte Sonntagnacht in Bad König eine Scheune samt Lager der Laufhunderettung. Auch in Höchst und Lützelbach brannte es."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/drei-braende-im-odenwald-hunde-retten-familie-das-leben-6993409",
-    "zeit": "12:00"
-  },
-  {
     "id": "2026-11-23-polizei-6395680",
     "checked": "2026-11-23",
     "zeit": "09:59",
@@ -703,21 +643,6 @@
     ],
     "source": "Polizeipräsidium Südhessen über Presseportal · 23.11.2026, 09:12 Uhr",
     "url": "https://www.presseportal.de/blaulicht/pm/4969/6395680"
-  },
-  {
-    "id": "q-2026-11-23-mo995373643",
-    "checked": "2026-11-23",
-    "zeit": "07:00",
-    "valid_until": "2026-12-03",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Veranstaltungen",
-    "paragraphs": [
-      "Alle Details stehen in der Quelle – siehe Link."
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/veranstaltungen-2173-2026-48-0-55761744"
   },
   {
     "id": "genuss-hinweise",
