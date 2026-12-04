@@ -1,0 +1,57 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Fr. 04.12. · 19:30 Uhr",
+ "quelle": "Echo Online, Stadt Bad König, Veranstaltungskalender; FuPa",
+ "zeilen": [
+  {
+   "t": "A-Liga Odenwald: Kann VfL Michelstadt im Aufstiegsrennen weiter Druck machen?",
+   "r": "sport",
+   "k": "Sport"
+  },
+  {
+   "t": "Termine am Wochenende – alle auf bdkng.de",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Jede Spende zählt – am 4. Dezember wird verdoppelt!",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  }
+ ],
+ "morgen_ueber": "Sa. 05.12.",
+ "morgen": [
+  [
+   "☁️",
+   "Wetter",
+   "Bedeckt, -2 bis 3 °C"
+  ],
+  [
+   "📅",
+   "Termine",
+   "16:00 Uhr: Weihnachtsmarkt mit Nikolaustag"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,73 € (Michelstadt), Diesel ab 1,98 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
