@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-04-wetter",
+    "checked": "2026-12-04",
+    "zeit": "19:00",
+    "valid_until": "2026-12-07",
+    "categories": [
+      "wetter"
+    ],
+    "title": "WETTER · Die nächsten 3 Tage",
+    "paragraphs": [
+      "Samstag, 05.12.: bedeckt, -2 bis 3 °C. Frost möglich  Sonntag, 06.12.: wechselnd bewölkt, -4 bis 1 °C. Frost möglich  Montag, 07.12.: wechselnd bewölkt, -3 bis 0 °C. Frost möglich"
+    ],
+    "source": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "medien-2026-12-04-975395362",
     "checked": "2026-12-04",
     "valid_until": "2026-12-14",
