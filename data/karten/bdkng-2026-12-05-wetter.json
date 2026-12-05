@@ -1,0 +1,29 @@
+{
+ "rubrik": "wetter",
+ "titel": "Achtung: Warnung vor Frost",
+ "ueber": "Sa. 05.12. · 19:00 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Sonntag, 06.12.: wechselnd bewölkt, -4 bis 2 °C. Frost möglich",
+   "e": "⛅"
+  },
+  {
+   "t": "Montag, 07.12.: wechselnd bewölkt, -4 bis 0 °C. Frost möglich",
+   "e": "⛅"
+  },
+  {
+   "t": "Dienstag, 08.12.: bedeckt, -2 bis 2 °C. Frost möglich",
+   "e": "☁️"
+  },
+  {
+   "t": "Amtliche WARNUNG vor FROST (Sa 16:00 bis So 12:00 Uhr)",
+   "e": "⚠️"
+  },
+  {
+   "t": "Amtliche WARNUNG vor GLÄTTE (Sa 18:00 bis So 10:00 Uhr)",
+   "e": "⚠️"
+  }
+ ],
+ "quelle": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev"
+}
