@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T06:00",
+ "stand": "2026-12-05T06:00",
  "quelle": "FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -865,14 +865,6 @@
  ],
  "handball": [
   {
-   "date": "2026-12-04",
-   "time": "20:00",
-   "liga": "F-BL",
-   "team": "Frauen",
-   "home": "HSG Odenwald II",
-   "away": "HSG Kahl/Kleinostheim II"
-  },
-  {
    "date": "2026-12-05",
    "time": "15:30",
    "liga": "F-BOL",
@@ -911,9 +903,26 @@
    "team": "Männer",
    "home": "HSG Haibach/Glattbach",
    "away": "HSG Odenwald"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "17:00",
+   "liga": "F-BOL",
+   "team": "Frauen",
+   "home": "HSG Aschaffenburg 08",
+   "away": "HSG Odenwald"
   }
  ],
  "handball_ergebnisse": [
+  {
+   "date": "2026-12-04",
+   "liga": "F-BL",
+   "team": "Frauen",
+   "home": "HSG Odenwald II",
+   "away": "HSG Kahl/Kleinostheim II",
+   "hg": 26,
+   "ag": 27
+  },
   {
    "date": "2026-11-28",
    "liga": "F-BL",
@@ -925,21 +934,21 @@
   },
   {
    "date": "2026-11-28",
-   "liga": "F-BOL",
-   "team": "Frauen",
-   "home": "HSG Odenwald",
-   "away": "HSG Sulzbach/Leidersbach",
-   "hg": 24,
-   "ag": 35
-  },
-  {
-   "date": "2026-11-28",
    "liga": "M-BK-2",
    "team": "Männer",
    "home": "HSG Stockstadt/Mainaschaff II",
    "away": "HSG Odenwald III",
    "hg": 32,
    "ag": 30
+  },
+  {
+   "date": "2026-11-28",
+   "liga": "F-BOL",
+   "team": "Frauen",
+   "home": "HSG Odenwald",
+   "away": "HSG Sulzbach/Leidersbach",
+   "hg": 24,
+   "ag": 35
   },
   {
    "date": "2026-11-28",
@@ -961,24 +970,6 @@
   }
  ],
  "tischtennis": [
-  {
-   "date": "2026-11-26",
-   "time": "20:00",
-   "liga": "E2KK",
-   "verein": "TTC Kimbach",
-   "home": "KSG Hetschbach",
-   "away": "TTC Kimbach II",
-   "erg": "6:4"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "20:00",
-   "liga": "E3KK",
-   "verein": "TTC Kimbach",
-   "home": "TTC Kimbach IV",
-   "away": "SV 1908 Falken-Gesäß III",
-   "erg": "5:5"
-  },
   {
    "date": "2026-11-28",
    "time": "18:00",
@@ -1049,7 +1040,7 @@
    "verein": "TSG Bad König",
    "home": "TV 1858 Beerfelden II",
    "away": "TSG Bad König 1863",
-   "erg": ""
+   "erg": "7:3"
   },
   {
    "date": "2026-12-04",
@@ -1058,7 +1049,7 @@
    "verein": "TTC Kimbach",
    "home": "TV 1858 Beerfelden IV",
    "away": "TTC Kimbach IV",
-   "erg": ""
+   "erg": "7:3"
   },
   {
    "date": "2026-12-04",
@@ -1067,7 +1058,7 @@
    "verein": "TTC Kimbach",
    "home": "TTC Kimbach II",
    "away": "KSV Reichelsheim 1892",
-   "erg": ""
+   "erg": "1:9"
   },
   {
    "date": "2026-12-04",
@@ -1076,7 +1067,7 @@
    "verein": "RV-TTC Fürstengrund",
    "home": "SV Ober-Kainsbach II",
    "away": "RV-TTC Fürstengrund II",
-   "erg": ""
+   "erg": "10:0"
   },
   {
    "date": "2026-12-04",
@@ -1085,7 +1076,7 @@
    "verein": "TTC Kimbach",
    "home": "TV 1908 Wersau II",
    "away": "TTC Kimbach",
-   "erg": ""
+   "erg": "10:0"
   },
   {
    "date": "2026-12-05",
