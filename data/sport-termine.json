@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T19:40",
+ "stand": "2026-12-05T21:40",
  "quelle": "FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -938,8 +938,8 @@
    "team": "Männer",
    "home": "HSG Odenwald",
    "away": "HSG Aschafftal",
-   "hg": 0,
-   "ag": 0
+   "hg": 35,
+   "ag": 19
   },
   {
    "date": "2026-12-04",
