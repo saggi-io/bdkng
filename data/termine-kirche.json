@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03",
+ "stand": "2026-12-05",
  "quelle": "Bad Königer Stadtnachrichten (Kirchliche Nachrichten), LINUS WITTICH",
  "url": "https://epaper.wittich.de/frontend/mvc/catalog/by-name/2173/newest",
  "termine": [
@@ -17,7 +17,7 @@
    "datum": "2026-12-11",
    "uhrzeit": "19:00",
    "titel": "Musikalische Adventsandacht",
-   "ort": "Schlosskirche, Bad König",
+   "ort": "Schlosskirche Bad König",
    "gemeinde": "ev",
    "art": "gottesdienst",
    "info": "mit Johannes Schmidtke (Orgel) und Pfarrer Martin Hecker",
@@ -26,8 +26,8 @@
   {
    "datum": "2026-12-13",
    "uhrzeit": "09:30",
-   "titel": "Gottesdienst mit Taufe (3. Advent)",
-   "ort": "Kirche, Bad König",
+   "titel": "Gottesdienst (3. Advent)",
+   "ort": "Kirche Bad König",
    "gemeinde": "ev",
    "art": "gottesdienst",
    "info": "mit Taufe",
@@ -37,7 +37,7 @@
    "datum": "2026-12-13",
    "uhrzeit": "10:00",
    "titel": "Kindergottesdienst",
-   "ort": "Kirche, Fürstengrund",
+   "ort": "Kirche Fürstengrund",
    "gemeinde": "ev",
    "art": "gottesdienst",
    "info": "",
@@ -46,12 +46,12 @@
   {
    "datum": "2026-12-13",
    "uhrzeit": "15:00",
-   "titel": "Gottesdienst (3. Advent) mit Verabschiedung",
-   "ort": "Kirche, Zell",
+   "titel": "Gottesdienst zur Verabschiedung von Pfarrer Armin Hammes",
+   "ort": "Kirche Zell",
    "gemeinde": "ev",
    "art": "gottesdienst",
-   "info": "Entpflichtung Pfarrer Armin Hammes, anschließend Empfang",
-   "ausgabe": "2173_47_2026"
+   "info": "anschließend Empfang im Gemeindesaal Zell",
+   "ausgabe": "2173_50_2026"
   },
   {
    "datum": "2026-12-13",
@@ -75,9 +75,19 @@
   },
   {
    "datum": "2026-12-18",
+   "uhrzeit": "10:15",
+   "titel": "Weihnachtsgottesdienst der Evangelischen Kita",
+   "ort": "Schlosskirche Bad König",
+   "gemeinde": "ev",
+   "art": "gottesdienst",
+   "info": "mit Liedern und Weihnachtsmusical der Kinder; alle Bürgerinnen und Bürger eingeladen",
+   "ausgabe": "2173_50_2026"
+  },
+  {
+   "datum": "2026-12-18",
    "uhrzeit": "19:00",
    "titel": "Adventsandacht",
-   "ort": "Kirche, Bad König",
+   "ort": "Kirche Bad König",
    "gemeinde": "ev",
    "art": "gottesdienst",
    "info": "",
@@ -87,10 +97,10 @@
    "datum": "2026-12-20",
    "uhrzeit": "09:30",
    "titel": "Gottesdienst (4. Advent)",
-   "ort": "Kirche, Bad König",
+   "ort": "Kirche Bad König",
    "gemeinde": "ev",
    "art": "gottesdienst",
-   "info": "mit Kirchenchor und Kinderkirche",
+   "info": "Kirchenchor singt, Kinderkirche",
    "ausgabe": "2173_50_2026"
   },
   {
@@ -114,10 +124,20 @@
    "ausgabe": "2173_50_2026"
   },
   {
+   "datum": "2026-12-20",
+   "uhrzeit": "14:00",
+   "titel": "Andacht zum 4. Advent (Seniorennachmittag)",
+   "ort": "Gemeindesaal der Kirche Zell",
+   "gemeinde": "ev",
+   "art": "gottesdienst",
+   "info": "Seniorennachmittag mit Kaffee und Kuchen, Ortsbeirat Zell und Kirchengemeinde Zell; Anmeldung erforderlich",
+   "ausgabe": "2173_50_2026"
+  },
+  {
    "datum": "2026-12-24",
    "uhrzeit": "15:00",
    "titel": "Familiengottesdienst mit Singspiel",
-   "ort": "Kirche, Bad König",
+   "ort": "Kirche Bad König",
    "gemeinde": "ev",
    "art": "gottesdienst",
    "info": "Singspiel der Königskinder",
@@ -127,7 +147,7 @@
    "datum": "2026-12-24",
    "uhrzeit": "16:00",
    "titel": "Krabbelgottesdienst",
-   "ort": "Gemeindehaus, Bad König",
+   "ort": "Gemeindehaus Bad König",
    "gemeinde": "ev",
    "art": "gottesdienst",
    "info": "für die ganz Kleinen und ihre Familien",
@@ -140,14 +160,14 @@
    "ort": "Ev. Kirche Zell",
    "gemeinde": "ev",
    "art": "gottesdienst",
-   "info": "gestaltet von den Konfirmanden",
+   "info": "Konfirmanden gestalten das Krippenspiel",
    "ausgabe": "2173_50_2026"
   },
   {
    "datum": "2026-12-24",
    "uhrzeit": "18:00",
    "titel": "Christvesper",
-   "ort": "Kirche, Bad König",
+   "ort": "Kirche Bad König",
    "gemeinde": "ev",
    "art": "gottesdienst",
    "info": "mitgestaltet vom Posaunenchor",
@@ -157,7 +177,7 @@
    "datum": "2026-12-24",
    "uhrzeit": "18:00",
    "titel": "Heilig-Abend-Gottesdienst",
-   "ort": "Kirche, Fürstengrund",
+   "ort": "Kirche Fürstengrund",
    "gemeinde": "ev",
    "art": "gottesdienst",
    "info": "",
@@ -167,17 +187,17 @@
    "datum": "2026-12-25",
    "uhrzeit": "09:30",
    "titel": "Abendmahlsgottesdienst (1. Weihnachtstag)",
-   "ort": "Schlosskirche, Bad König",
+   "ort": "Schlosskirche Bad König",
    "gemeinde": "ev",
    "art": "gottesdienst",
-   "info": "mitgestaltet vom Posaunenchor",
+   "info": "mit Abendmahl, Posaunenchor gestaltet mit",
    "ausgabe": "2173_50_2026"
   },
   {
    "datum": "2026-12-26",
    "uhrzeit": "09:30",
    "titel": "Weihnachtsgottesdienst (2. Weihnachtstag)",
-   "ort": "Kirche, Bad König",
+   "ort": "Kirche Bad König",
    "gemeinde": "ev",
    "art": "gottesdienst",
    "info": "",
@@ -186,11 +206,11 @@
   {
    "datum": "2026-12-27",
    "uhrzeit": "09:30",
-   "titel": "Gottesdienst zum Sonntag nach Weihnachten",
-   "ort": "Schlosskirche, Bad König",
+   "titel": "Gottesdienst mit Weihnachtsliedern",
+   "ort": "Schlosskirche Bad König",
    "gemeinde": "ev",
    "art": "gottesdienst",
-   "info": "mit Weihnachtsliedern und Liedwünschen",
+   "info": "Raum für persönliche Liedwünsche",
    "ausgabe": "2173_50_2026"
   }
  ],
