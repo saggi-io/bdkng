@@ -73,21 +73,6 @@
     "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/"
   },
   {
-    "id": "2026-12-03-wetter",
-    "checked": "2026-12-03",
-    "zeit": "19:00",
-    "valid_until": "2026-12-06",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Freitag, 04.12.: bedeckt, 2 bis 4 °C  Samstag, 05.12.: wechselnd bewölkt, -1 bis 3 °C. Frost möglich  Sonntag, 06.12.: wechselnd bewölkt, -3 bis 0 °C. Frost möglich"
-    ],
-    "source": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev",
-    "url": "https://bdkng.de"
-  },
-  {
     "id": "medien-2026-12-03-945190297",
     "checked": "2026-12-03",
     "valid_until": "2026-12-10",
@@ -648,36 +633,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/christmas-lights-setzen-diesmal-auf-emotionale-botschaft-6944488",
     "zeit": "17:00"
-  },
-  {
-    "id": "q-2026-11-24-mo254894855",
-    "checked": "2026-11-24",
-    "zeit": "10:00",
-    "valid_until": "2026-12-04",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Bevölkerungsschutz Stadt Bad König",
-    "paragraphs": [
-      "Stadt Bad König BEVÖLKERUNGSSCHUTZ Gut vorbereitet für den Fall der Fälle: Bad König informiert regelmäßig zum Thema Bevölkerungsschutz: Liebe Bürgerinnen und Bürger, zusätzlich zu den Informationen in den Stadtnachrichten und in der „mein Ort App“ stellen wir Ihnen ab sofort an mehreren neu eingerichteten INFO-Punkten in öffentlichen Gebäuden kostenfrei Printpublikationen …"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/bevoelkerungsschutz-stadt-bad-koenig-2173-2026-49-0-47078220"
-  },
-  {
-    "id": "medien-2026-11-24-236790231",
-    "checked": "2026-11-24",
-    "valid_until": "2026-12-04",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Bewusster einkaufen: Wie Biohöfe im Odenwald auf Kostendruck reagieren",
-    "paragraphs": [
-      "Die Kunden sparen, das stellen Bio-Landwirte wie Alexander Kern in Ober-Mossau und Hans Trumpfheller in Momart durchaus fest. So reagieren sie auf die Zurückhaltung des Markts."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/kunden-kaufen-bewusster-ein-odenwaelder-biobauern-reagieren-6697388",
-    "zeit": "07:00"
   },
   {
     "id": "2026-11-23-polizei-6395680",
