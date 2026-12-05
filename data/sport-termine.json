@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T06:00",
+ "stand": "2026-12-05T19:40",
  "quelle": "FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -915,6 +915,33 @@
  ],
  "handball_ergebnisse": [
   {
+   "date": "2026-12-05",
+   "liga": "F-BOL",
+   "team": "Frauen",
+   "home": "HSG Odenwald",
+   "away": "HSG Kahl/Kleinostheim",
+   "hg": 41,
+   "ag": 30
+  },
+  {
+   "date": "2026-12-05",
+   "liga": "M-BL",
+   "team": "Männer",
+   "home": "HSG Odenwald II",
+   "away": "HSG Aschafftal II",
+   "hg": 50,
+   "ag": 19
+  },
+  {
+   "date": "2026-12-05",
+   "liga": "M-BOL",
+   "team": "Männer",
+   "home": "HSG Odenwald",
+   "away": "HSG Aschafftal",
+   "hg": 0,
+   "ag": 0
+  },
+  {
    "date": "2026-12-04",
    "liga": "F-BL",
    "team": "Frauen",
@@ -1085,7 +1112,7 @@
    "verein": "TTC Kimbach",
    "home": "TTC Kimbach III",
    "away": "TSV Günterfürst 1909 IV",
-   "erg": ""
+   "erg": "7:3"
   },
   {
    "date": "2026-12-09",
