@@ -92,26 +92,32 @@ def fuss(im, a=1.0, titel='bdkng.de/advent'):
 
 
 # ---------- Szenen ----------
-def s_hook(t):  # 0–2,6 s: Zahl groß ab dem ersten Bild, Schloss mit leuchtendem Türchen
-    im = HG.convert('RGBA'); d = ImageDraw.Draw(im); nr = DATA['nr']
+def s_hook(t):   # 0–2,6 s: ab dem ersten Bild die Rätselfrage groß, darunter Schloss mit leuchtendem Türchen
+    im = HG.convert("RGBA"); d = ImageDraw.Draw(im); nr = DATA["nr"]
+    frage = DATA.get("frage") or DATA.get("titel") or ""
+    # Kein "Kinnicher" in der Zeile, wenn eine Antwort selbst "Kinnich" lautet (sonst waere die Loesung verraten)
+    verraet = any("kinnich" in str(a).lower() for a in (DATA.get("antworten") or []))
+    mitte(d, 170, "Weißt du das?" if verraet else "Weißt du das, Kinnicher?", f("InterDisplay-Black.otf", 68), GOLD, 1.0, im)
+    gr = 104
+    while True:
+        fz = f("InterDisplay-Black.otf", gr); zl = umbrechen(d, frage, fz, W - 120)
+        if (len(zl) <= 4 and len(zl) * gr * 1.16 <= 480) or gr <= 56: break
+        gr -= 4
+    y = 300 + max(0, int((480 - len(zl) * gr * 1.16) / 2))
+    for z in zl:
+        mitte(d, y, z, fz, WEISS, 1.0, im); y += int(gr * 1.16)
     bw, bh = 1000, int(1000 * SCHLOSS.height / SCHLOSS.width)
-    z = 1.0 + 0.05 * t
-    bild, (x0, y0, sk) = schloss_ausschnitt(SCHLOSS.width / 2, SCHLOSS.height / 2, z, bw, bh)
-    bild = bild.convert('RGBA'); lay = Image.new('RGBA', bild.size, (0, 0, 0, 0))
+    zoom = 1.0 + 0.05 * t
+    bild, (x0, y0, sk) = schloss_ausschnitt(SCHLOSS.width / 2, SCHLOSS.height / 2, zoom, bw, bh)
+    bild = bild.convert("RGBA"); lay = Image.new("RGBA", bild.size, (0, 0, 0, 0))
     tx, ty, tw, th = tuer_box(nr)
     leuchten(lay, ((tx - x0) / sk, (ty - y0) / sk, tw / sk, th / sk), t)
     bild.alpha_composite(lay)
-    oy = 760
+    oy = 840
     im.paste(bild, ((W - bw) // 2, oy), rund(bild, 36))
-    k = KRONE.copy(); k.thumbnail((170, 170), Image.LANCZOS); im.alpha_composite(k, ((W - k.width) // 2, 120))
-    a = ease(t / 0.35)
-    mitte(d, 330, 'TÜRCHEN', f('InterDisplay-Black.otf', 92), WEISS, 1.0, im)
-    s = 1 + 0.06 * math.sin(t * 2 * math.pi * 1.1)
-    mitte(d, 420, str(nr), f('InterDisplay-Black.otf', int(250 * s)), GOLD, 1.0, im)
-    mitte(d, oy + bh + 60, '24 Türchen Heimat · Bad König', f('Inter-Bold.otf', 46), WEISS, a, im)
-    mitte(d, oy + bh + 130, DATA['datum'], f('Inter-Bold.otf', 38), GOLD, a, im)
-    return im.convert('RGB')
-
+    mitte(d, oy + bh + 55, "Türchen " + str(nr), f("InterDisplay-Black.otf", 96), GOLD, 1.0, im)
+    mitte(d, oy + bh + 180, "24 Türchen Heimat · Bad König", f("Inter-Bold.otf", 42), WEISS, 1.0, im)
+    return im.convert("RGB")
 
 def s_zoom(t, dauer=2.6):  # Kamerafahrt auf das heutige Türchen
     im = HG.convert('RGBA'); d = ImageDraw.Draw(im); nr = DATA['nr']
