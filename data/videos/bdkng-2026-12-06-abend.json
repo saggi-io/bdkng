@@ -1,0 +1,42 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "So. 06.12. · 19:30 Uhr",
+ "quelle": "Echo Online",
+ "zeilen": [
+  {
+   "t": "VfL Michelstadt unterliegt im Verfolgerduell in Bad König",
+   "r": "sport",
+   "k": "Sport"
+  }
+ ],
+ "morgen_ueber": "Mo. 07.12.",
+ "morgen": [
+  [
+   "🌫️",
+   "Wetter",
+   "Nebel, -5 bis -1 °C"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,73 € (Michelstadt), Diesel ab 1,98 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
