@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3ae8d9baf36e2841faf3@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261206T103000
 DTEND;TZID=Europe/Berlin:20261206T123000
 SUMMARY:Georg-Vetter-Museum
@@ -42,7 +42,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:99b15d67dd69f353ca5a@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261206T103000
 DTEND;TZID=Europe/Berlin:20261206T123000
 SUMMARY:Heimatmuseum Bad König
@@ -56,7 +56,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:1e96ffff26a31f93db91@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261206T140000
 DTEND;TZID=Europe/Berlin:20261206T160000
 SUMMARY:Tanz & Tee
@@ -70,7 +70,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:db1d493c0f49391eebdc@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261206T170000
 DTEND;TZID=Europe/Berlin:20261206T190000
 SUMMARY:Der Nikolaus kommt nach Fürstengrund
@@ -86,7 +86,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:13443791094e4229bb1a@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Nikolausmarkt Bad König 2026
@@ -99,7 +99,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:1ad15c228ffbb7309b09@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261211T190000
 DTEND;TZID=Europe/Berlin:20261211T210000
 SUMMARY:Musikalische Adventsandacht
@@ -113,7 +113,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:efe0d4b10df9d6c654e9@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261213T103000
 DTEND;TZID=Europe/Berlin:20261213T123000
 SUMMARY:Georg-Vetter-Museum
@@ -127,7 +127,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:83a6bfc6ea4b559f014c@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261217T143000
 DTEND;TZID=Europe/Berlin:20261217T163000
 SUMMARY:Adventscafé im Rahmen des Seniorennachmittags der AWO Tagespflege
@@ -140,7 +140,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:5bb53c94604cc3e7c30e@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261218T190000
 DTEND;TZID=Europe/Berlin:20261218T210000
 SUMMARY:Vortrag der Naturfreunde Bad König
@@ -155,7 +155,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:032fb030b9d75d80034c@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261219T120000
 DTEND;TZID=Europe/Berlin:20261219T140000
 SUMMARY:TECMUMAS Technikmuseum Bad König
@@ -171,7 +171,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:b70f5410a211403fc3ee@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261220T103000
 DTEND;TZID=Europe/Berlin:20261220T123000
 SUMMARY:Georg-Vetter-Museum
@@ -185,7 +185,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:680a8f88118a72f9df1a@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261220T103000
 DTEND;TZID=Europe/Berlin:20261220T123000
 SUMMARY:Heimatmuseum Bad König
@@ -199,7 +199,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:4fa3e4628531646cdf52@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261220T120000
 DTEND;TZID=Europe/Berlin:20261220T140000
 SUMMARY:TECMUMAS Technikmuseum Bad König
@@ -215,7 +215,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:c5a7ae950ca788102ea8@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261220T140000
 DTEND;TZID=Europe/Berlin:20261220T160000
 SUMMARY:Seniorennachmittag im Stadtteil Zell
@@ -231,7 +231,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:f8d8e4aa94af426dec30@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261220T140000
 DTEND;TZID=Europe/Berlin:20261220T160000
 SUMMARY:Tanz & Tee
@@ -245,7 +245,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:c73e9eed52319ccd19d5@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261226T180000
 DTEND;TZID=Europe/Berlin:20261226T200000
 SUMMARY:Offenes Singen der NaturFreunde Bad König
@@ -260,7 +260,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:d943984ca363c7e0871d@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261230
 SUMMARY:Silvesterturnier der TSG Bad König\, Abt. Fußball / Förderverein
@@ -278,7 +278,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:07ec6f7939208bd5040b@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261227T103000
 DTEND;TZID=Europe/Berlin:20261227T123000
 SUMMARY:Georg-Vetter-Museum
@@ -292,7 +292,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:93b2882b3541f8f9efa5@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261228T143000
 DTEND;TZID=Europe/Berlin:20261228T163000
 SUMMARY:Hüttenzauber
@@ -306,7 +306,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:d175efd9513f3805865d@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20270110T110000
 DTEND;TZID=Europe/Berlin:20270110T130000
 SUMMARY:Neujahrsempfang des OGV Bad König
@@ -320,7 +320,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:f65bb25d1de07ef617d4@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20270123T193000
 DTEND;TZID=Europe/Berlin:20270123T213000
 SUMMARY:Susanne Hasenstab und Emil Emaille präsentieren: "Ochsenmaulsalat"
@@ -339,7 +339,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:ade5779e11b91c8633e1@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20270124T110000
 DTEND;TZID=Europe/Berlin:20270124T130000
 SUMMARY:Neujahrsempfang der Stadt Bad König
@@ -353,7 +353,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:0f764c7659fddc2d1a24@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20270126T190000
 DTEND;TZID=Europe/Berlin:20270126T210000
 SUMMARY:Vortrag: "Landnutzung in Zeiten des Klimawandels"
@@ -368,7 +368,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:fbbe51c6de93a7a98774@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20270130T141100
 DTEND;TZID=Europe/Berlin:20270130T161100
 SUMMARY:Kinderfastnacht bei der TSG Bad König
@@ -382,7 +382,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:afc3226ed984381122f6@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20270130T141100
 DTEND;TZID=Europe/Berlin:20270130T161100
 SUMMARY:Kinderfastnacht der Dorfverschönerung Ober-Kinzig/Gumpersberg
@@ -396,7 +396,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:b5cf9cc37cf44892df84@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20270130T201100
 DTEND;TZID=Europe/Berlin:20270130T221100
 SUMMARY:Fastnachtsparty Vol. 2 bei der TSG Bad König
@@ -414,7 +414,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:15a5a4a0af84d475e69d@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20270213T193000
 DTEND;TZID=Europe/Berlin:20270213T213000
 SUMMARY:Mark Zak präsentiert die Stand-Up-Show: "Back to UDSSR - Warum ich
@@ -433,7 +433,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:2982e3d430d6dd7a6b34@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20270312T180000
 DTEND;TZID=Europe/Berlin:20270312T200000
 SUMMARY:Kinnicher Abend in der Kinnicher Stubb
@@ -447,7 +447,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:6979cec740e31f47a1ed@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20270313T193000
 DTEND;TZID=Europe/Berlin:20270313T213000
 SUMMARY:Peter Brandt liest aus: "Sich ändern\, um sich treu zu bleiben. Er
@@ -466,7 +466,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:487db51dac1b72596b98@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20270403T193000
 DTEND;TZID=Europe/Berlin:20270403T213000
 SUMMARY:Gunnar Leue: "Der Doppelagent". Wie Peter Schimmelpfennig die Puhdy
@@ -485,7 +485,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:93e68baad3f720beeab4@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20270611T200000
 DTEND;TZID=Europe/Berlin:20270611T220000
 SUMMARY:Pe Werner
@@ -500,7 +500,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:3ec5413f1297abe1adaa@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20270612T200000
 DTEND;TZID=Europe/Berlin:20270612T220000
 SUMMARY:The Michael Jackson Tribute Show
@@ -516,7 +516,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:94d34114a4ba2349b2e0@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20270806T200000
 DTEND;TZID=Europe/Berlin:20270806T220000
 SUMMARY:Queen Tribute Show
@@ -532,7 +532,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:8ac5b1da311baa507f0c@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20270828T200000
 DTEND;TZID=Europe/Berlin:20270828T220000
 SUMMARY:Edelle – A Night About Adele
@@ -547,7 +547,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:de9b60a4379e624f8fda@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20270829T200000
 DTEND;TZID=Europe/Berlin:20270829T220000
 SUMMARY:ANDERS – A-cappella-Deutschpoeten
@@ -562,7 +562,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:c44f0424484ca8ee9fa5@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261202T160000
 DTEND;TZID=Europe/Berlin:20261202T180000
 SUMMARY:Budenzauber auf der Weihnachtsmarkt-Terrasse (bis 19 Uhr) – Weihn
@@ -577,7 +577,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:8a2fde72be9dc191af6d@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261203T170000
 DTEND;TZID=Europe/Berlin:20261203T190000
 SUMMARY:XL-Hähnchen-Tag (Abholung 17-20 Uhr\, Vorbestellung bis 14 Uhr)
@@ -590,7 +590,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:9fca4ec3b2ec471de87a@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Fritto\, forno e Peroni? – Apulischer Abend im Ristorante Wandelh
@@ -605,7 +605,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:9abd6b9b0649a005dd9b@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Black & Lecker: Anstich dunkler Doppelbock mit winterlichem Rollbra
@@ -619,7 +619,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:b7e36b1ec3a3a9a48cfc@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261205T140000
 DTEND;TZID=Europe/Berlin:20261205T160000
 SUMMARY:Annorlunda Dekoladen: Verkauf mit Lebkuchen und Glögg
@@ -632,7 +632,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:b95fd34f9e7794a9745f@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261205T170000
 DTEND;TZID=Europe/Berlin:20261205T190000
 SUMMARY:Büdchenzauber am Café ENDLICH – Glühwein\, Schmalzbrote\, hei
@@ -646,7 +646,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:fcb8fb2f7f381a7e37f5@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261209T160000
 DTEND;TZID=Europe/Berlin:20261209T180000
 SUMMARY:Budenzauber auf der Weihnachtsmarkt-Terrasse (bis 19 Uhr) – Weihn
@@ -661,7 +661,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:a3ea6d7b3d156b8f7546@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261216T160000
 DTEND;TZID=Europe/Berlin:20261216T180000
 SUMMARY:Budenzauber auf der Weihnachtsmarkt-Terrasse (bis 19 Uhr) – Weihn
@@ -676,7 +676,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:b81766175dc45c0f1f2f@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261217T170000
 DTEND;TZID=Europe/Berlin:20261217T190000
 SUMMARY:XL-Hähnchen-Tag (Abholung 17-20 Uhr\, Vorbestellung bis 14 Uhr)
@@ -689,7 +689,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:f275014d02994321038f@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261223T160000
 DTEND;TZID=Europe/Berlin:20261223T180000
 SUMMARY:Budenzauber auf der Weihnachtsmarkt-Terrasse (bis 19 Uhr) – Weihn
@@ -704,7 +704,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:4a859b3e59a343f9546a@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20270114T193000
 DTEND;TZID=Europe/Berlin:20270114T213000
 SUMMARY:Außerordentliche Mitgliederversammlung der TSG Bad König
@@ -717,7 +717,7 @@ URL:https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungs
 END:VEVENT
 BEGIN:VEVENT
 UID:a3141a95424818762f3d@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261208T193000
 DTEND;TZID=Europe/Berlin:20261208T203000
 SUMMARY:⛪ Adventsandacht am Adventsfenster (ev.)
@@ -729,7 +729,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:19dcbce9c963856f571d@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261211T190000
 DTEND;TZID=Europe/Berlin:20261211T200000
 SUMMARY:⛪ Musikalische Adventsandacht (ev.)
@@ -741,7 +741,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:790b4775d99e5deee0c0@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261213T093000
 DTEND;TZID=Europe/Berlin:20261213T103000
 SUMMARY:⛪ Gottesdienst (3. Advent) (ev.)
@@ -752,7 +752,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:a25cc474d319f5233708@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261213T100000
 DTEND;TZID=Europe/Berlin:20261213T110000
 SUMMARY:⛪ Kindergottesdienst (ev.)
@@ -763,7 +763,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:e35c21e2a37aba31e592@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261213T150000
 DTEND;TZID=Europe/Berlin:20261213T160000
 SUMMARY:⛪ Gottesdienst zur Verabschiedung von Pfarrer Armin Hammes (ev.)
@@ -774,7 +774,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:729b674b82a6cdb3bc36@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261213T150000
 DTEND;TZID=Europe/Berlin:20261213T160000
 SUMMARY:⛪ Gottesdienst zur Verabschiedung von Pfarrer Armin Hammes (ev.)
@@ -785,7 +785,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:1e1e6cbcd1312798d63f@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261218T101500
 DTEND;TZID=Europe/Berlin:20261218T111500
 SUMMARY:⛪ Weihnachtsgottesdienst der Evangelischen Kita Bad König (ev.)
@@ -796,7 +796,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:f0fff55dcc1aea9dd93c@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261218T101500
 DTEND;TZID=Europe/Berlin:20261218T111500
 SUMMARY:⛪ Weihnachtsgottesdienst der Evangelischen Kita (ev.)
@@ -808,7 +808,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:d921b7ae0f45b5178e6d@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261218T190000
 DTEND;TZID=Europe/Berlin:20261218T200000
 SUMMARY:⛪ Adventsandacht (ev.)
@@ -819,7 +819,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:10e1c8126252647aad40@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261220T093000
 DTEND;TZID=Europe/Berlin:20261220T103000
 SUMMARY:⛪ Gottesdienst (4. Advent) (ev.)
@@ -830,7 +830,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:3bc532b92739e59ffcb0@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261220T140000
 DTEND;TZID=Europe/Berlin:20261220T150000
 SUMMARY:⛪ Andacht im Rahmen des Seniorennachmittags (ev.)
@@ -842,7 +842,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:fa17ae307321fedbf6a3@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261220T140000
 DTEND;TZID=Europe/Berlin:20261220T150000
 SUMMARY:⛪ Andacht zum 4. Advent (Seniorennachmittag)
@@ -854,7 +854,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:a495f14310b1a1138099@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261220T140000
 DTEND;TZID=Europe/Berlin:20261220T150000
 SUMMARY:⛪ Andacht zum 4. Advent (Seniorennachmittag) (ev.)
@@ -866,7 +866,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:55c02dc327d934ab9b18@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261224T150000
 DTEND;TZID=Europe/Berlin:20261224T160000
 SUMMARY:⛪ Familiengottesdienst mit Singspiel (ev.)
@@ -877,7 +877,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:35cb8250e68f7b88a579@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261224T160000
 DTEND;TZID=Europe/Berlin:20261224T170000
 SUMMARY:⛪ Krabbelgottesdienst (ev.)
@@ -888,7 +888,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:cb633c62bfe6bffa67c3@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261224T173000
 DTEND;TZID=Europe/Berlin:20261224T183000
 SUMMARY:⛪ Gottesdienst mit Krippenspiel (ev.)
@@ -899,7 +899,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:a8dd62944aa1978348a9@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261224T180000
 DTEND;TZID=Europe/Berlin:20261224T190000
 SUMMARY:⛪ Christvesper (ev.)
@@ -910,7 +910,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:78c0e8515796265612e3@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261224T180000
 DTEND;TZID=Europe/Berlin:20261224T190000
 SUMMARY:⛪ Heilig-Abend-Gottesdienst (ev.)
@@ -921,7 +921,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:6f3a4238cbabef11c8e5@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261225T093000
 DTEND;TZID=Europe/Berlin:20261225T103000
 SUMMARY:⛪ Abendmahlsgottesdienst (1. Weihnachtstag) (ev.)
@@ -932,7 +932,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:917ec4ef9f179e5ab255@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261226T093000
 DTEND;TZID=Europe/Berlin:20261226T103000
 SUMMARY:⛪ Weihnachtsgottesdienst (2. Weihnachtstag) (ev.)
@@ -943,7 +943,7 @@ URL:https://bdkng.de/termine.html#kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:e1c9d14372be5874e2eb@bdkng.de
-DTSTAMP:20261206T050109Z
+DTSTAMP:20261206T134007Z
 DTSTART;TZID=Europe/Berlin:20261227T093000
 DTEND;TZID=Europe/Berlin:20261227T103000
 SUMMARY:⛪ Gottesdienst mit Weihnachtsliedern (ev.)
