@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-06-wetter",
+    "checked": "2026-12-06",
+    "zeit": "19:00",
+    "valid_until": "2026-12-09",
+    "categories": [
+      "wetter"
+    ],
+    "title": "WETTER · Die nächsten 3 Tage",
+    "paragraphs": [
+      "Montag, 07.12.: neblig, -4 bis -1 °C. Frost möglich  Dienstag, 08.12.: bedeckt, -3 bis 0 °C, Regenrisiko 38 % (ca. 1 l/m²). Frost möglich  Mittwoch, 09.12.: bedeckt, 0 bis 5 °C, Regenrisiko 68 % (ca. 8 l/m²). Frost möglich",
+      "Amtliche WARNUNG vor FROST (So 17:00 bis Mo 10:00 Uhr)"
+    ],
+    "source": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "medien-2026-12-06-975515575",
     "checked": "2026-12-06",
     "valid_until": "2026-12-16",
