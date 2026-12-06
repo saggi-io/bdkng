@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T21:40",
+ "stand": "2026-12-06T06:00",
  "quelle": "FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -865,30 +865,6 @@
  ],
  "handball": [
   {
-   "date": "2026-12-05",
-   "time": "15:30",
-   "liga": "F-BOL",
-   "team": "Frauen",
-   "home": "HSG Odenwald",
-   "away": "HSG Kahl/Kleinostheim"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "17:30",
-   "liga": "M-BL",
-   "team": "Männer",
-   "home": "HSG Odenwald II",
-   "away": "HSG Aschafftal II"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "19:30",
-   "liga": "M-BOL",
-   "team": "Männer",
-   "home": "HSG Odenwald",
-   "away": "HSG Aschafftal"
-  },
-  {
    "date": "2026-12-12",
    "time": "13:00",
    "liga": "F-BL",
@@ -961,15 +937,6 @@
   },
   {
    "date": "2026-11-28",
-   "liga": "M-BK-2",
-   "team": "Männer",
-   "home": "HSG Stockstadt/Mainaschaff II",
-   "away": "HSG Odenwald III",
-   "hg": 32,
-   "ag": 30
-  },
-  {
-   "date": "2026-11-28",
    "liga": "F-BOL",
    "team": "Frauen",
    "home": "HSG Odenwald",
@@ -979,12 +946,12 @@
   },
   {
    "date": "2026-11-28",
-   "liga": "M-BOL",
+   "liga": "M-BK-2",
    "team": "Männer",
-   "home": "HSG Odenwald",
-   "away": "HSG Sulzbach/Leidersbach",
-   "hg": 43,
-   "ag": 29
+   "home": "HSG Stockstadt/Mainaschaff II",
+   "away": "HSG Odenwald III",
+   "hg": 32,
+   "ag": 30
   },
   {
    "date": "2026-11-28",
@@ -994,6 +961,15 @@
    "away": "HSG Odenwald II",
    "hg": 45,
    "ag": 28
+  },
+  {
+   "date": "2026-11-28",
+   "liga": "M-BOL",
+   "team": "Männer",
+   "home": "HSG Odenwald",
+   "away": "HSG Sulzbach/Leidersbach",
+   "hg": 43,
+   "ag": 29
   }
  ],
  "tischtennis": [
@@ -1179,22 +1155,6 @@
   }
  ],
  "leichtathletik": [
-  {
-   "date": "2026-12-05",
-   "time": "10:00",
-   "titel": "Hallensportfest Bad König",
-   "veranstalter": "TSG Bad König",
-   "ort": "Sportzentrum Bad König",
-   "url": "https://odenwald.hlv.de/home/veranstaltungen/sportveranstaltungen"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "11:00",
-   "titel": "Hammerwettkampf",
-   "veranstalter": "LSG Goldener Grund Selters/Ts.",
-   "ort": "Alter Sportplatz Selters (Taunus) - Hallensportfest Bad König",
-   "url": "https://odenwald.hlv.de/home/veranstaltungen/sportveranstaltungen"
-  },
   {
    "date": "2027-01-16",
    "time": "",
