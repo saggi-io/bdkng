@@ -1,14 +1,7 @@
 {
- "stand": "2026-12-06T06:00",
+ "stand": "2026-12-06T17:40",
  "quelle": "FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
  "spiele": [
-  {
-   "date": "2026-12-06",
-   "time": "14:00",
-   "home": "SG Bad König/Zell",
-   "away": "VfL Michelstadt",
-   "team": "m1"
-  },
   {
    "date": "2027-02-14",
    "time": "13:00",
@@ -382,6 +375,14 @@
   }
  ],
  "ergebnisse": [
+  {
+   "date": "2026-12-06",
+   "home": "SG Bad König/Zell",
+   "away": "VfL Michelstadt",
+   "hg": 3,
+   "ag": 2,
+   "team": "m1"
+  },
   {
    "date": "2026-11-29",
    "home": "FSV Erbach",
@@ -853,14 +854,6 @@
    "team": "k1",
    "hg": 3,
    "ag": 0
-  },
-  {
-   "date": "2026-08-12",
-   "home": "SG Bad König/Zell",
-   "away": "GSV Breitenbrunn",
-   "hg": 2,
-   "ag": 3,
-   "team": "m1"
   }
  ],
  "handball": [
