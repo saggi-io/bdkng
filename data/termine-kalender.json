@@ -1,19 +1,10 @@
 {
- "stand": "2026-12-04T05:30",
- "von": "2026-12-04",
- "bis": "2027-04-03",
+ "stand": "2026-12-06T05:30",
+ "von": "2026-12-06",
+ "bis": "2027-04-05",
  "quelle": "Stadt Bad König, Veranstaltungskalender; Freilichtbühne Bad König (freilichtbuehne-bad-koenig.de)",
  "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/",
  "termine": [
-  {
-   "datum": "2026-12-05",
-   "bis": "",
-   "uhrzeit": "16:00",
-   "titel": "Weihnachtsmarkt mit Nikolaustag",
-   "ort": "Sportlerheim Ober-Kinzig",
-   "veranstalter": "Dorfverschönerungsverein Ober-Kinzig/Gumpersberg",
-   "info": ""
-  },
   {
    "datum": "2026-12-06",
    "bis": "",
