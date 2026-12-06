@@ -1,5 +1,20 @@
 [
   {
+    "id": "medien-2026-12-06-975515575",
+    "checked": "2026-12-06",
+    "valid_until": "2026-12-16",
+    "categories": [
+      "sport"
+    ],
+    "title": "VfL Michelstadt unterliegt im Verfolgerduell in Bad König",
+    "paragraphs": [
+      "Die FSV Erbach geht als Spitzenreiter der A-Liga Odenwald in die Winterpause. Verfolger VfL Michelstadt patzt gegen die SG Bad König/Zell. Die B-Liga-Spiele fallen aus."
+    ],
+    "source": "Echo Online",
+    "url": "https://www.echo-online.de/sport/fussball/fussball-odenwald/vfl-michelstadt-unterliegt-im-verfolgerduell-in-bad-koenig-7134132",
+    "zeit": "18:00"
+  },
+  {
     "id": "2026-12-05-wetter",
     "checked": "2026-12-05",
     "zeit": "19:00",
