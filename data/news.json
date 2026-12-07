@@ -1,5 +1,20 @@
 [
   {
+    "id": "medien-2026-12-07-979240533",
+    "checked": "2026-12-07",
+    "valid_until": "2026-12-17",
+    "categories": [
+      "aktuell"
+    ],
+    "title": "15.000 LEDs: Familie Papagni verwandelt ihr Haus in Etzen-Gesäß in Winterwelt",
+    "paragraphs": [
+      "Nicole Papagni schmückt gern: Immer wieder bremsen Autofahrer, die am Haus der Odenwälder Großfamilie im Bad Königer Stadtteil Etzen-Gesäß vorbeifahren. Das ist der Grund."
+    ],
+    "source": "Echo Online",
+    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/winterwunderland-familie-in-etzen-gesaess-im-weihnachtsfieber-7175270",
+    "zeit": "11:00"
+  },
+  {
     "id": "bahn-2026-12-07",
     "checked": "2026-12-07",
     "zeit": "11:00",
