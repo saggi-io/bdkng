@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T17:40",
+ "stand": "2026-12-07T06:00",
  "quelle": "FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -918,72 +918,9 @@
    "away": "HSG Kahl/Kleinostheim II",
    "hg": 26,
    "ag": 27
-  },
-  {
-   "date": "2026-11-28",
-   "liga": "F-BL",
-   "team": "Frauen",
-   "home": "HSG Odenwald II",
-   "away": "HSG Sulzbach/Leidersbach II",
-   "hg": 38,
-   "ag": 31
-  },
-  {
-   "date": "2026-11-28",
-   "liga": "F-BOL",
-   "team": "Frauen",
-   "home": "HSG Odenwald",
-   "away": "HSG Sulzbach/Leidersbach",
-   "hg": 24,
-   "ag": 35
-  },
-  {
-   "date": "2026-11-28",
-   "liga": "M-BK-2",
-   "team": "Männer",
-   "home": "HSG Stockstadt/Mainaschaff II",
-   "away": "HSG Odenwald III",
-   "hg": 32,
-   "ag": 30
-  },
-  {
-   "date": "2026-11-28",
-   "liga": "M-BL",
-   "team": "Männer",
-   "home": "HSG Stockstadt/Mainaschaff",
-   "away": "HSG Odenwald II",
-   "hg": 45,
-   "ag": 28
-  },
-  {
-   "date": "2026-11-28",
-   "liga": "M-BOL",
-   "team": "Männer",
-   "home": "HSG Odenwald",
-   "away": "HSG Sulzbach/Leidersbach",
-   "hg": 43,
-   "ag": 29
   }
  ],
  "tischtennis": [
-  {
-   "date": "2026-11-28",
-   "time": "18:00",
-   "liga": "E3KK",
-   "verein": "RV-TTC Fürstengrund",
-   "home": "SG Sandbach VI",
-   "away": "RV-TTC Fürstengrund III",
-   "erg": "1:9"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "19:00",
-   "liga": "EKL",
-   "verein": "TSG Bad König",
-   "home": "TSG Bad König 1863",
-   "away": "RV-TTC Fürstengrund",
-   "erg": "6:4"
-  },
   {
    "date": "2026-12-01",
    "time": "20:00",
@@ -1005,20 +942,20 @@
   {
    "date": "2026-12-03",
    "time": "20:00",
-   "liga": "EKL",
-   "verein": "RV-TTC Fürstengrund",
-   "home": "TTC Mümling-Grumbach II",
-   "away": "RV-TTC Fürstengrund",
-   "erg": "8:2"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "20:00",
    "liga": "E3KK",
    "verein": "RV-TTC Fürstengrund",
    "home": "RV-TTC Fürstengrund III",
    "away": "SG Sandbach V",
    "erg": "4:6"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "20:00",
+   "liga": "EKL",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "TTC Mümling-Grumbach II",
+   "away": "RV-TTC Fürstengrund",
+   "erg": "8:2"
   },
   {
    "date": "2026-12-03",
@@ -1122,19 +1059,19 @@
   {
    "date": "2026-12-11",
    "time": "20:00",
-   "liga": "E3KK",
+   "liga": "E1KK",
    "verein": "RV-TTC Fürstengrund",
-   "home": "SV Ober-Kainsbach IV",
-   "away": "RV-TTC Fürstengrund III",
+   "home": "RV-TTC Fürstengrund II",
+   "away": "TTC Langen-Brombach IV",
    "erg": ""
   },
   {
    "date": "2026-12-11",
    "time": "20:00",
-   "liga": "E1KK",
+   "liga": "E3KK",
    "verein": "RV-TTC Fürstengrund",
-   "home": "RV-TTC Fürstengrund II",
-   "away": "TTC Langen-Brombach IV",
+   "home": "SV Ober-Kainsbach IV",
+   "away": "RV-TTC Fürstengrund III",
    "erg": ""
   },
   {
