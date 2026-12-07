@@ -1,5 +1,20 @@
 [
   {
+    "id": "medien-2026-12-07-976590037",
+    "checked": "2026-12-07",
+    "valid_until": "2026-12-17",
+    "categories": [
+      "sport"
+    ],
+    "title": "Handball: Frauen der HSG Odenwald bezwingen die HSG Kahl/Kleinostheim",
+    "paragraphs": [
+      "Handball-Bezirksoberligist HSG Odenwald bleibt durch den Sieg gegen Kahl oben dabei. Ein Zwischenspurt ebnet den Odenwälderinnen den Weg zum doppelten Punktgewinn."
+    ],
+    "source": "Echo Online",
+    "url": "https://www.echo-online.de/sport/handball/handball-odenwald-spessart/frauen-der-hsg-odenwald-zurueck-in-der-erfolgsspur-7149354",
+    "zeit": "19:00"
+  },
+  {
     "id": "2026-12-07-wetter",
     "checked": "2026-12-07",
     "zeit": "19:00",
