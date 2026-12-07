@@ -1,5 +1,21 @@
 [
   {
+    "id": "bahn-2026-12-07",
+    "checked": "2026-12-07",
+    "zeit": "11:00",
+    "valid_until": "2026-12-07",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "Odenwaldbahn: Zugausfall ab Bad König",
+    "paragraphs": [
+      "RB 82 (Zug 25167) Bad König → Erbach, 12:35: fällt aus",
+      "Stand: 07.12.2026, 11:00 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
+    ],
+    "source": "Echtzeitdaten der Deutschen Bahn",
+    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
+  },
+  {
     "id": "wetter-rueckblick-2026-11-30",
     "checked": "2026-12-07",
     "zeit": "06:30",
@@ -21,22 +37,6 @@
     ],
     "source": "Deutscher Wetterdienst (DWD), Messwerte über Bright Sky",
     "url": "https://brightsky.dev/"
-  },
-  {
-    "id": "bahn-2026-12-07",
-    "checked": "2026-12-07",
-    "zeit": "05:00",
-    "valid_until": "2026-12-07",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Zugausfall ab Bad König",
-    "paragraphs": [
-      "RB 81 (Zug 25214) Bad König → Darmstadt Hbf, 05:47: fällt aus",
-      "Stand: 07.12.2026, 05:00 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
   },
   {
     "id": "2026-12-06-wetter",
