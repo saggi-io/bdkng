@@ -1,55 +1,7 @@
 {
- "stand": "2026-12-02",
+ "stand": "2026-12-07",
  "quelle": "Von BDKNG eingetragen (z. B. aus Beiträgen von Vereinen und Geschäften)",
  "termine": [
-  {
-   "datum": "2026-12-02",
-   "bis": "",
-   "uhrzeit": "16:00",
-   "titel": "Budenzauber auf der Weihnachtsmarkt-Terrasse (bis 19 Uhr) – Weihnachtsmusik, Leckereien wie auf dem Weihnachtsmarkt, warme Decken; bei Kälte auch drinnen im Café & Restaurant „Parkblick“",
-   "ort": "Residenz & Hotel „Am Kurpark“ Bad König",
-   "quelle": "Residenz & Hotel „Am Kurpark“ (Facebook)"
-  },
-  {
-   "datum": "2026-12-03",
-   "bis": "",
-   "uhrzeit": "17:00",
-   "titel": "XL-Hähnchen-Tag (Abholung 17-20 Uhr, Vorbestellung bis 14 Uhr)",
-   "ort": "Eulbacher Hof, Königer Straße 16, Bad König-Zell",
-   "quelle": "Eulbacher Hof (Facebook)"
-  },
-  {
-   "datum": "2026-12-04",
-   "bis": "",
-   "uhrzeit": "",
-   "titel": "Fritto, forno e Peroni? – Apulischer Abend im Ristorante Wandelhalle: Panzerotto, Focaccia und Francesina mit Peroni-Bier für 15,90 € (Reservierung 01516 8593998)",
-   "ort": "Ristorante Wandelhalle, Elisabethenstraße 7",
-   "quelle": "Ristorante Wandelhalle (Flyer)"
-  },
-  {
-   "datum": "2026-12-04",
-   "bis": "",
-   "uhrzeit": "",
-   "titel": "Black & Lecker: Anstich dunkler Doppelbock mit winterlichem Rollbraten",
-   "ort": "Fafnirkeller, Brauereiausschank Bannenberger, Bad König",
-   "quelle": "Bannenberger Brauerei (Instagram)"
-  },
-  {
-   "datum": "2026-12-05",
-   "bis": "",
-   "uhrzeit": "14:00",
-   "titel": "Annorlunda Dekoladen: Verkauf mit Lebkuchen und Glögg",
-   "ort": "Holztechnik Kling, Schwimmbadstraße 20, Bad König",
-   "quelle": "Annorlunda Dekoladen Bad König (Facebook)"
-  },
-  {
-   "datum": "2026-12-05",
-   "bis": "",
-   "uhrzeit": "17:00",
-   "titel": "Büdchenzauber am Café ENDLICH – Glühwein, Schmalzbrote, heiße Würstchen und Brezeln (bis 21 Uhr)",
-   "ort": "Café ENDLICH, Schulstraße 3",
-   "quelle": "Café ENDLICH (Flyer)"
-  },
   {
    "datum": "2026-12-09",
    "bis": "",
@@ -73,6 +25,14 @@
    "titel": "XL-Hähnchen-Tag (Abholung 17-20 Uhr, Vorbestellung bis 14 Uhr)",
    "ort": "Eulbacher Hof, Königer Straße 16, Bad König-Zell",
    "quelle": "Eulbacher Hof (Facebook)"
+  },
+  {
+   "datum": "2026-12-19",
+   "bis": "",
+   "uhrzeit": "15:00",
+   "titel": "Geräucherte Forellen: Abholung",
+   "ort": "",
+   "quelle": "Angelverein (Facebook)"
   },
   {
    "datum": "2026-12-23",
