@@ -1,46 +1,10 @@
 {
- "stand": "2026-12-06T05:30",
- "von": "2026-12-06",
- "bis": "2027-04-05",
+ "stand": "2026-12-07T05:30",
+ "von": "2026-12-07",
+ "bis": "2027-04-06",
  "quelle": "Stadt Bad König, Veranstaltungskalender; Freilichtbühne Bad König (freilichtbuehne-bad-koenig.de)",
  "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/",
  "termine": [
-  {
-   "datum": "2026-12-06",
-   "bis": "",
-   "uhrzeit": "10:30",
-   "titel": "Georg-Vetter-Museum",
-   "ort": "Georg-Vetter-Museum, Alexanderstraße 2",
-   "veranstalter": "",
-   "info": "Frau Traudel Uhrig führt Sie gerne durch die Ausstellung"
-  },
-  {
-   "datum": "2026-12-06",
-   "bis": "",
-   "uhrzeit": "10:30",
-   "titel": "Heimatmuseum Bad König",
-   "ort": "Schlosshof, Schlossplatz 3",
-   "veranstalter": "Heimat- und Geschichtsverein Bad König e.V.",
-   "info": "Eingang Schlosshof"
-  },
-  {
-   "datum": "2026-12-06",
-   "bis": "",
-   "uhrzeit": "14:00",
-   "titel": "Tanz & Tee",
-   "ort": "Wandelhalle Bad König",
-   "veranstalter": "Kurgesellschaft Bad König",
-   "info": ""
-  },
-  {
-   "datum": "2026-12-06",
-   "bis": "",
-   "uhrzeit": "17:00",
-   "titel": "Der Nikolaus kommt nach Fürstengrund",
-   "ort": "Oberdorf / Dorfgemeinschaftshaus Fürstengrund",
-   "veranstalter": "RV-TTC",
-   "info": "Der Laternenumzug startet um 17 Uhr ab Oberdorf und läuft dann für die Bescherung bis zum DGH. Für das leibwliche Wohl ist bestens gesorgt."
-  },
   {
    "datum": "2026-12-11",
    "bis": "2026-12-13",
