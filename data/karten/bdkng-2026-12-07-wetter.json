@@ -1,0 +1,33 @@
+{
+ "rubrik": "wetter",
+ "titel": "Achtung: Warnung vor Markanter Glätte",
+ "ueber": "Mo. 07.12. · 19:00 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Dienstag, 08.12.: bedeckt, -4 bis 0 °C, Regenrisiko 38 % (ca. 1 l/m²). Frost möglich",
+   "e": "☁️"
+  },
+  {
+   "t": "Mittwoch, 09.12.: Regen, 0 bis 5 °C, Regenrisiko 69 % (ca. 6 l/m²). Frost möglich",
+   "e": "🌧️"
+  },
+  {
+   "t": "Donnerstag, 10.12.: Regen, 5 bis 7 °C, Regenrisiko 69 % (ca. 9 l/m²)",
+   "e": "🌧️"
+  },
+  {
+   "t": "Amtliche WARNUNG vor MARKANTER GLÄTTE (Di 06:00 bis Mi 00:00 Uhr)",
+   "e": "⚠️"
+  },
+  {
+   "t": "Amtliche WARNUNG vor FROST (Mo 16:00 bis Di 11:00 Uhr)",
+   "e": "⚠️"
+  },
+  {
+   "t": "Amtliche WARNUNG vor GLÄTTE (Mo 16:00 bis Di 06:00 Uhr)",
+   "e": "⚠️"
+  }
+ ],
+ "quelle": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev"
+}
