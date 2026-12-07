@@ -31,22 +31,6 @@
     "zeit": "18:00"
   },
   {
-    "id": "2026-12-05-wetter",
-    "checked": "2026-12-05",
-    "zeit": "19:00",
-    "valid_until": "2026-12-08",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Sonntag, 06.12.: wechselnd bewölkt, -4 bis 2 °C. Frost möglich  Montag, 07.12.: wechselnd bewölkt, -4 bis 0 °C. Frost möglich  Dienstag, 08.12.: bedeckt, -2 bis 2 °C. Frost möglich",
-      "Amtliche WARNUNG vor FROST (Sa 16:00 bis So 12:00 Uhr)  Amtliche WARNUNG vor GLÄTTE (Sa 18:00 bis So 10:00 Uhr)"
-    ],
-    "source": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev",
-    "url": "https://bdkng.de"
-  },
-  {
     "id": "medien-2026-12-04-975395362",
     "checked": "2026-12-04",
     "valid_until": "2026-12-14",
@@ -387,21 +371,6 @@
     "url": "https://brightsky.dev/"
   },
   {
-    "id": "2026-11-29-news-211292130",
-    "checked": "2026-11-29",
-    "zeit": "21:31",
-    "valid_until": "2026-12-06",
-    "categories": [
-      "sport"
-    ],
-    "title": "Handball: Die Ergebnisse vom Wochenende",
-    "paragraphs": [
-      "Handball\n• Sa 28.11. · Frauen II: HSG Odenwald II – HSG Sulzbach/Leidersbach II 38:31\n• Sa 28.11. · Frauen: HSG Odenwald – HSG Sulzbach/Leidersbach 24:35\n• Sa 28.11. · Männer III: HSG Stockstadt/Mainaschaff II – HSG Odenwald III 32:30\n• Sa 28.11. · Männer: HSG Odenwald – HSG Sulzbach/Leidersbach 43:29\n• Sa 28.11. · Männer II: HSG Stockstadt/Mainaschaff – HSG Odenwald II 45:28"
-    ],
-    "source": "nuLiga Handball (HHV)",
-    "url": "https://bdkng.de"
-  },
-  {
     "id": "2026-11-29-muell",
     "checked": "2026-11-29",
     "zeit": "19:05",
@@ -422,22 +391,6 @@
     ],
     "source": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2026",
     "url": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2026"
-  },
-  {
-    "id": "2026-11-29-sport",
-    "checked": "2026-11-29",
-    "zeit": "18:31",
-    "valid_until": "2026-12-06",
-    "categories": [
-      "sport"
-    ],
-    "title": "Fußball: Die Ergebnisse vom Wochenende",
-    "paragraphs": [
-      "Fußball\n• So 29.11. · SG 1a: FSV Erbach – SG Bad König/Zell 6:1",
-      "Nächste Fußballspiele\n• So 06.12., 14:00 Uhr: SG Bad König/Zell – VfL Michelstadt\n• Do 18.02., 19:30 Uhr: FC Finkenbachtal II – SpVgg Kinzigtal II\n• So 21.02., 14:30 Uhr: GSV Breitenbrunn – SG Bad König/Zell\n• So 21.02., 14:30 Uhr: SpVgg Kinzigtal – TSV Bullau"
-    ],
-    "source": "FuPa",
-    "url": "https://bdkng.de"
   },
   {
     "id": "medien-2026-11-29-946917206",
@@ -560,36 +513,6 @@
     ],
     "source": "Bad Königer Stadtnachrichten (meinOrt)",
     "url": "https://meinort.de/bad-koenig/neues/veranstaltungen-2173-2026-49-0-55180149"
-  },
-  {
-    "id": "q-2026-11-26-mo199697334",
-    "checked": "2026-11-26",
-    "zeit": "12:00",
-    "valid_until": "2026-12-06",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Hofweihnacht Etzen-Gesäß",
-    "paragraphs": [
-      "Alle Details stehen in der Quelle – siehe Link."
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/hofweihnacht-etzen-gesaess-2173-2026-50-0-47124612"
-  },
-  {
-    "id": "medien-2026-11-26-285739540",
-    "checked": "2026-11-26",
-    "valid_until": "2026-12-06",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Neue SPD-Spitze Gernot Hofmann will Bad König sozial stärken",
-    "paragraphs": [
-      "Politische Köpfe: Der neue SPD‑Fraktionsvorsitzende in Bad König hat ein soziales Gewissen, das ihn in der Kommunalpolitik immer wieder antreibt. Das sind seine Ziele."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/hofmann-man-muss-was-tun-damits-auch-anderen-gut-geht-6807627",
-    "zeit": "10:00"
   },
   {
     "id": "2026-11-23-polizei-6395680",
