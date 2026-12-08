@@ -1,0 +1,41 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Di. 08.12. · 19:30 Uhr",
+ "quelle": "BDKNG",
+ "zeilen": [],
+ "morgen_ueber": "Mi. 09.12.",
+ "morgen": [
+  [
+   "☁️",
+   "Wetter",
+   "Bedeckt, 0 bis 4 °C, 4,6 l/m²"
+  ],
+  [
+   "🗑️",
+   "Müll",
+   "Papier: mehrere Ortsteile"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,72 € (Höchst), Diesel ab 1,95 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
