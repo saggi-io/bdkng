@@ -142,46 +142,55 @@ def s_zoom(t, dauer=2.6):  # Kamerafahrt auf das heutige Türchen
     return im.convert('RGB')
 
 
-def s_raetsel(t):  # Rätsel des Tages, Antworten nacheinander, KEINE Lösung
+def s_raetsel(t):
+    # Platz fuer die Social-Media-Bedienelemente rechts und die Beschreibung unten lassen.
     im = HG.convert('RGBA'); d = ImageDraw.Draw(im)
     a = ease(t / 0.4)
-    # Etikett
-    fl = f('Inter-Bold.otf', 40); lbl = 'RÄTSEL DES TAGES'; lw = d.textlength(lbl, font=fl) + 70
+    fl = f('Inter-Bold.otf', 38); lbl = 'RÄTSEL DES TAGES'
+    lw = d.textlength(lbl, font=fl) + 70
     lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
-    ld.rounded_rectangle([W / 2 - lw / 2, 200, W / 2 + lw / 2, 280], 40, fill=ROT + (int(255 * a),))
-    ld.text((W // 2, 240), lbl, font=fl, fill=WEISS + (int(255 * a),), anchor='mm')
+    ld.rounded_rectangle([65, 160, 65 + lw, 235], 38, fill=ROT + (int(255 * a),))
+    ld.text((65 + lw / 2, 198), lbl, font=fl, fill=WEISS + (int(255 * a),), anchor='mm')
     im.alpha_composite(lay)
     frage = DATA.get('frage') or DATA.get('titel') or 'Was verbirgt sich hinter dem Türchen?'
-    gr = 84
-    while gr > 54:
-        fz = f('InterDisplay-Black.otf', gr); zl = umbrechen(d, frage, fz, W - 140)
-        if len(zl) <= 5: break
-        gr -= 6
-    y = 360
+    gr = 68
+    while True:
+        fz = f('InterDisplay-Black.otf', gr); zl = umbrechen(d, frage, fz, 790)
+        if len(zl) <= 3 or gr <= 38: break
+        gr -= 4
+    y = 285
     for i, z in enumerate(zl):
-        b = ease((t - 0.15 - i * 0.12) / 0.4); mitte(d, y + int(30 * (1 - b)), z, fz, WEISS, b, im); y += int(gr * 1.18)
-    y += 60
+        b = ease((t - 0.15 - i * 0.12) / 0.4)
+        lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+        ld.text((67, y + 3), z, font=fz, fill=(0, 0, 0, int(150 * b)))
+        ld.text((64, y), z, font=fz, fill=WEISS + (int(255 * b),))
+        im.alpha_composite(lay); y += int(gr * 1.18)
+    y += 38
     ant = DATA.get('antworten') or []
     if ant:
-        fa = f('Inter-Bold.otf', 52); bw_, bh_ = 450, 150; gx = 40
+        bw_, bh_, gap = 800, 126, 16
         for i, txt in enumerate(ant[:4]):
             b = ease((t - 0.9 - i * 0.28) / 0.35)
             if b <= 0: continue
-            cx = W / 2 + (-1 if i % 2 == 0 else 1) * (bw_ / 2 + gx / 2); cy = y + (i // 2) * (bh_ + 36) + bh_ / 2
+            top = y + i * (bh_ + gap)
             lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
-            s = 0.85 + 0.15 * b; ww, hh = bw_ * s, bh_ * s
-            ld.rounded_rectangle([cx - ww / 2, cy - hh / 2, cx + ww / 2, cy + hh / 2], 30, fill=(255, 255, 255, int(235 * b)))
-            ld.text((cx - ww / 2 + 34, cy), 'ABCD'[i], font=f('InterDisplay-Black.otf', 56), fill=ROT + (int(255 * b),), anchor='lm')
-            zt = txt if d.textlength(txt, font=fa) < ww - 120 else txt[:14] + '…'
-            ld.text((cx + 22, cy), zt, font=fa, fill=DUNKEL + (int(255 * b),), anchor='mm')
+            ld.rounded_rectangle([60, top, 60 + bw_, top + bh_], 24, fill=(255, 255, 255, int(240 * b)))
+            ld.text((90, top + bh_ / 2), 'ABCD'[i], font=f('InterDisplay-Black.otf', 48), fill=ROT + (int(255 * b),), anchor='lm')
+            size = 43
+            while True:
+                fa = f('Inter-Bold.otf', size); lines = umbrechen(ld, txt, fa, 665)
+                if (len(lines) <= 2 and all(ld.textlength(z, font=fa) <= 665 for z in lines)) or size <= 24: break
+                size -= 2
+            lineh = int(size * 1.16)
+            start = top + (bh_ - len(lines) * lineh) / 2
+            for j, line in enumerate(lines):
+                ld.text((155, start + j * lineh), line, font=fa, fill=DUNKEL + (int(255 * b),))
             im.alpha_composite(lay)
-        y += 2 * (bh_ + 36) + 30
-    else:
-        y += 40
+        y += len(ant[:4]) * (bh_ + gap) + 16
     c = ease((t - (2.2 if ant else 1.0)) / 0.4)
-    mitte(d, y + 20, 'Weißt du\'s?', f('InterDisplay-Black.otf', 76), GOLD, c, im)
-    mitte(d, y + 115, 'Schreib deinen Tipp in die Kommentare!', f('Inter-Bold.otf', 44), WEISS, c, im)
-    fuss(im, ease((t - 0.3) / 0.5))
+    lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+    ld.text((65, y), 'Dein Tipp in die Kommentare!', font=f('Inter-Bold.otf', 42), fill=WEISS + (int(255 * c),))
+    im.alpha_composite(lay)
     return im.convert('RGB')
 
 
