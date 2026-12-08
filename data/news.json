@@ -76,22 +76,6 @@
     "zeit": "11:00"
   },
   {
-    "id": "bahn-2026-12-07",
-    "checked": "2026-12-07",
-    "zeit": "11:00",
-    "valid_until": "2026-12-07",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Zugausfall ab Bad König",
-    "paragraphs": [
-      "RB 82 (Zug 25167) Bad König → Erbach, 12:35: fällt aus",
-      "Stand: 07.12.2026, 11:00 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
-  },
-  {
     "id": "wetter-rueckblick-2026-11-30",
     "checked": "2026-12-07",
     "zeit": "06:30",
@@ -113,22 +97,6 @@
     ],
     "source": "Deutscher Wetterdienst (DWD), Messwerte über Bright Sky",
     "url": "https://brightsky.dev/"
-  },
-  {
-    "id": "2026-12-06-wetter",
-    "checked": "2026-12-06",
-    "zeit": "19:00",
-    "valid_until": "2026-12-09",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Montag, 07.12.: neblig, -4 bis -1 °C. Frost möglich  Dienstag, 08.12.: bedeckt, -3 bis 0 °C, Regenrisiko 38 % (ca. 1 l/m²). Frost möglich  Mittwoch, 09.12.: bedeckt, 0 bis 5 °C, Regenrisiko 68 % (ca. 8 l/m²). Frost möglich",
-      "Amtliche WARNUNG vor FROST (So 17:00 bis Mo 10:00 Uhr)"
-    ],
-    "source": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev",
-    "url": "https://bdkng.de"
   },
   {
     "id": "medien-2026-12-06-975515575",
@@ -433,21 +401,6 @@
     "zeit": "13:00"
   },
   {
-    "id": "2026-11-30-sport",
-    "checked": "2026-11-30",
-    "zeit": "09:02",
-    "valid_until": "2026-12-07",
-    "categories": [
-      "sport"
-    ],
-    "title": "SPORT & VEREINE · Der Wochenend-Rückblick",
-    "paragraphs": [
-      "Tischtennis\n• Do 26.11. · E2KK: KSG Hetschbach – TTC Kimbach II 6:4\n• Do 26.11. · E3KK: TTC Kimbach IV – SV 1908 Falken-Gesäß III 5:5\n• Sa 28.11. · E3KK: SG Sandbach VI – RV-TTC Fürstengrund III 1:9\n• Sa 28.11. · EKL: TSG Bad König 1863 – RV-TTC Fürstengrund 6:4"
-    ],
-    "source": "click-TT (HeTTV)",
-    "url": "https://bdkng.de"
-  },
-  {
     "id": "medien-2026-11-29-322648723",
     "checked": "2026-11-29",
     "valid_until": "2026-12-09",
@@ -461,28 +414,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/sport/fussball/fussball-odenwald/fsv-erbach-ueberwintert-als-spitzenreiter-6996441",
     "zeit": "07:00"
-  },
-  {
-    "id": "2026-11-29-muell",
-    "checked": "2026-11-29",
-    "zeit": "19:05",
-    "valid_until": "2026-12-07",
-    "categories": [
-      "muell"
-    ],
-    "title": "MÜLL · Diese Woche in Bad König",
-    "paragraphs": [
-      "Biotonne – Dienstag, 01.12.  überall (Kernstadt und alle Ortsteile)",
-      "Gelbe Säcke – Mittwoch, 02.12.  nur in: Kernstadt, Kimbach",
-      "Danach: Nächste Woche (07.12.–13.12.)",
-      "Restmüll – Dienstag, 08.12.  nur in: Kernstadt, Kimbach, Momart, Zell",
-      "Papier – Mittwoch, 09.12.  nur in: Gumpersberg, Momart, Nieder-Kinzig, Ober-Kinzig, Zell",
-      "Restmüll – Donnerstag, 10.12.  nur in: Gumpersberg, Nieder-Kinzig, Ober-Kinzig",
-      "Gelbe Säcke – Freitag, 11.12.  nur in: Etzen-Gesäß, Fürstengrund, Gumpersberg, Momart, Nieder-Kinzig, Ober-Kinzig, Zell",
-      "Behälter und Säcke laut RESO am Abfuhrtag ab 06:00 Uhr bereitstellen."
-    ],
-    "source": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2026",
-    "url": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2026"
   },
   {
     "id": "medien-2026-11-29-946917206",
@@ -530,97 +461,6 @@
     "url": "https://bdkng.de",
     "valid_until": "2026-12-08",
     "zeit": "10:17"
-  },
-  {
-    "id": "medien-2026-11-27-948675992",
-    "checked": "2026-11-27",
-    "valid_until": "2026-12-07",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Wie Bad König ein Zeichen gegen Gewalt an Frauen setzt",
-    "paragraphs": [
-      "An der Argentat-Anlage in Bad König stehen nun orange Bänke. Sie sollen im Alltag daran erinnern, bei Gewalt gegen Frauen nicht wegzusehen, und Solidarität mit Betroffenen zeigen."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/wie-bad-koenig-ein-zeichen-gegen-gewalt-an-frauen-setzt-7052392",
-    "zeit": "13:00"
-  },
-  {
-    "id": "q-2026-11-27-mo118425028",
-    "checked": "2026-11-27",
-    "zeit": "13:00",
-    "valid_until": "2026-12-07",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Bad König.",
-    "paragraphs": [
-      "Bad König. Am 21.11.2026 jährte sich zum 82. Mal der gemeinsame Todestag der am 21.11.1944 an der Bad Königer Leuersruhe hinterrücks erschossenen britischen Flieger. Diese Tat an den eigentlich Kriegsgefangenen wurde dort von aus Erbach stammenden Nationalsozialisten vollzogen. Eine Erinnerungstafel wurde an dem Heimatmuseum angebracht (Foto). Wie zu erfahren war, plant nun …"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/veranstaltungen-2173-2026-48-0-55800006"
-  },
-  {
-    "id": "medien-2026-11-27-949694621",
-    "checked": "2026-11-27",
-    "valid_until": "2026-12-07",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Autoren in der Rentmeisterei 2027",
-    "paragraphs": [
-      "Die Reihe „Autoren in der Rentmeisterei“ bietet 2027 in Bad König zehn Veranstaltungen; Karten sind ab sofort erhältlich. Susanne Hasenstab und Emil Emaille beginnen am Samstag, 23"
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/autoren-in-der-rentmeisterei-2027-7065982",
-    "zeit": "10:00"
-  },
-  {
-    "id": "q-2026-11-27-mo254894864",
-    "checked": "2026-11-27",
-    "zeit": "07:00",
-    "valid_until": "2026-12-07",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Restmüll: Dienstag, 08.12.2026 - Kernstadt, Kimbach, Momart, Zell Papier: Mittwoch, 09.12.2026 - …",
-    "paragraphs": [
-      "Restmüll: Dienstag, 08.12.2026 - Kernstadt, Kimbach, Momart, Zell Papier: Mittwoch, 09.12.2026 - Gumpersberg, Momart, Nieder-Kinzig, Ober-Kinzig, Zell Restmüll: Donnerstag, 10.12.2026 - Gumpersberg, Nieder-Kinzig, Ober-Kinzig Gelber Sack: Freitag, 11.12.2026 - Etzen-Gesäß, Fürstengrund, Gumpersberg, Momart, Nieder-Kinzig, Ober-Kinzig, Zell Fragen zur Müllabfuhr: …"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/aus-dem-rathaus-2173-2026-49-0-47078229"
-  },
-  {
-    "id": "q-2026-11-27-mo821815058",
-    "checked": "2026-11-27",
-    "zeit": "07:00",
-    "valid_until": "2026-12-07",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Die 2.",
-    "paragraphs": [
-      "Die 2. Fastnachtsparty der TSG Bad König steht vor der Tür! Dieses Jahr war einfach sensationell – und genau daran wollen wir anknüpfen! Am Samstag, 30.01.2027, feiern wir ab 20:11 Uhr wieder gemeinsam im Sportzentrum Bad König. DJ Sunny Reed sorgt für die passende Musik, dazu gibt es Bar, Snacks und Getränke. Natürlich darf auch die Prämierung des besten Gruppenkostüms …"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/veranstaltungen-2173-2026-49-0-55180149"
-  },
-  {
-    "id": "2026-11-23-polizei-6395680",
-    "checked": "2026-11-23",
-    "zeit": "09:59",
-    "valid_until": "2026-12-07",
-    "categories": [
-      "aktuell",
-      "wichtig"
-    ],
-    "title": "Bad König: Brand einer Scheune in der Schwimmbadstraße / Kriminalpolizei ermittelt zur Brandursache",
-    "paragraphs": [
-      "Beim Brand einer Scheune in der Schwimmbadstraße ist am Samstag (23.11.) ein Schaden von mehreren zehntausend Euro entstanden. Zeugen hatten das Feuer gegen 23.20 Uhr bemerkt und alarmierten daraufhin Feuerwehr und Polizei. Als ..."
-    ],
-    "source": "Polizeipräsidium Südhessen über Presseportal · 23.11.2026, 09:12 Uhr",
-    "url": "https://www.presseportal.de/blaulicht/pm/4969/6395680"
   },
   {
     "id": "genuss-hinweise",
