@@ -1,5 +1,20 @@
 [
   {
+    "id": "medien-2026-12-09-108914137",
+    "checked": "2026-12-09",
+    "valid_until": "2026-12-19",
+    "categories": [
+      "aktuell"
+    ],
+    "title": "Für kommende Generationen: Kelterfreunde pflanzen alte Obstsorten in Rothenberg",
+    "paragraphs": [
+      "In Rothenberg setzen Kelterfreunde neue Apfel- und Birnbäume. Seltene Sorten sollen die Streuobstwiese stärken – doch Misteln bedrohen den alten Bestand."
+    ],
+    "source": "Echo Online",
+    "url": "https://www.echo-online.de/lokales/odenwaldkreis/oberzent-odenwaldkreis/kelterfreunde-pflanzen-alte-obstsorten-fuer-die-zukunft-7289421",
+    "zeit": "14:00"
+  },
+  {
     "id": "bahn-2026-12-09",
     "checked": "2026-12-09",
     "zeit": "11:00",
