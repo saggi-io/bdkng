@@ -1,0 +1,62 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Mi. 09.12. · 19:30 Uhr",
+ "quelle": "Feuerwehr Bad König, Echo Online",
+ "zeilen": [
+  {
+   "t": "Feuerwehr Bad König: Mehrere Einsätze in den letzten Tagen",
+   "r": "wichtig",
+   "k": "Wichtig"
+  },
+  {
+   "t": "Odenwälder Kreisbeigeordneter Kevin Schmauß: B45-Ausbau muss kommen",
+   "r": "verkehr",
+   "k": "Verkehr"
+  },
+  {
+   "t": "Bäckerei Wilpert vor dem Aus: Warum im Odenwald immer mehr Betriebe schließen",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Für kommende Generationen: Kelterfreunde pflanzen alte Obstsorten in Rothenberg",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  }
+ ],
+ "morgen_ueber": "Do. 10.12.",
+ "morgen": [
+  [
+   "🌧️",
+   "Wetter",
+   "Regen, 5 bis 8 °C, 11,8 l/m²"
+  ],
+  [
+   "🗑️",
+   "Müll",
+   "Restmüll: Gumpersberg, Nieder-Kinzig, Ober-Kinzig"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,73 € (Reichelsheim), Diesel ab 1,97 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
