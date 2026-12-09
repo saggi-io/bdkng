@@ -1,5 +1,21 @@
 [
   {
+    "id": "bahn-2026-12-09",
+    "checked": "2026-12-09",
+    "zeit": "11:00",
+    "valid_until": "2026-12-09",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "Odenwaldbahn: Zugausfall ab Bad König",
+    "paragraphs": [
+      "RB 82 (Zug 25167) Bad König → Erbach, 12:35: fällt aus",
+      "Stand: 09.12.2026, 11:00 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
+    ],
+    "source": "Echtzeitdaten der Deutschen Bahn",
+    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
+  },
+  {
     "id": "medien-2026-12-09-979274143",
     "checked": "2026-12-09",
     "valid_until": "2026-12-16",
@@ -13,22 +29,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/odenwaelder-kreisbeigeordneter-schmauss-pocht-auf-b45-ausbau-7176666",
     "zeit": "07:00"
-  },
-  {
-    "id": "bahn-2026-12-09",
-    "checked": "2026-12-09",
-    "zeit": "05:00",
-    "valid_until": "2026-12-09",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Zugausfall ab Bad König",
-    "paragraphs": [
-      "RB 81 (Zug 25214) Bad König → Darmstadt Hbf, 05:47: fällt aus",
-      "Stand: 09.12.2026, 05:00 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
   },
   {
     "id": "2026-12-08-wetter",
