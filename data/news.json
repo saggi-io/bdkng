@@ -1,5 +1,20 @@
 [
   {
+    "id": "q-2026-12-10-mo230210107",
+    "checked": "2026-12-10",
+    "zeit": "07:00",
+    "valid_until": "2026-12-20",
+    "categories": [
+      "aktuell"
+    ],
+    "title": "Update: Restmüll: Montag, 21.12.2026 - Etzen-Gesäß, Fürstengrund Gelber Sack: Donnerstag, 24.12.2026 - …",
+    "paragraphs": [
+      "Restmüll: Montag, 21.12.2026 - Etzen-Gesäß, Fürstengrund Gelber Sack: Donnerstag, 24.12.2026 - Etzen-Gesäß, Fürstengrund, Gumpersberg, Momart, Nieder-Kinzig, Ober-Kinzig, Zell Fragen zur Müllabfuhr: 0800-9600100 (kostenlos)"
+    ],
+    "source": "Bad Königer Stadtnachrichten (meinOrt)",
+    "url": "https://meinort.de/bad-koenig/neues/aus-dem-rathaus-2173-2026-51-0-47282358"
+  },
+  {
     "id": "bahn-2026-12-10",
     "checked": "2026-12-10",
     "zeit": "05:00",
