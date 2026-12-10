@@ -47,37 +47,6 @@
     "zeit": "14:00"
   },
   {
-    "id": "medien-2026-12-09-108914137",
-    "checked": "2026-12-09",
-    "valid_until": "2026-12-19",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Für kommende Generationen: Kelterfreunde pflanzen alte Obstsorten in Rothenberg",
-    "paragraphs": [
-      "In Rothenberg setzen Kelterfreunde neue Apfel- und Birnbäume. Seltene Sorten sollen die Streuobstwiese stärken – doch Misteln bedrohen den alten Bestand."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/oberzent-odenwaldkreis/kelterfreunde-pflanzen-alte-obstsorten-fuer-die-zukunft-7289421",
-    "zeit": "14:00"
-  },
-  {
-    "id": "bahn-2026-12-09",
-    "checked": "2026-12-09",
-    "zeit": "11:00",
-    "valid_until": "2026-12-09",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Zugausfall ab Bad König",
-    "paragraphs": [
-      "RB 82 (Zug 25167) Bad König → Erbach, 12:35: fällt aus",
-      "Stand: 09.12.2026, 11:00 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
-  },
-  {
     "id": "medien-2026-12-09-979274143",
     "checked": "2026-12-09",
     "valid_until": "2026-12-16",
@@ -91,22 +60,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/odenwaelder-kreisbeigeordneter-schmauss-pocht-auf-b45-ausbau-7176666",
     "zeit": "07:00"
-  },
-  {
-    "id": "2026-12-08-wetter",
-    "checked": "2026-12-08",
-    "zeit": "19:00",
-    "valid_until": "2026-12-11",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Mittwoch, 09.12.: bedeckt, 0 bis 4 °C, Regenrisiko 73 % (ca. 5 l/m²). Frost möglich  Donnerstag, 10.12.: Regen, 4 bis 8 °C, Regenrisiko 80 % (ca. 12 l/m²)  Freitag, 11.12.: bedeckt, 3 bis 8 °C, Regenrisiko 26 % (ca. 3 l/m²)",
-      "VORABINFORMATION UNWETTER vor GLATTEIS (Mi 07:00 bis Mi 14:00 Uhr)  Amtliche WARNUNG vor MARKANTER GLÄTTE (Mi 06:00 bis Mi 14:00 Uhr)  Amtliche WARNUNG vor FROST (Di 16:00 bis Mi 10:00 Uhr)  Amtliche WARNUNG vor GLÄTTE (Di 15:19 bis Mi 00:00 Uhr)  Amtliche WARNUNG vor LEICHTEM SCHNEEFALL (Mi 02:00 bis Mi 08:00 Uhr)"
-    ],
-    "source": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev",
-    "url": "https://bdkng.de"
   },
   {
     "id": "medien-2026-12-07-976590037",
@@ -476,36 +429,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/eine-investition-in-die-zukunft-7105486",
     "zeit": "13:00"
-  },
-  {
-    "id": "medien-2026-11-29-322648723",
-    "checked": "2026-11-29",
-    "valid_until": "2026-12-09",
-    "categories": [
-      "sport"
-    ],
-    "title": "Fußball-Kreisliga: FSV Erbach überwintert als Spitzenreiter",
-    "paragraphs": [
-      "Die FSV Erbach bleibt mit einem deutlichen Sieg gegen die SG Bad König/Zell auf dem ersten Platz. B-Liga-Tabellenführer SG Hainstadt/Rai-Breitenbach stolpert beim TV Hetzbach."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/sport/fussball/fussball-odenwald/fsv-erbach-ueberwintert-als-spitzenreiter-6996441",
-    "zeit": "07:00"
-  },
-  {
-    "id": "medien-2026-11-29-946917206",
-    "checked": "2026-11-29",
-    "valid_until": "2026-12-09",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Neue Odenwald-Sauna: Bad Königer Therme erweitert ihr Angebot",
-    "paragraphs": [
-      "Nach Umbau hat der Wellnessbereich der Odenwald Therme in Bad König mehr zu bieten: So sieht die Saunalandschaft jetzt aus."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/walderlebnis-in-neuer-saunalandschaft-der-bad-koeniger-therme-7035241",
-    "zeit": "17:00"
   },
   {
     "id": "genuss-hinweise",
