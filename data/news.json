@@ -1,5 +1,20 @@
 [
   {
+    "id": "medien-2026-12-10-130898103",
+    "checked": "2026-12-10",
+    "valid_until": "2026-12-20",
+    "categories": [
+      "aktuell"
+    ],
+    "title": "Bad König stellt Bänke gegen Diskriminierung auf",
+    "paragraphs": [
+      "Bad König setzt ein Zeichen für Vielfalt: Mit neuen Bänken will die Stadt Gewalt und Diskriminierung entgegenwirken und Gesprächsräume schaffen."
+    ],
+    "source": "Echo Online",
+    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/bad-koenig-stellt-baenke-gegen-diskriminierung-auf-7313267",
+    "zeit": "13:00"
+  },
+  {
     "id": "bahn-2026-12-10",
     "checked": "2026-12-10",
     "zeit": "11:00",
