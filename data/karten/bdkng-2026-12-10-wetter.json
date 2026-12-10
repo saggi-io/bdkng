@@ -1,0 +1,29 @@
+{
+ "rubrik": "wetter",
+ "titel": "Achtung: Warnung vor Windböen",
+ "ueber": "Do. 10.12. · 19:00 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Freitag, 11.12.: bedeckt, 3 bis 8 °C, Regenrisiko 45 % (ca. 3 l/m²)",
+   "e": "☁️"
+  },
+  {
+   "t": "Samstag, 12.12.: bedeckt, 3 bis 5 °C, Regenrisiko 30 % (ca. 1 l/m²)",
+   "e": "☁️"
+  },
+  {
+   "t": "Sonntag, 13.12.: bedeckt, 3 bis 7 °C, Regenrisiko 67 % (ca. 5 l/m²)",
+   "e": "☁️"
+  },
+  {
+   "t": "Amtliche WARNUNG vor WINDBÖEN (Do 12:00 bis Do 22:00 Uhr)",
+   "e": "⚠️"
+  },
+  {
+   "t": "Amtliche WARNUNG vor WINDBÖEN (Fr 00:00 bis Fr 03:00 Uhr)",
+   "e": "⚠️"
+  }
+ ],
+ "quelle": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev"
+}
