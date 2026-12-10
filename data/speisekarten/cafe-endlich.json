@@ -5,9 +5,37 @@
  "telefon": "",
  "genuss_name": "ENDLICH",
  "emoji": "☕",
- "folgt": true,
- "stand": "Stand 28.11.2026.",
- "hinweis": "Termin laut Flyer des Café ENDLICH.",
+ "stand": "Speisekarte von Café ENDLICH, per WhatsApp erhalten am 02.12.2026 – Preisänderungen vorbehalten.",
+ "hinweis": "Allergene und Zusatzstoffe bitte im Café erfragen – eine Liste ist an der Theke einsehbar.",
+ "gruppen": [
+  {"titel": "🍳 Endlich Frühstück", "hinweis": "", "spalten": ["Preis"], "liste": [
+   ["", "Süßes", "Brötchen, Butter, Frischkäse, hausgemachte Marmelade oder Honig", "5,50", ""],
+   ["", "French Toast", "mit frischem Obst und Ahornsirup", "7,50", ""],
+   ["", "Deftiges", "Landschinken, gekochter Schinken, Salami, Käse, Butter, hausgemachte Marmelade oder Honig, Bio-Ei, Brot/Brötchen", "14,50", ""],
+   ["", "Vegetarisches", "Käse, Marmelade oder Honig, Gemüsesticks mit Frischkäsecreme, Bio-Ei, Naturjoghurt mit frischem Obst, Brot/Brötchen, Butter", "13,90", ""],
+   ["", "Veganes", "Kleines Müsli mit frischem Obst und Hafermilch, 1 Scheibe Vollkornbrot, hausgemachter Aufstrich, Grillgemüse, Obst-Shot", "13,50", ""],
+   ["", "Ladies Frühstück", "Rührei mit Lachs auf Vollkornbrot, kleiner Obstsalat, 1 Glas Sekt", "14,90", ""],
+   ["", "John Wayne Frühstück", "Weiße Bohnen in Tomatensoße, zwei Spiegeleier, Kabanossi, Brot, Butter", "14,50", ""],
+   ["", "Sonntagsfrühstück für ZWEI", "Sekt, Landschinken, gekochter Schinken, Salami, Käse, Butter, hausgemachte Marmelade oder Honig, Bio-Ei, Brot/Brötchen, Naturjoghurt mit frischem Obst", "34,50", ""],
+   ["", "+ Lachs", "", "6,90", ""]
+  ]},
+  {"titel": "🥚 Omelett mit Bauernbrot und Butter", "hinweis": "Unsere Eier kommen vom Biohof „Weiße Hube“.", "spalten": ["Preis"], "liste": [
+   ["", "Natur", "", "5,20", ""],
+   ["", "Schinken, Cheddar", "", "7,20", ""],
+   ["", "Tomaten, Schnittlauch auf Hummusbrot", "", "8,20", ""],
+   ["", "Zwei Eier im Glas", "mit gerösteten Brotsticks", "5,20", ""]
+  ]},
+  {"titel": "🥣 Müsli", "hinweis": "Eine Auswahl unserer immer frisch zubereiteten Speisen finden Sie auf der Tafel.", "spalten": ["Preis"], "liste": [
+   ["", "Selbstgemischtes Müsli mit Milch oder Hafermilch", "Haferflocken, geschrotete Leinsamen, Sonnenblumenkerne, Honig, frisches Obst", "6,80", ""],
+   ["", "Selbstgemischtes Müsli mit Naturjoghurt", "mit frischem Obst und Honig", "6,80", ""],
+   ["", "Naturjoghurt mit frischem Obst", "", "5,40", ""],
+   ["", "Naturjoghurt mit gerösteten Walnüssen und Honig", "", "5,40", ""],
+   ["", "Kleines Birchermüsli", "", "3,80", ""],
+   ["", "Bircher Bowl", "mit frischem Obst, hausgemachtem Granola und Fruchtmus", "8,20", ""],
+   ["", "Obstsalat", "", "5,50", ""],
+   ["", "Smoothie", "", "3,50", ""]
+  ]}
+ ],
  "termine": [
   {
    "datum": "2026-12-05",
