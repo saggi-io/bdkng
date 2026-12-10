@@ -26,7 +26,8 @@
       if (!live && x.checked < vor2) return;            // ältere Stadt-/Hessen-Mobil-Meldungen: nur die frischen zählen
       if (DAUER.test(t)) return;
       if (/\bab (dem )?\d{1,2}\./i.test(x.title + ' ' + (x.paragraphs || [])[0]) && !live) return; // angekündigt, noch nicht aktiv
-      if (/Unfall/i.test(t)) { unfall++; gruende.push('Unfall'); }
+      if (/Forstweg/i.test(x.title) && /Vollsperrung|gesperrt|Sperrung/i.test(t)) { gelb++; gruende.push('Forstweg gesperrt'); }
+      else if (/Unfall/i.test(t)) { unfall++; gruende.push('Unfall'); }
       else if (/Vollsperrung|gesperrt|Sperrung/i.test(t)) { sperr++; gruende.push('Sperrung'); }
       else if (/Baustelle|Stau|Fahrbahn|Gefahr/i.test(t)) { gelb++; gruende.push(/Stau/i.test(t) ? 'Stau' : 'Baustelle'); }
     });
