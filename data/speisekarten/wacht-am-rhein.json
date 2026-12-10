@@ -54,5 +54,19 @@
   }
  ],
  "bestellen": true,
- "stand": "Auswahl von der Website der Wacht am Rhein, Stand 22.11.2026 – Preise ohne Gewähr."
+ "stand": "Auswahl von der Website der Wacht am Rhein, Stand 22.11.2026; Buffetangaben nach Restaurant-Flyern vom 10.12.2026 – Preise ohne Gewähr.",
+ "telefon": "06063 9518727",
+ "termine": [
+  {
+   "datum": "2026-12-25",
+   "bis": "2026-12-26",
+   "titel": "🎄 Weihnachtsbuffet am 25. und 26. Dezember",
+   "text": "24,90 € pro Person, ab 20 Personen. Vorreservierung bis 22.12.2026 unter 06063 9518727. Salate: gemischter Salat, italienischer Salat, Tomaten-Mozzarella. Schnitzel: Wiener Art, Jäger- und Rahmschnitzel, Cordon bleu; inklusive Pommes und Kroketten. Indische Vorspeisen: Papad Chutney, Vegetable Samosa, Vegetable & Cheese Pakora, Butter & Garlic Naan. Indische Spezialitäten: Chicken Korma, Mango Chicken, Lamm Curry, Mixed Vegetable Korma und Saag Paneer, inklusive Basmatireis. Nudelgerichte: Rigatoni 4 Formaggi, Spaghetti Bolognese, Tagliatelle Spezial. Dessert: fruchtige Mango-Creme."
+  },
+  {
+   "datum": "2026-12-31",
+   "titel": "🎆 Silvesterbuffet am 31. Dezember",
+   "text": "24,90 € pro Person, ab 20 Personen. Vorreservierung bis 27.12.2026 unter 06063 9518727. Salate: gemischter Salat, italienischer Salat, Tomaten-Mozzarella. Schnitzel: Wiener Art, Jäger- und Rahmschnitzel, Cordon bleu; inklusive Pommes und Kroketten. Indische Küche: Papad Chutney, Vegetable & Cheese, Butter & Garlic Naan, Chicken Korma, Mango Chicken, Vegetable Korma und Saag Paneer mit Basmatireis. Pasta und Dessert sind auf dem Flyer genannt, jedoch nicht näher bezeichnet. Getränke: Sekt, Weine, Bier und alkoholfreie Getränke; ob diese im Buffetpreis enthalten sind, bitte beim Restaurant erfragen."
+  }
+ ]
 }
