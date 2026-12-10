@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-10T22:00",
+ "aktualisiert": "2026-12-11T00:00",
  "ort": "Bad König",
  "quelle": "Bright Sky (Deutscher Wetterdienst)",
  "quelle_url": "https://brightsky.dev/",
@@ -8,37 +8,37 @@
   "icon": "cloudy",
   "condition": "dry",
   "wind": 19,
-  "boen": 35,
+  "boen": 38,
   "regen_h": 0.12
  },
  "tage": [
   {
-   "datum": "2026-12-10",
-   "tmin": 3,
-   "tmax": 9,
-   "icon": "rain",
-   "regen": 22.4
-  },
-  {
    "datum": "2026-12-11",
-   "tmin": 3,
+   "tmin": 4,
    "tmax": 7,
    "icon": "cloudy",
-   "regen": 3.5
+   "regen": 3.3
   },
   {
    "datum": "2026-12-12",
    "tmin": 3,
-   "tmax": 5,
+   "tmax": 4,
    "icon": "cloudy",
-   "regen": 1.1
+   "regen": 0.9
   },
   {
    "datum": "2026-12-13",
    "tmin": 3,
-   "tmax": 3,
+   "tmax": 6,
+   "icon": "rain",
+   "regen": 6.6
+  },
+  {
+   "datum": "2026-12-14",
+   "tmin": 6,
+   "tmax": 6,
    "icon": "cloudy",
-   "regen": 0
+   "regen": 0.1
   }
  ]
 }
