@@ -1,5 +1,21 @@
 [
   {
+    "id": "q-2026-12-10-592006136",
+    "checked": "2026-12-10",
+    "zeit": "14:00",
+    "valid_until": "2026-12-24",
+    "categories": [
+      "verkehr",
+      "aktuell"
+    ],
+    "title": "Sperrung eines Forstwegs",
+    "paragraphs": [
+      "Hauptweg in den Abteilungen 22 und 24 für Lkw und Traktoren gesperrt. Der Hauptweg in den Abteilungen 22 und 24 wird zukünftig für Lastkraftwagen und Traktoren gesperrt. Auslöser ist die Beschädigung des Forstweges durch einen Holztransporter. Der Weg war erst kürzlich instandgesetzt worden und sollte nun wieder in einem guten Zustand genutzt werden können."
+    ],
+    "source": "Stadt Bad König",
+    "url": "https://www.badkoenig.de/aktuelle-nachrichten/wegsperrung/"
+  },
+  {
     "id": "hk-2026-12-10-699749679",
     "checked": "2026-12-10",
     "valid_until": "2026-12-20",
