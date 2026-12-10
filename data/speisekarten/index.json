@@ -72,6 +72,16 @@
    "stand": "Stand 22.11.2026 – Angaben ohne Gewähr."
   },
   {
+   "slug": "krone",
+   "name": "Gasthof Zur Krone",
+   "url": "/speisekarte-krone.html",
+   "extern": false,
+   "emoji": "🍽️",
+   "telefon": "06063 1813",
+   "mittagstisch": null,
+   "stand": "Speisekarte des Gasthofs Zur Krone ab 01.12.2026 – Änderungen und Preisänderungen vorbehalten."
+  },
+  {
    "slug": "saschas-kneipsche",
    "name": "Sascha's Kneipsche",
    "url": "/speisekarte-saschas-kneipsche.html",
