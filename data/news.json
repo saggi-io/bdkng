@@ -1,5 +1,20 @@
 [
   {
+    "id": "hk-2026-12-10-361020941",
+    "checked": "2026-12-10",
+    "valid_until": "2026-12-20",
+    "categories": [
+      "termine"
+    ],
+    "title": "Mittagsmenü in der Wandelhalle am 17. Dezember",
+    "paragraphs": [
+      "Das Restaurant Wandelhalle lädt am Donnerstag, 17. Dezember 2026, von 12 bis 14 Uhr zum Mittagsmenü ein. Als Vorspeise gibt es eine cremige Erbsensuppe mit Croûtons. Zur Wahl stehen überbackene Bruschetta mit Aubergine für 12 €, Pasta mit Basilikumpesto, Tomaten und Pistazienkrokant für 14 € sowie ein paniertes Schweineschnitzel mit Kartoffeln für 16 €. Tische können telefonisch oder per WhatsApp reserviert werden."
+    ],
+    "source": "Restaurant Wandelhalle",
+    "url": "https://bdkng.de",
+    "zeit": "13:54"
+  },
+  {
     "id": "medien-2026-12-10-130898103",
     "checked": "2026-12-10",
     "valid_until": "2026-12-20",
