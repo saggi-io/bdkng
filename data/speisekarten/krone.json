@@ -1,0 +1,380 @@
+{
+ "name": "Gasthof Zur Krone",
+ "genuss_name": "Gasthof Zur Krone",
+ "untertitel": "Odenwälder Küche · Gasthaus und Biergarten",
+ "adresse": "Königer Straße 1, 64732 Bad König-Zell",
+ "telefon": "06063 1813",
+ "emoji": "🍽️",
+ "zeiten": "Mo, Di und Do 17–22 Uhr · Fr und Sa 17–23 Uhr · Sonn- und Feiertage 12–22 Uhr · Mi Ruhetag. Warme Küche 17–21 Uhr, sonn- und feiertags 12–13:45 und 17–20:30 Uhr; abweichende Öffnungszeiten beachten.",
+ "hinweis": "Täglich wechselnde Empfehlungen, Wildgerichte auf der Tageskarte. Ab 15 Personen gibt es eine verkleinerte Karte. Abholung nur in Ausnahmefällen bei geringem Betrieb. Allergien und Unverträglichkeiten bitte ansprechen. Beilagensalat abbestellen: −5,00 €; ausgewählte Seniorenportionen: −2,50 €; bei Bestellung angeben. Beilage ändern: +1,00 €. Verpackung für Reste: 0,70 €.",
+ "stand": "Speisekarte des Gasthofs Zur Krone ab 01.12.2026 – Änderungen und Preisänderungen vorbehalten.",
+ "pdf": [
+  "https://www.krone-klein.de/wp-content/uploads/2026/12/Zur-Krone_Speisekarte_ab_01-12-2026.pdf"
+ ],
+ "gruppen": [
+  {
+   "titel": "🍲 Suppen & Vorspeisen",
+   "hinweis": "",
+   "spalten": [
+    "Preis"
+   ],
+   "liste": [
+    [
+     "",
+     "Rinderkraftbrühe",
+     "Vom Odenwälder Weiderind, mit Markklößchen und Gemüsestreifen",
+     "5,90",
+     ""
+    ],
+    [
+     "",
+     "Kürbis-Ingwersuppe",
+     "Mit steirischem Kernöl",
+     "5,50",
+     ""
+    ],
+    [
+     "",
+     "Was zum Dippen",
+     "Baguette mit dreierlei Dips",
+     "5,50",
+     ""
+    ],
+    [
+     "",
+     "Kleiner Feldsalatteller",
+     "Kürbiskernöl-Vinaigrette, gebratener Kürbis und Pilze, Croutons, Nüsse und Baguette",
+     "7,50",
+     ""
+    ]
+   ]
+  },
+  {
+   "titel": "🥨 Vesper, Kleinigkeiten & Flammkuchen",
+   "hinweis": "",
+   "spalten": [
+    "Preis"
+   ],
+   "liste": [
+    [
+     "",
+     "Beilagensalat vom Buffet",
+     "",
+     "5,00",
+     ""
+    ],
+    [
+     "",
+     "Panierte Champignons",
+     "Mit Weißbrot und Salatgarnitur; Kräuterbutter oder Knoblauchsauce",
+     "9,90",
+     ""
+    ],
+    [
+     "",
+     "Flammkuchen Elsässer Art",
+     "Geräucherte Speckstreifen und Zwiebeln, dazu Salatglas",
+     "10,90",
+     ""
+    ],
+    [
+     "",
+     "Flammkuchen vegan",
+     "Mediterranes Gemüse, grüner Spargel, Cherry-Tomaten, Spinat und Feldsalat, dazu Salatglas",
+     "13,90",
+     ""
+    ],
+    [
+     "",
+     "Flammkuchen mediterran",
+     "Zwiebeln, Paprika, Fetakäse, Zucchini, Tomate und Feldsalat, dazu Salatglas",
+     "12,90",
+     ""
+    ]
+   ]
+  },
+  {
+   "titel": "🌙 Nur abends",
+   "hinweis": "",
+   "spalten": [
+    "Preis"
+   ],
+   "liste": [
+    [
+     "",
+     "Gebackener Camembert",
+     "Mit frittierter Petersilie und Weißbrot",
+     "9,90",
+     ""
+    ],
+    [
+     "",
+     "Strammer Max",
+     "Mit Kochschinken und Käse überbacken, dazu ein Spiegelei",
+     "9,40",
+     ""
+    ],
+    [
+     "",
+     "Hausgemachter Odenwälder Kochkäse",
+     "Ca. 200 g, mit Zwiebeln und Kümmel, Brot und Butter",
+     "9,90",
+     ""
+    ],
+    [
+     "",
+     "Große Currywurst",
+     "Mit Pommes frites und Salatgarnitur",
+     "10,90",
+     ""
+    ]
+   ]
+  },
+  {
+   "titel": "🥗 Salat, vegetarisch & vegan",
+   "hinweis": "Upgrades zu allen Gerichten dieser Kategorie siehe nächste Rubrik.",
+   "spalten": [
+    "Preis"
+   ],
+   "liste": [
+    [
+     "",
+     "Salatbowl",
+     "Blattsalate, Kürbiskernöl-Vinaigrette, Ei, Croutons, gebratener Kürbis, Knoblauchpilze, Karotten-Ingwercreme, Granatapfel und karamellisierte Kerne",
+     "14,80",
+     ""
+    ],
+    [
+     "",
+     "Kartoffel-Bergkäseknödel",
+     "Auf Waldpilzragout, mit Röstzwiebeln und Salat; Seniorenportion ein Knödel",
+     "16,50",
+     ""
+    ],
+    [
+     "",
+     "Veganes Kürbis-Kichererbsen-Curry",
+     "Mit Paprika, Basmatireis und Süßkartoffel-Sesamtaler",
+     "16,50",
+     ""
+    ],
+    [
+     "",
+     "Kürbis-Grünkern-Arancini",
+     "Mit Bio-Ziegenfrischkäse gefüllt, auf Kartoffel-Lauchgemüse und Feldsalat",
+     "16,90",
+     ""
+    ]
+   ]
+  },
+  {
+   "titel": "➕ Upgrades",
+   "hinweis": "Aufpreise zu Salatbowl sowie vegetarischen und veganen Gerichten.",
+   "spalten": [
+    "Preis"
+   ],
+   "liste": [
+    [
+     "",
+     "Hausgemachte Rote-Bete-Falafel",
+     "",
+     "+4,00",
+     ""
+    ],
+    [
+     "",
+     "Hähnchen im Knuspermantel",
+     "",
+     "+5,50",
+     ""
+    ],
+    [
+     "",
+     "Panierter Ofenfeta",
+     "",
+     "+7,00",
+     ""
+    ],
+    [
+     "",
+     "Gebratenes Odenwälder Lachsforellenfilet",
+     "",
+     "+9,50",
+     ""
+    ],
+    [
+     "",
+     "Kleines Rumpsteak",
+     "Ca. 150 g",
+     "+10,00",
+     ""
+    ]
+   ]
+  },
+  {
+   "titel": "🥩 Fleisch, Geflügel & Fisch",
+   "hinweis": "Schnitzel regulär vom Schwein; auf Wunsch als Hähnchen in Knusperpanade +1,50 €, außer Cordon bleu und Schinderhannes.",
+   "spalten": [
+    "Preis"
+   ],
+   "liste": [
+    [
+     "",
+     "Schnitzel Wiener Art",
+     "Mit Pommes, brauner Sauce und Salat",
+     "17,90",
+     ""
+    ],
+    [
+     "",
+     "Zwiebel- oder Jägerschnitzel",
+     "Mit Pommes und Salat; Jägersauce enthält Speck",
+     "20,70",
+     ""
+    ],
+    [
+     "",
+     "Odenwälder Kochkäseschnitzel",
+     "Mit Röstzwiebeln, Bratkartoffeln und Salat",
+     "20,70",
+     ""
+    ],
+    [
+     "",
+     "Rumpsteak",
+     "Ca. 250 g, Kräuterbutter oder Schwenkzwiebeln, Pommes und Salat",
+     "29,90",
+     ""
+    ],
+    [
+     "",
+     "Cordon bleu pikant",
+     "Vom Schwein, gefüllt mit Peperoni, Ajvar, Bergkäse, roten Zwiebeln und Speck, dazu Kroketten und Salat",
+     "23,50",
+     ""
+    ],
+    [
+     "",
+     "Schnitzel Schinderhannes",
+     "Röstzwiebel-Pfefferpanade, Spiegelei und Speck, dazu Bratkartoffeln und Salat",
+     "23,90",
+     ""
+    ],
+    [
+     "",
+     "Odenwälder Landputenbrust",
+     "Gebraten, mit Apfel-Kürbischutney, Süßkartoffelpommes und Salat",
+     "22,50",
+     ""
+    ],
+    [
+     "",
+     "Älpler Pfännchen",
+     "Schweinelende auf Bergkäse-Hüttennudeln, mit Pilzen, Speck, Paprika, Röstzwiebeln und Salat",
+     "23,90",
+     ""
+    ],
+    [
+     "",
+     "Fischteller",
+     "Seehecht, Odenwälder Lachsforelle und Garnelenspieß, Kartoffel-Lauchrisotto, braune Butter, Pilze und Salat; Seniorenportion ohne Garnelenspieß",
+     "24,90",
+     ""
+    ],
+    [
+     "",
+     "Geschmorte Gänsekeule",
+     "Mit Orangensauce, Kartoffelknödel, Rotkohl und Maronencreme",
+     "29,90",
+     ""
+    ],
+    [
+     "",
+     "Geschmorte Entenkeule",
+     "Mit Orangensauce, Kartoffelknödel, Rotkohl und Maronencreme",
+     "22,90",
+     ""
+    ]
+   ]
+  },
+  {
+   "titel": "🍨 Dessert",
+   "hinweis": "",
+   "spalten": [
+    "Preis"
+   ],
+   "liste": [
+    [
+     "",
+     "Ofenfrischer Kaiserschmarrn",
+     "Mit Rotwein-Zimtzwetschgen, Sahne und Vanilleeis",
+     "8,50",
+     ""
+    ],
+    [
+     "",
+     "Eisbecher Nussknacker",
+     "Walnuss- und Haselnusseis, Amarettosahne und Haselnusskrokant",
+     "6,50",
+     ""
+    ],
+    [
+     "",
+     "Tonkabohnen-Crème brûlée",
+     "Mit Obstgarnitur",
+     "4,90",
+     ""
+    ],
+    [
+     "",
+     "Warmes Schokoküchlein",
+     "Flüssiger Kern, Vanilleeis und warme Rotwein-Zimtzwetschgen",
+     "7,50",
+     ""
+    ],
+    [
+     "",
+     "Walnusseis",
+     "Drei Kugeln mit warmen Rotwein-Zimtzwetschgen und Sahne",
+     "6,90",
+     ""
+    ],
+    [
+     "",
+     "Vanilleeis",
+     "Drei Kugeln mit warmer Schokoladensauce und Sahne",
+     "5,90",
+     ""
+    ],
+    [
+     "",
+     "Espresso mit Vanilleeis",
+     "Eine Kugel mit Sahne",
+     "4,40",
+     ""
+    ],
+    [
+     "",
+     "Gemischtes Eis",
+     "Drei Kugeln mit Sahne",
+     "4,30",
+     ""
+    ],
+    [
+     "",
+     "Bällchen Eis",
+     "Vanille, Schokolade, Stracciatella, Erdbeere, Walnuss, Zitrone oder Haselnuss",
+     "1,20",
+     ""
+    ],
+    [
+     "",
+     "Portion Sahne zum Eis",
+     "",
+     "1,20",
+     ""
+    ]
+   ]
+  }
+ ]
+}
