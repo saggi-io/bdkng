@@ -1,5 +1,21 @@
 [
   {
+    "id": "hand-2026-12-10-265849088",
+    "checked": "2026-12-10",
+    "valid_until": "2026-12-20",
+    "categories": [
+      "wichtig",
+      "aktuell"
+    ],
+    "title": "Schwerer Unfall zwischen Nieder- und Ober-Kinzig",
+    "paragraphs": [
+      "Auf der Landesstraße zwischen Nieder-Kinzig und Ober-Kinzig sind am Vormittag bei winterlichen Straßenverhältnissen zwei Fahrzeuge zusammengestoßen. Alarmiert waren Einsatzkräfte aus dem Kinzigtal und aus Bad König sowie Rettungsdienst und Polizei, gemeldet war eine eingeklemmte Person. Die Feuerwehr öffnete beide Unfallfahrzeuge seitlich mit hydraulischem Rettungsgerät, um die Insassen schonend zu befreien. Danach unterstützte sie den Rettungsdienst bei dessen Maßnahmen."
+    ],
+    "source": "Feuerwehr Bad König (Facebook)",
+    "url": "https://bdkng.de",
+    "zeit": "10:34"
+  },
+  {
     "id": "q-2026-12-10-mo726872047",
     "checked": "2026-12-10",
     "zeit": "07:00",
