@@ -1,0 +1,24 @@
+{
+ "rubrik": "aktuell",
+ "titel": "Heute in Bad König: 3 Neuigkeiten",
+ "ueber": "Do. 10.12. · 18:00 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Weihnachtsmenü am 25. Dezember in der Wandelhalle",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Mittagsmenü in der Wandelhalle am 17. Dezember",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Bad König stellt Bänke gegen Diskriminierung auf",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  }
+ ],
+ "quelle": "BDKNG"
+}
