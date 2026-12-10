@@ -7,7 +7,7 @@
  "emoji": "🍕",
  "folgt": true,
  "stand": "Stand 28.11.2026.",
- "hinweis": "Termin laut Flyer des Ristorante Wandelhalle.",
+ "hinweis": "Veranstaltungen laut Ankündigungen des Ristorante Wandelhalle.",
  "termine": [
   {
    "datum": "2026-12-04",
@@ -15,6 +15,11 @@
    "titel": "Fritto, forno e Peroni? – Ein Abend voller apulischer Genüsse",
    "text": "Eine Kostprobe pugliesischer Panzerotto, Focaccia und Francesina (Pizza Focaccia) mit einem Peroni-Bier für 15,90 €. Tisch reservieren unter 01516 8593998.",
    "bild": "/assets/termine/wandelhalle-2026-12-04.jpg"
+  },
+  {
+   "datum": "2026-12-25",
+   "titel": "🎄 Weihnachtsmenü am 25. Dezember",
+   "text": "49,90 € pro Person. Zum Empfang ein Glas Prosecco, anschließend Bruschetta mit Rindercarpaccio, Cannelloni mit Bolognese-Füllung, Schweinekotelett mit Gorgonzolasauce und zum Dessert Panettone mit Chantilly-Creme. Getränke sind laut Ankündigung nicht enthalten. Bitte vorab reservieren: 01516 8593998."
   }
  ]
 }
