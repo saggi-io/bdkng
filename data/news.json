@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-10-wetter",
+    "checked": "2026-12-10",
+    "zeit": "19:00",
+    "valid_until": "2026-12-13",
+    "categories": [
+      "wetter"
+    ],
+    "title": "WETTER · Die nächsten 3 Tage",
+    "paragraphs": [
+      "Freitag, 11.12.: bedeckt, 3 bis 8 °C, Regenrisiko 45 % (ca. 3 l/m²)  Samstag, 12.12.: bedeckt, 3 bis 5 °C, Regenrisiko 30 % (ca. 1 l/m²)  Sonntag, 13.12.: bedeckt, 3 bis 7 °C, Regenrisiko 67 % (ca. 5 l/m²)",
+      "Amtliche WARNUNG vor WINDBÖEN (Do 12:00 bis Do 22:00 Uhr)  Amtliche WARNUNG vor WINDBÖEN (Fr 00:00 bis Fr 03:00 Uhr)"
+    ],
+    "source": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "q-2026-12-10-592006136",
     "checked": "2026-12-10",
     "zeit": "14:00",
