@@ -1,0 +1,77 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Do. 10.12. · 19:30 Uhr",
+ "quelle": "Feuerwehr Bad König, Stadt Bad König, Restaurant Wandelhalle",
+ "zeilen": [
+  {
+   "t": "Schwerer Unfall zwischen Nieder- und Ober-Kinzig",
+   "r": "wichtig",
+   "k": "Wichtig"
+  },
+  {
+   "t": "Sperrung eines Forstwegs",
+   "r": "verkehr",
+   "k": "Verkehr"
+  },
+  {
+   "t": "Weihnachtsmenü am 25. Dezember in der Wandelhalle",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Mittagsmenü in der Wandelhalle am 17. Dezember",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Bad König stellt Bänke gegen Diskriminierung auf",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Der Odenwaldklub Bad König führt vom 16.–21.04.2027 eine Wanderfahrt ins Gebiet …",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  }
+ ],
+ "morgen_ueber": "Fr. 11.12.",
+ "morgen": [
+  [
+   "☁️",
+   "Wetter",
+   "Bedeckt, 3 bis 8 °C, 3,4 l/m²"
+  ],
+  [
+   "🗑️",
+   "Müll",
+   "Gelber Sack: mehrere Ortsteile"
+  ],
+  [
+   "📅",
+   "Termine",
+   "Nikolausmarkt Bad König 2026 · 19:00 Uhr: Musikalische Adventsandacht"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,74 € (Mossautal), Diesel ab 1,96 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
