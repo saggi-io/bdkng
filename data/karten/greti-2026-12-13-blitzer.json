@@ -1,0 +1,11 @@
+{
+ "rubrik": "verkehr",
+ "titel": "Blitzer gesehen? Stau auf der B45?",
+ "ueber": "Blitzer- & Stau-Melder",
+ "art": "liste",
+ "zeilen": [
+  { "t": "Meld es auf bdkng.de", "r": "verkehr" },
+  { "t": "Bitte nur als Beifahrer oder nach der Fahrt", "r": "verkehr" }
+ ],
+ "quelle": "BDKNG"
+}
