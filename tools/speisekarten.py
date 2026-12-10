@@ -165,6 +165,16 @@ def uebersicht(karten):
     nach_name.update({html.escape(str(d.get('genuss_name') or d['name']), quote=False): (slug, d) for slug, d in karten.items()})  # Apostroph unescaped
     h = ['<main class="wrap subpage sk"><p class="eyebrow"><a href="/genuss.html">Genuss &amp; Gewerbe</a> / Speisekarten</p>',
          '<section class="sk-hero"><p class="sk-kicker">🍽️ Essen gehen in Bad König</p><h1>Speisekarten in Bad König</h1><p class="sk-sub">Was gibt’s wo – mit Preisen, Mittagstisch und Öffnungszeiten. Tippe auf einen Gastronomiebetrieb.</p></section>']
+    heute_iso = datetime.date.today().isoformat()
+    angebote = sorted([(t['datum'], slug, d, t) for slug, d in karten.items()
+                       for t in d.get('termine', [])
+                       if t.get('datum') and (t.get('bis') or t['datum']) >= heute_iso],
+                      key=lambda x: x[0])
+    if angebote:
+        h.append('<section class="subpanel sk-gruppe sk-mittag" id="angebote"><h2>🎉 Besondere Menüs &amp; Aktionen</h2><ul class="sk-liste">')
+        for datum, slug, d, t in angebote:
+            h.append('<li><span class="sk-nr">🍽️</span><div class="sk-t"><b><a href="' + ziel(slug, d) + '#termine">' + e(t['titel']) + '</a></b><span>' + e(d['name']) + ' · ' + e(de(datum)) + ((' – ' + e(de(t['bis']))) if t.get('bis') and t['bis'] != datum else '') + '</span></div><div class="sk-pr"></div></li>')
+        h.append('</ul></section>')
     mittag = [(slug, d) for slug, d in karten.items() if mittag_gueltig(d.get('mittagstisch'))]
     h.append('<section class="subpanel sk-gruppe sk-mittag" id="mittag"><h2>🍲 Mittagstisch diese Woche</h2>')
     if mittag:
