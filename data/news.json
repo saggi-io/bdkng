@@ -1,5 +1,21 @@
 [
   {
+    "id": "bahn-2026-12-10",
+    "checked": "2026-12-10",
+    "zeit": "10:40",
+    "valid_until": "2026-12-10",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "Odenwaldbahn: Zugausfall ab Bad König",
+    "paragraphs": [
+      "RB 82 (Zug 25172) Bad König → Frankfurt Hbf, 12:19: fällt aus",
+      "Stand: 10.12.2026, 10:40 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
+    ],
+    "source": "Echtzeitdaten der Deutschen Bahn",
+    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
+  },
+  {
     "id": "hand-2026-12-10-265849088",
     "checked": "2026-12-10",
     "valid_until": "2026-12-20",
@@ -59,22 +75,6 @@
     ],
     "source": "Bad Königer Stadtnachrichten (meinOrt)",
     "url": "https://meinort.de/bad-koenig/neues/aus-dem-rathaus-2173-2026-51-0-47282358"
-  },
-  {
-    "id": "bahn-2026-12-10",
-    "checked": "2026-12-10",
-    "zeit": "05:00",
-    "valid_until": "2026-12-10",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Zugausfall ab Bad König",
-    "paragraphs": [
-      "RB 81 (Zug 25214) Bad König → Pfungstadt, 05:47: fällt aus",
-      "Stand: 10.12.2026, 05:00 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
   },
   {
     "id": "2026-12-09-wetter",
