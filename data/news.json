@@ -1,5 +1,21 @@
 [
   {
+    "id": "wacht-rhein-festtagsbuffets-2026",
+    "checked": "2026-12-10",
+    "valid_until": "2026-12-31",
+    "categories": [
+      "termine",
+      "genuss"
+    ],
+    "title": "Weihnachts- und Silvesterbuffet in der Wacht am Rhein",
+    "paragraphs": [
+      "Das Restaurant Wacht am Rhein bietet am 25. und 26. Dezember ein Weihnachtsbuffet und am 31. Dezember ein Silvesterbuffet an. Beide kosten 24,90 € pro Person und werden ab 20 Personen angeboten.",
+      "Für Weihnachten wird um Vorreservierung bis 22. Dezember gebeten, für Silvester bis 27. Dezember. Reservierung unter 06063 9518727. Die Speisen und weitere Angaben stehen in der Speisekarte."
+    ],
+    "source": "Restaurant Wacht am Rhein – Speisekarte auf BDKNG",
+    "url": "https://bdkng.de/speisekarte-wacht-am-rhein.html#termine"
+  },
+  {
     "id": "2026-12-10-wetter",
     "checked": "2026-12-10",
     "zeit": "19:00",
