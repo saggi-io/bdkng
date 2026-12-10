@@ -1,15 +1,7 @@
 {
- "stand": "2026-12-07",
+ "stand": "2026-12-10",
  "quelle": "Von BDKNG eingetragen (z. B. aus Beiträgen von Vereinen und Geschäften)",
  "termine": [
-  {
-   "datum": "2026-12-09",
-   "bis": "",
-   "uhrzeit": "16:00",
-   "titel": "Budenzauber auf der Weihnachtsmarkt-Terrasse (bis 19 Uhr) – Weihnachtsmusik, Leckereien wie auf dem Weihnachtsmarkt, warme Decken; bei Kälte auch drinnen im Café & Restaurant „Parkblick“",
-   "ort": "Residenz & Hotel „Am Kurpark“ Bad König",
-   "quelle": "Residenz & Hotel „Am Kurpark“ (Facebook)"
-  },
   {
    "datum": "2026-12-16",
    "bis": "",
@@ -17,6 +9,14 @@
    "titel": "Budenzauber auf der Weihnachtsmarkt-Terrasse (bis 19 Uhr) – Weihnachtsmusik, Leckereien wie auf dem Weihnachtsmarkt, warme Decken; bei Kälte auch drinnen im Café & Restaurant „Parkblick“",
    "ort": "Residenz & Hotel „Am Kurpark“ Bad König",
    "quelle": "Residenz & Hotel „Am Kurpark“ (Facebook)"
+  },
+  {
+   "datum": "2026-12-17",
+   "bis": "",
+   "uhrzeit": "12:00",
+   "titel": "Mittagsmenü (12 bis 14 Uhr)",
+   "ort": "Restaurant Wandelhalle, Bad König",
+   "quelle": "Restaurant Wandelhalle"
   },
   {
    "datum": "2026-12-17",
