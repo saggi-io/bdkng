@@ -1,0 +1,25 @@
+{
+ "rubrik": "wetter",
+ "titel": "Achtung: Warnung vor Glätte",
+ "ueber": "Fr. 11.12. · 19:00 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Samstag, 12.12.: bedeckt, 3 bis 4 °C",
+   "e": "☁️"
+  },
+  {
+   "t": "Sonntag, 13.12.: Regen, 3 bis 8 °C, Regenrisiko 74 % (ca. 7 l/m²)",
+   "e": "🌧️"
+  },
+  {
+   "t": "Montag, 14.12.: bedeckt, 6 bis 7 °C, Regenrisiko 70 % (ca. 5 l/m²)",
+   "e": "☁️"
+  },
+  {
+   "t": "Amtliche WARNUNG vor GLÄTTE (Fr 14:00 bis Fr 20:00 Uhr)",
+   "e": "⚠️"
+  }
+ ],
+ "quelle": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev"
+}
