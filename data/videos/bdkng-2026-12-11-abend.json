@@ -1,0 +1,57 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Fr. 11.12. · 19:30 Uhr",
+ "quelle": "Bad Königer Stadtnachrichten / meinOrt",
+ "zeilen": [
+  {
+   "t": "Haltverbot Am Rosengarten wegen Autokran",
+   "r": "verkehr",
+   "k": "Verkehr"
+  },
+  {
+   "t": "B45: Höchst im Odenwald Michelstadt",
+   "r": "verkehr",
+   "k": "Verkehr"
+  },
+  {
+   "t": "B45: Höchst im Odenwald Michelstadt zwischen K212 und B426",
+   "r": "verkehr",
+   "k": "Verkehr"
+  },
+  {
+   "t": "Termine am Wochenende – alle auf bdkng.de",
+   "r": "termine",
+   "k": "Termine"
+  }
+ ],
+ "morgen_ueber": "Sa. 12.12.",
+ "morgen": [
+  [
+   "☁️",
+   "Wetter",
+   "Bedeckt, 3 bis 4 °C"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,71 € (Gross-Umstadt), Diesel ab 1,94 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
