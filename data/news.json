@@ -1,5 +1,21 @@
 [
   {
+    "id": "verkehr-live-891470625",
+    "checked": "2026-12-11",
+    "valid_until": "2026-12-12",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "B45: Höchst im Odenwald Michelstadt",
+    "paragraphs": [
+      "Die B45 Höchst im Odenwald - Michelstadt ist zwischen Asselbrunn und Bad König-Zell wegen Reinigungsarbeiten nach einem Unfall gesperrt, dadurch in beiden Richtungen jeweils 1 km Stau. Es wird gebeten, das Gebiet weiträumig zu umfahren.",
+      "Stand: 11.12.2026, 08:43 Uhr"
+    ],
+    "source": "hessenschau.de Verkehrsservice",
+    "url": "https://www.hessenschau.de/verkehr/index.html#891470625",
+    "zeit": "08:43"
+  },
+  {
     "id": "verkehr-live-361289356",
     "checked": "2026-12-11",
     "valid_until": "2026-12-12",
