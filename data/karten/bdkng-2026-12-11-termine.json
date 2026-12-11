@@ -1,0 +1,29 @@
+{
+ "rubrik": "termine",
+ "titel": "Das ist am Wochenende los",
+ "ueber": "Fr. 11.12. · 10:00 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Freitag, 11.12.: Nikolausmarkt Bad König 2026 – Rentmeisterei, Schlossplatz 2. Laut TSG-Meldung vom 11. bis 13. Dezember; Uhrzeit 17:00 …",
+   "r": "termine"
+  },
+  {
+   "t": "Freitag, 11.12., 19:00 Uhr: Musikalische Adventsandacht – Schlosskirche Bad König",
+   "r": "termine"
+  },
+  {
+   "t": "Samstag, 12.12., 13:00 Uhr: Handball (Frauen): HSG Haibach/Glattbach II – HSG Odenwald II",
+   "r": "termine"
+  },
+  {
+   "t": "Samstag, 12.12., 17:00 Uhr: Handball (Männer): HSG Haibach/Glattbach – HSG Odenwald",
+   "r": "termine"
+  },
+  {
+   "t": "Sonntag, 13.12., 10:30 Uhr: Georg-Vetter-Museum – Georg-Vetter-Museum, Alexanderstraße 2",
+   "r": "termine"
+  }
+ ],
+ "quelle": "Stadt Bad König, Veranstaltungskalender; nuLiga (Handball)"
+}
