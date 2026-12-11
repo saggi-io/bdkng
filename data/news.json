@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-11-wetter",
+    "checked": "2026-12-11",
+    "zeit": "19:00",
+    "valid_until": "2026-12-14",
+    "categories": [
+      "wetter"
+    ],
+    "title": "WETTER · Die nächsten 3 Tage",
+    "paragraphs": [
+      "Samstag, 12.12.: bedeckt, 3 bis 4 °C  Sonntag, 13.12.: Regen, 3 bis 8 °C, Regenrisiko 74 % (ca. 7 l/m²)  Montag, 14.12.: bedeckt, 6 bis 7 °C, Regenrisiko 70 % (ca. 5 l/m²)",
+      "Amtliche WARNUNG vor GLÄTTE (Fr 14:00 bis Fr 20:00 Uhr)"
+    ],
+    "source": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "bahn-2026-12-11",
     "checked": "2026-12-11",
     "zeit": "11:00",
