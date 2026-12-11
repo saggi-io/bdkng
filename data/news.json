@@ -1,5 +1,21 @@
 [
   {
+    "id": "bahn-2026-12-11",
+    "checked": "2026-12-11",
+    "zeit": "11:00",
+    "valid_until": "2026-12-11",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "Odenwaldbahn: Zugausfall ab Bad König",
+    "paragraphs": [
+      "RB 82 (Zug 25167) Bad König → Erbach, 12:35: fällt aus",
+      "Stand: 11.12.2026, 11:00 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
+    ],
+    "source": "Echtzeitdaten der Deutschen Bahn",
+    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
+  },
+  {
     "id": "2026-12-11-termine",
     "checked": "2026-12-11",
     "zeit": "10:00",
@@ -66,22 +82,6 @@
     "source": "hessenschau.de Verkehrsservice",
     "url": "https://www.hessenschau.de/verkehr/index.html#361289356",
     "zeit": "07:43"
-  },
-  {
-    "id": "bahn-2026-12-11",
-    "checked": "2026-12-11",
-    "zeit": "05:00",
-    "valid_until": "2026-12-11",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Zugausfall ab Bad König",
-    "paragraphs": [
-      "RB 81 (Zug 25214) Bad König → Darmstadt Hbf, 05:47: fällt aus",
-      "Stand: 11.12.2026, 05:00 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
   },
   {
     "id": "wacht-rhein-festtagsbuffets-2026",
