@@ -1,5 +1,21 @@
 [
   {
+    "id": "verkehr-live-361289356",
+    "checked": "2026-12-11",
+    "valid_until": "2026-12-12",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "B45: Höchst im Odenwald Michelstadt zwischen K212 und B426",
+    "paragraphs": [
+      "B45 Höchst im Odenwald - Michelstadt zwischen dem Abzweig nach Höchst im Odenwald und der B426 ist nach einem Unfall für beide Richtungen nur ein Fahrstreifen abwechselnd frei.",
+      "Stand: 11.12.2026, 07:43 Uhr"
+    ],
+    "source": "hessenschau.de Verkehrsservice",
+    "url": "https://www.hessenschau.de/verkehr/index.html#361289356",
+    "zeit": "07:43"
+  },
+  {
     "id": "bahn-2026-12-11",
     "checked": "2026-12-11",
     "zeit": "05:00",
