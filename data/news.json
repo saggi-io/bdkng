@@ -1,5 +1,25 @@
 [
   {
+    "id": "2026-12-11-termine",
+    "checked": "2026-12-11",
+    "zeit": "10:00",
+    "valid_until": "2026-12-18",
+    "categories": [
+      "termine"
+    ],
+    "title": "TERMINE & VERANSTALTUNGEN · Das Wochenende",
+    "paragraphs": [
+      "• Freitag, 11.12.: Nikolausmarkt Bad König 2026 – Rentmeisterei, Schlossplatz 2. Laut TSG-Meldung vom 11. bis 13. Dezember; Uhrzeit 17:00 nur für Freitag genannt",
+      "• Freitag, 11.12., 19:00 Uhr: Musikalische Adventsandacht – Schlosskirche Bad König",
+      "• Samstag, 12.12., 13:00 Uhr: Handball (Frauen): HSG Haibach/Glattbach II – HSG Odenwald II",
+      "• Samstag, 12.12., 17:00 Uhr: Handball (Männer): HSG Haibach/Glattbach – HSG Odenwald",
+      "• Sonntag, 13.12., 10:30 Uhr: Georg-Vetter-Museum – Georg-Vetter-Museum, Alexanderstraße 2",
+      "Änderungen bitte beim Veranstalter prüfen. Quellen: Stadt Bad König, Veranstaltungskalender; nuLiga (Handball) https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/ Stand: 11.12.2026. Automatisch zusammengestellt."
+    ],
+    "source": "Stadt Bad König, Veranstaltungskalender; nuLiga (Handball)",
+    "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/"
+  },
+  {
     "id": "stadtverkehr-390793629",
     "checked": "2026-12-11",
     "valid_until": "2026-12-25",
@@ -375,34 +395,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/sport/fussball/fussball-odenwald/kann-vfl-michelstadt-im-aufstiegsrennen-weiter-druck-machen-7130007",
     "zeit": "17:00"
-  },
-  {
-    "id": "2026-12-04-termine",
-    "checked": "2026-12-04",
-    "zeit": "10:02",
-    "valid_until": "2026-12-11",
-    "categories": [
-      "termine"
-    ],
-    "title": "TERMINE & VERANSTALTUNGEN · Das Wochenende",
-    "paragraphs": [
-      "• Freitag, 04.12.: Fritto, forno e Peroni? – Apulischer Abend im Ristorante Wandelhalle: Panzerotto, Focaccia und Francesina mit Peroni-Bier für 15,90 € (Reservierung 01516 8593998) – Ristorante Wandelhalle, Elisabethenstraße 7",
-      "• Freitag, 04.12.: Black & Lecker: Anstich dunkler Doppelbock mit winterlichem Rollbraten – Fafnirkeller, Brauereiausschank Bannenberger, Bad König",
-      "• Freitag, 04.12., 20:00 Uhr: Handball (Frauen): HSG Odenwald II – HSG Kahl/Kleinostheim II",
-      "• Samstag, 05.12., 14:00 Uhr: Annorlunda Dekoladen: Verkauf mit Lebkuchen und Glögg – Holztechnik Kling, Schwimmbadstraße 20, Bad König",
-      "• Samstag, 05.12., 15:30 Uhr: Handball (Frauen): HSG Odenwald – HSG Kahl/Kleinostheim",
-      "• Samstag, 05.12., 16:00 Uhr: Weihnachtsmarkt mit Nikolaustag – Sportlerheim Ober-Kinzig (Dorfverschönerungsverein Ober-Kinzig/Gumpersberg)",
-      "• Samstag, 05.12., 17:00 Uhr: Büdchenzauber am Café ENDLICH – Glühwein, Schmalzbrote, heiße Würstchen und Brezeln (bis 21 Uhr) – Café ENDLICH, Schulstraße 3",
-      "• Samstag, 05.12., 17:30 Uhr: Handball (Männer): HSG Odenwald II – HSG Aschafftal II",
-      "• Samstag, 05.12., 19:30 Uhr: Handball (Männer): HSG Odenwald – HSG Aschafftal",
-      "• Sonntag, 06.12., 10:30 Uhr: Georg-Vetter-Museum – Georg-Vetter-Museum, Alexanderstraße 2",
-      "• Sonntag, 06.12., 10:30 Uhr: Heimatmuseum Bad König – Schlosshof, Schlossplatz 3 (Heimat- und Geschichtsverein Bad König e.V.)",
-      "• Sonntag, 06.12., 14:00 Uhr: Tanz & Tee – Wandelhalle Bad König (Kurgesellschaft Bad König)",
-      "• Sonntag, 06.12., 14:00 Uhr: Fußball (Kreisliga A): SG Bad König/Zell – VfL Michelstadt",
-      "• Sonntag, 06.12., 17:00 Uhr: Der Nikolaus kommt nach Fürstengrund – Oberdorf / Dorfgemeinschaftshaus Fürstengrund (RV-TTC)"
-    ],
-    "source": "Stadt Bad König, Veranstaltungskalender; FuPa (Fußball); nuLiga (Handball)",
-    "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/"
   },
   {
     "id": "q-2026-12-03-mo697963383",
