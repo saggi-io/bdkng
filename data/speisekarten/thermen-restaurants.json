@@ -1,0 +1,378 @@
+{
+  "name": "Thermen Restaurants – Odenwald-Therme",
+  "genuss_name": "Odenwald-Therme Restaurant",
+  "untertitel": "Thermenrestaurant · Frühstück, Pizza, Eis & Wochenangebot",
+  "adresse": "Elisabethenstraße 13, 64732 Bad König",
+  "emoji": "🍽️",
+  "stand": "Speise- und Frühstückskarte laut Fotos vom 12.12.2026. Preise und Angebot können sich ändern.",
+  "hinweis": "Das Frühstück wird laut Aushang täglich von 9 bis 11 Uhr angeboten. Der Zeitraum des Wochenangebots wurde nicht angegeben.",
+  "bilder": [
+    "/assets/speisekarten/therme-hauptkarte.jpg",
+    "/assets/speisekarten/therme-fruehstueck.jpg",
+    "/assets/speisekarten/therme-eis.jpg",
+    "/assets/speisekarten/therme-eisbecher.jpg"
+  ],
+  "mittagstisch": {
+    "titel": "Wochenangebot",
+    "gueltig_bis": "2026-12-13",
+    "text": "Der genaue Angebotszeitraum ist auf dem Foto nicht genannt. Bitte beim Restaurant nachfragen.",
+    "tage": [
+      {
+        "tag": "Wochenangebot",
+        "gerichte": [
+          [
+            "",
+            "Steinpilz-Ricotta-Tortelli",
+            "In Butter und Salbei geschwenkt, mit Grana Padano DOP",
+            "13,90"
+          ],
+          [
+            "",
+            "Champignon-Steinpilz-Cremesuppe",
+            "Cremig und aromatisch",
+            "4,90"
+          ]
+        ]
+      }
+    ]
+  },
+  "gruppen": [
+    {
+      "titel": "🥗 Salate",
+      "liste": [
+        [
+          "",
+          "Beilagensalat",
+          "",
+          "5,90"
+        ],
+        [
+          "",
+          "Odenwälder Salat",
+          "Mit Dressing, Rohkost, Ei und Baguette",
+          "11,90"
+        ],
+        [
+          "",
+          "Odenwälder Salat mit Schinken und Käse",
+          "",
+          "13,90"
+        ],
+        [
+          "",
+          "Odenwälder Salat mit Hähnchenbrust",
+          "",
+          "14,90"
+        ],
+        [
+          "",
+          "Odenwälder Salat mit Thunfisch",
+          "",
+          "13,90"
+        ],
+        [
+          "",
+          "Odenwälder Salat mit Back-Hirtenkäse und roten Zwiebeln",
+          "",
+          "14,90"
+        ]
+      ]
+    },
+    {
+      "titel": "🍕 Pizza",
+      "hinweis": "Extra Zutat 2,00 €.",
+      "liste": [
+        [
+          "",
+          "Margherita",
+          "Tomatensoße, Mozzarella oder veganer Käse, Basilikum",
+          "10,90"
+        ],
+        [
+          "",
+          "Thunfisch",
+          "Tomatensoße, Mozzarella, Thunfisch, Zwiebeln",
+          "11,90"
+        ],
+        [
+          "",
+          "Burrata",
+          "Tomatensoße, Rucola, Cocktailtomaten, Burrata, Balsamico-Glasur",
+          "12,90"
+        ],
+        [
+          "",
+          "La Preferita",
+          "Tomatensoße, Mozzarella, Rindsalami, Paprika, rote Zwiebeln",
+          "11,90"
+        ]
+      ]
+    },
+    {
+      "titel": "🍝 Hauptgerichte",
+      "liste": [
+        [
+          "",
+          "Spaghetti mit Tomatensoße",
+          "",
+          "10,90"
+        ],
+        [
+          "",
+          "Spaghetti mit Bolognesesoße",
+          "",
+          "11,90"
+        ],
+        [
+          "",
+          "Italienische Gnocchi",
+          "Kartoffelteigklößchen mit frischem Basilikumpesto",
+          "10,90"
+        ],
+        [
+          "",
+          "Hähnchenstreifen mit Pommes und Salat",
+          "",
+          "13,90"
+        ],
+        [
+          "",
+          "Schlutzer",
+          "Teigtaschen Südtiroler Art mit Blattspinat und Hartkäse, Tomatensoße",
+          "11,90"
+        ],
+        [
+          "",
+          "Schnitzel Wiener Art",
+          "Mit Pommes und Salatbeilage",
+          "14,90"
+        ],
+        [
+          "",
+          "Schnitzel mit Champignonsoße",
+          "Mit Pommes und Salatbeilage",
+          "15,90"
+        ],
+        [
+          "",
+          "Schnitzel mit Bolognesesoße",
+          "Mit Pommes und Salatbeilage",
+          "15,90"
+        ],
+        [
+          "",
+          "Rinds- oder Chickenburger",
+          "Mit Pommes und Salatbeilage",
+          "15,50"
+        ],
+        [
+          "",
+          "Veggie Burger",
+          "Mit Pommes und Salatbeilage",
+          "14,90"
+        ]
+      ]
+    },
+    {
+      "titel": "🍟 Snacks",
+      "liste": [
+        [
+          "",
+          "Portion Pommes",
+          "",
+          "4,90"
+        ],
+        [
+          "",
+          "Bratwurst/Rindwurst mit Brötchen",
+          "",
+          "6,90"
+        ],
+        [
+          "",
+          "Bratwurst/Rindwurst mit Pommes",
+          "",
+          "8,90"
+        ],
+        [
+          "",
+          "Currywurst mit Brötchen",
+          "",
+          "7,90"
+        ],
+        [
+          "",
+          "Currywurst mit Pommes",
+          "",
+          "9,90"
+        ],
+        [
+          "",
+          "Tagessuppe",
+          "",
+          "4,90"
+        ]
+      ]
+    },
+    {
+      "titel": "🍰 Desserts",
+      "liste": [
+        [
+          "",
+          "Tiramisu",
+          "Biskuit, Kaffee, Zabaionecreme, Kakao, Schlagsahne",
+          "4,50"
+        ],
+        [
+          "",
+          "Stück Kuchen",
+          "",
+          "3,50"
+        ],
+        [
+          "",
+          "Stück Torte",
+          "",
+          "3,90"
+        ]
+      ]
+    },
+    {
+      "titel": "🍳 Frühstück",
+      "hinweis": "Täglich 9–11 Uhr. Zu jedem Essen eine Tasse schwarzer Kaffee gratis.",
+      "liste": [
+        [
+          "",
+          "Der Klassiker",
+          "Brötchen, Käse und Salami, Butter und Marmelade, hartgekochtes Ei, grüner Salat",
+          "9,90"
+        ],
+        [
+          "",
+          "American Breakfast",
+          "Bratwürstchen, Rührei, Bacon, gebratene Kartoffeln, Brot",
+          "11,90"
+        ],
+        [
+          "",
+          "Original Buttermilk Pancakes",
+          "Mit Ahornsirup und Waldbeeren oder Schokosoße und Schlagsahne",
+          "8,90"
+        ],
+        [
+          "",
+          "Belegte Brötchen und Brezeln",
+          "Je nach Auswahl",
+          "2,50–3,50"
+        ]
+      ]
+    },
+    {
+      "titel": "☕ Frühstücksgetränke",
+      "liste": [
+        [
+          "",
+          "Kaffeespezialitäten",
+          "Kaffee, Milchkaffee, Cappuccino, Latte Macchiato, Espresso, heißer Schokolade u. a.",
+          "2,90–3,90"
+        ],
+        [
+          "",
+          "Teespezialitäten",
+          "",
+          "3,00"
+        ],
+        [
+          "",
+          "Frisch gepresster Orangensaft",
+          "0,30 l",
+          "5,00"
+        ],
+        [
+          "",
+          "Smoothies / Milkshake",
+          "0,37 l",
+          "5,50"
+        ],
+        [
+          "",
+          "Prosecco",
+          "0,10 l",
+          "4,50"
+        ]
+      ]
+    },
+    {
+      "titel": "🍨 Eis",
+      "hinweis": "Sorten: Schokolade, Stracciatella, Vanille, Pistazie, Zitrone, Mango, Melone und Sauerkirschsahne.",
+      "liste": [
+        [
+          "",
+          "1 Kugel",
+          "",
+          "1,80"
+        ],
+        [
+          "",
+          "2 Kugeln",
+          "",
+          "3,50"
+        ],
+        [
+          "",
+          "3 Kugeln",
+          "",
+          "5,00"
+        ],
+        [
+          "",
+          "Sahne",
+          "",
+          "1,00"
+        ],
+        [
+          "",
+          "Topping",
+          "",
+          "1,00"
+        ],
+        [
+          "",
+          "Affogato Italiano",
+          "Vanilleeis mit heißem Espresso",
+          "4,50"
+        ],
+        [
+          "",
+          "Eiskaffee",
+          "Vanilleeis, Kaffee, Sahne und Schokoladentopping",
+          "5,50"
+        ],
+        [
+          "",
+          "Sauerkirschbecher",
+          "Vanilleeis, Sauerkirschen, Sahne und Amarena-Topping",
+          "5,90"
+        ],
+        [
+          "",
+          "Dolce Vita Becher",
+          "Pistazien-, Vanille- und Stracciatellaeis, Sahne und Schokoladensoße",
+          "6,90"
+        ],
+        [
+          "",
+          "Limoncello Becher",
+          "Zitronen- und Vanilleeis, Sahne und Limoncello",
+          "7,50"
+        ],
+        [
+          "",
+          "Schoko Traum",
+          "Schokoladeneis, Sahne und Schokoladensoße",
+          "5,90"
+        ]
+      ]
+    }
+  ]
+}
