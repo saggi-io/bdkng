@@ -33,7 +33,7 @@ field(channel, "title", "BDKNG – Bad König kompakt")
 field(channel, "link", "https://bdkng.de/")
 field(channel, "description", "Aktuelle Meldungen aus Bad König und Umgebung.")
 field(channel, "language", "de-de")
-ET.SubElement(channel, "atom:link", {"href": "https://raw.githubusercontent.com/saggi-io/bdkng/main/rss.xml", "rel": "self", "type": "application/rss+xml"})
+ET.SubElement(channel, "atom:link", {"href": "https://bdkng.de/rss.xml", "rel": "self", "type": "application/rss+xml"})
 for published, item, category in items[:30]:
     url = f'https://bdkng.de/{category}.html#{item["id"]}'
     entry = ET.SubElement(channel, "item")
