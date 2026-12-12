@@ -1,0 +1,57 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Sa. 12.12. · 19:30 Uhr",
+ "quelle": "Zeitungsanzeige, bild.de, Thermen Restaurants – Ankündigung",
+ "zeilen": [
+  {
+   "t": "Bad Königer Malerbetrieb in Premium-Malerverbund",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Voice of Germany: Timo Görnhardt aus Brombachtal auf Platz 2",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Thermen Restaurants: Wochenangebot mit Tortelli und Pilzcremesuppe",
+   "r": "genuss",
+   "k": "Genuss & Gewerbe"
+  }
+ ],
+ "morgen_ueber": "So. 13.12.",
+ "morgen": [
+  [
+   "🌧️",
+   "Wetter",
+   "Regen, 0 bis 7 °C, 5,2 l/m²"
+  ],
+  [
+   "📅",
+   "Termine",
+   "10:30 Uhr: Georg-Vetter-Museum"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,69 € (Reichelsheim), Diesel ab 1,94 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
