@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11",
+ "stand": "2026-12-12",
  "karten": [
   {
    "slug": "cafe-endlich",
@@ -90,6 +90,39 @@
    "telefon": "0151 61206718",
    "mittagstisch": null,
    "stand": "Getränkekarte, fotografiert am 25.11.2026 – Preisänderungen vorbehalten, Angaben ohne Gewähr."
+  },
+  {
+   "slug": "thermen-restaurants",
+   "name": "Thermen Restaurants – Odenwald-Therme",
+   "url": "/speisekarte-thermen-restaurants.html",
+   "extern": false,
+   "emoji": "🍽️",
+   "telefon": "",
+   "mittagstisch": {
+    "titel": "Wochenangebot",
+    "gueltig_bis": "2026-12-13",
+    "text": "Der genaue Angebotszeitraum ist auf dem Foto nicht genannt. Bitte beim Restaurant nachfragen.",
+    "tage": [
+     {
+      "tag": "Wochenangebot",
+      "gerichte": [
+       [
+        "",
+        "Steinpilz-Ricotta-Tortelli",
+        "In Butter und Salbei geschwenkt, mit Grana Padano DOP",
+        "13,90"
+       ],
+       [
+        "",
+        "Champignon-Steinpilz-Cremesuppe",
+        "Cremig und aromatisch",
+        "4,90"
+       ]
+      ]
+     }
+    ]
+   },
+   "stand": "Speise- und Frühstückskarte laut Fotos vom 12.12.2026. Preise und Angebot können sich ändern."
   },
   {
    "slug": "wacht-am-rhein",
