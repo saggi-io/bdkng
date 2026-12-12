@@ -5,7 +5,7 @@
     <link>https://bdkng.de/</link>
     <description>Aktuelle Meldungen aus Bad König und Umgebung.</description>
     <language>de-de</language>
-    <atom:link href="https://bdkng.de/rss.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://raw.githubusercontent.com/saggi-io/bdkng/main/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Voice of Germany: Timo Görnhardt aus Brombachtal auf Platz 2</title>
       <link>https://bdkng.de/aktuell.html#hand-2026-12-12-853722845</link>
