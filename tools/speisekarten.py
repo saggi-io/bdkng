@@ -24,7 +24,7 @@ def de(iso):
 
 
 def mittag_gueltig(m):
-    return bool(m) and (not m.get('gueltig_bis') or m['gueltig_bis'] >= HEUTE)
+    return bool(m) and (not (m.get('gueltig_bis') or m.get('anzeige_bis')) or (m.get('gueltig_bis') or m.get('anzeige_bis')) >= HEUTE)
 
 
 def kopf_fuss(titel, desc, url):
@@ -99,6 +99,7 @@ def seite(slug, d):
         for t in m.get('tage', []):
             h.append('<h3 class="sk-tag">' + e(t.get('tag', '')) + '</h3>' + liste_html({'liste': t.get('gerichte', [])}))
         if m.get('text'): h.append('<p>' + e(m['text']) + '</p>')
+        if m.get('bild'): h.append('<button type="button" class="sk-zoom" aria-label="Wochenangebot vergrößern"><img src="' + e(m['bild']) + '" alt="Wochenangebot ' + e(d['name']) + '" loading="lazy"></button>')
         h.append('</section>')
     gruppen = d.get('gruppen') or []
     auswahl = bool(ext) and not (d.get('bilder') or d.get('pdf'))  # kommt eine echte Karte per Mail, wird sie voll angezeigt
