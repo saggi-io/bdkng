@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-12-wetter",
+    "checked": "2026-12-12",
+    "zeit": "19:00",
+    "valid_until": "2026-12-15",
+    "categories": [
+      "wetter"
+    ],
+    "title": "WETTER · Die nächsten 3 Tage",
+    "paragraphs": [
+      "Sonntag, 13.12.: Regen, 0 bis 7 °C, Regenrisiko 100 % (ca. 5 l/m²), Böen bis 50 km/h. Frost möglich  Montag, 14.12.: leichter Regen, 4 bis 7 °C, Regenrisiko 100 % (ca. 7 l/m²)  Dienstag, 15.12.: bedeckt, 6 bis 9 °C"
+    ],
+    "source": "Wetter Bad König – wetter-badkoenig.de",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "hand-2026-12-12-919559655",
     "checked": "2026-12-12",
     "valid_until": "2026-12-22",
