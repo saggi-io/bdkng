@@ -19,7 +19,7 @@ jobs:
           # Bis zu 5 Versuche: bei gleichzeitigen Meldungen immer auf dem neuesten Stand neu rendern
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
-            python3 tools/render_news.py && python3 tools/seo.py
+            python3 tools/render_news.py && python3 tools/seo.py && python3 tools/generate_rss.py
             git add -A
             if git diff --cached --quiet; then echo "nichts zu tun"; exit 0; fi
             git commit -q -m "Rubrikseiten neu gerendert"
