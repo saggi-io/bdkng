@@ -100,7 +100,6 @@
    "telefon": "",
    "mittagstisch": {
     "titel": "Wochenangebot",
-    "gueltig_bis": "2026-12-13",
     "text": "Der genaue Angebotszeitraum ist auf dem Foto nicht genannt. Bitte beim Restaurant nachfragen.",
     "tage": [
      {
@@ -120,7 +119,9 @@
        ]
       ]
      }
-    ]
+    ],
+    "anzeige_bis": "2026-12-13",
+    "bild": "/assets/speisekarten/therme-wochenangebot.jpg"
    },
    "stand": "Speise- und Frühstückskarte laut Fotos vom 12.12.2026. Preise und Angebot können sich ändern."
   },
