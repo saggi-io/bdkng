@@ -16,22 +16,6 @@
     "url": "https://bdkng.de"
   },
   {
-    "id": "bahn-2026-12-11",
-    "checked": "2026-12-11",
-    "zeit": "11:00",
-    "valid_until": "2026-12-11",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Zugausfall ab Bad König",
-    "paragraphs": [
-      "RB 82 (Zug 25167) Bad König → Erbach, 12:35: fällt aus",
-      "Stand: 11.12.2026, 11:00 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
-  },
-  {
     "id": "2026-12-11-termine",
     "checked": "2026-12-11",
     "zeit": "10:00",
@@ -114,22 +98,6 @@
     ],
     "source": "Restaurant Wacht am Rhein – Speisekarte auf BDKNG",
     "url": "https://bdkng.de/speisekarte-wacht-am-rhein.html#termine"
-  },
-  {
-    "id": "2026-12-10-wetter",
-    "checked": "2026-12-10",
-    "zeit": "19:00",
-    "valid_until": "2026-12-13",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Freitag, 11.12.: bedeckt, 3 bis 8 °C, Regenrisiko 45 % (ca. 3 l/m²)  Samstag, 12.12.: bedeckt, 3 bis 5 °C, Regenrisiko 30 % (ca. 1 l/m²)  Sonntag, 13.12.: bedeckt, 3 bis 7 °C, Regenrisiko 67 % (ca. 5 l/m²)",
-      "Amtliche WARNUNG vor WINDBÖEN (Do 12:00 bis Do 22:00 Uhr)  Amtliche WARNUNG vor WINDBÖEN (Fr 00:00 bis Fr 03:00 Uhr)"
-    ],
-    "source": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev",
-    "url": "https://bdkng.de"
   },
   {
     "id": "q-2026-12-10-592006136",
@@ -488,52 +456,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/lokales/odenwaldkreis/erbach-odenwaldkreis/baeckerei-schaefer-zieht-in-die-alte-erbacher-postbank-6697287",
     "zeit": "11:00"
-  },
-  {
-    "id": "hk-2026-12-01-758375598",
-    "checked": "2026-12-01",
-    "valid_until": "2026-12-11",
-    "categories": [
-      "wichtig",
-      "aktuell"
-    ],
-    "title": "Feuerwehreinsatz in der Kernstadt: Kaminofen statt Zimmerbrand",
-    "paragraphs": [
-      "Am Sonntagabend wurde der Feuerwehr ein Zimmerbrand in der Kernstadt gemeldet. Die Wehren aus Bad König und Zell rückten zusammen mit dem Rettungsdienst aus. Vor Ort zeigte sich zum Glück kein Brand: Ein defekter Kaminofen hatte etwas Rauch in der Wohnung verursacht. Nach kräftigem Lüften war die Lage schnell erledigt."
-    ],
-    "source": "Feuerwehr Bad König (Facebook)",
-    "url": "https://bdkng.de",
-    "zeit": "21:45"
-  },
-  {
-    "id": "hk-2026-12-01-426928372",
-    "checked": "2026-12-01",
-    "valid_until": "2026-12-11",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Eisparadies Dolce Vita geht in die Winterpause",
-    "paragraphs": [
-      "Das Eisparadies Dolce Vita am Schloßplatz hat bis einschließlich Sonntag, 6. Dezember, noch täglich von 12 bis 17 Uhr geöffnet. Ab Montag, 7. Dezember, ist Winterpause. Neustart ist am ersten Februar-Wochenende 2027."
-    ],
-    "source": "Eisparadies Dolce Vita Bad König (Facebook)",
-    "url": "https://bdkng.de/speisekarte-eisparadies-dolce-vita.html",
-    "zeit": "21:45"
-  },
-  {
-    "id": "q-2026-12-01-605677058",
-    "checked": "2026-12-01",
-    "zeit": "13:00",
-    "valid_until": "2026-12-11",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Weihnachtsbäume zum Selbstschlagen",
-    "paragraphs": [
-      "Die Revierförsterei bietet auch in diesem Jahr wieder die Möglichkeit unter fachkundiger Leitung Weihnachtsbäume selbst zu schlagen. Termin: 05.12.2026, 10 Uhr, Treffpunkt: Friedhof Bad König Um vorherige Anmeldung bei Förster Joshua Jakob unter der Mobilrufnummer: 0151-23548368 wird gebeten."
-    ],
-    "source": "Stadt Bad König",
-    "url": "https://www.badkoenig.de/aktuelle-nachrichten/weihnachtsbaeume-zum-selbstschlagen/"
   },
   {
     "id": "genuss-hinweise",
