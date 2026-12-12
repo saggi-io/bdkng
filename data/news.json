@@ -1,490 +1,467 @@
 [
-  {
-    "id": "hand-2026-12-12-853722845",
-    "checked": "2026-12-12",
-    "valid_until": "2026-12-22",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Voice of Germany: Timo Görnhardt aus Brombachtal auf Platz 2",
-    "paragraphs": [
-      "Großer Erfolg für die Region: Der Odenwälder Timo Görnhardt, der in Brombachtal wohnt, hat im Finale von The Voice of Germany den zweiten Platz belegt. Den Sieg verpasste er nur knapp. Die Entscheidung gibt es laut Bericht auch auf YouTube zu sehen."
-    ],
-    "source": "bild.de (laut Screenshot)",
-    "url": "https://bdkng.de",
-    "zeit": "08:52"
-  },
-  {
-    "id": "2026-12-11-wetter",
-    "checked": "2026-12-11",
-    "zeit": "19:00",
-    "valid_until": "2026-12-14",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Samstag, 12.12.: bedeckt, 3 bis 4 °C  Sonntag, 13.12.: Regen, 3 bis 8 °C, Regenrisiko 74 % (ca. 7 l/m²)  Montag, 14.12.: bedeckt, 6 bis 7 °C, Regenrisiko 70 % (ca. 5 l/m²)",
-      "Amtliche WARNUNG vor GLÄTTE (Fr 14:00 bis Fr 20:00 Uhr)"
-    ],
-    "source": "Deutscher Wetterdienst (DWD), Vorhersage über brightsky.dev",
-    "url": "https://bdkng.de"
-  },
-  {
-    "id": "2026-12-11-termine",
-    "checked": "2026-12-11",
-    "zeit": "10:00",
-    "valid_until": "2026-12-18",
-    "categories": [
-      "termine"
-    ],
-    "title": "TERMINE & VERANSTALTUNGEN · Das Wochenende",
-    "paragraphs": [
-      "• Freitag, 11.12.: Nikolausmarkt Bad König 2026 – Rentmeisterei, Schlossplatz 2. Laut TSG-Meldung vom 11. bis 13. Dezember; Uhrzeit 17:00 nur für Freitag genannt",
-      "• Freitag, 11.12., 19:00 Uhr: Musikalische Adventsandacht – Schlosskirche Bad König",
-      "• Samstag, 12.12., 13:00 Uhr: Handball (Frauen): HSG Haibach/Glattbach II – HSG Odenwald II",
-      "• Samstag, 12.12., 17:00 Uhr: Handball (Männer): HSG Haibach/Glattbach – HSG Odenwald",
-      "• Sonntag, 13.12., 10:30 Uhr: Georg-Vetter-Museum – Georg-Vetter-Museum, Alexanderstraße 2",
-      "Änderungen bitte beim Veranstalter prüfen. Quellen: Stadt Bad König, Veranstaltungskalender; nuLiga (Handball) https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/ Stand: 11.12.2026. Automatisch zusammengestellt."
-    ],
-    "source": "Stadt Bad König, Veranstaltungskalender; nuLiga (Handball)",
-    "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/"
-  },
-  {
-    "id": "stadtverkehr-390793629",
-    "checked": "2026-12-11",
-    "valid_until": "2026-12-25",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Haltverbot Am Rosengarten wegen Autokran",
-    "paragraphs": [
-      "Am 18.12.2026 (ca. 7.00–18.00 Uhr) gilt im gesamten Verlauf der Straße Am Rosengarten Haltverbot wegen der Anfahrt eines Autokranes zur Baumaterial-Anlieferung. Anlieger wurden schriftlich informiert.",
-      "Stand: 11.12.2026. Aus den Bad Königer Stadtnachrichten bzw. meinOrt zusammengefasst."
-    ],
-    "source": "Bad Königer Stadtnachrichten / meinOrt",
-    "url": "https://meinort.de/neues?ort=2307#v390793629",
-    "zeit": "10:00"
-  },
-  {
-    "id": "verkehr-live-891470625",
-    "checked": "2026-12-11",
-    "valid_until": "2026-12-12",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "B45: Höchst im Odenwald Michelstadt",
-    "paragraphs": [
-      "Die B45 Höchst im Odenwald - Michelstadt ist zwischen Asselbrunn und Bad König-Zell wegen Reinigungsarbeiten nach einem Unfall gesperrt, dadurch in beiden Richtungen jeweils 1 km Stau. Es wird gebeten, das Gebiet weiträumig zu umfahren.",
-      "Stand: 11.12.2026, 08:43 Uhr"
-    ],
-    "source": "hessenschau.de Verkehrsservice",
-    "url": "https://www.hessenschau.de/verkehr/index.html#891470625",
-    "zeit": "08:43"
-  },
-  {
-    "id": "verkehr-live-361289356",
-    "checked": "2026-12-11",
-    "valid_until": "2026-12-12",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "B45: Höchst im Odenwald Michelstadt zwischen K212 und B426",
-    "paragraphs": [
-      "B45 Höchst im Odenwald - Michelstadt zwischen dem Abzweig nach Höchst im Odenwald und der B426 ist nach einem Unfall für beide Richtungen nur ein Fahrstreifen abwechselnd frei.",
-      "Stand: 11.12.2026, 07:43 Uhr"
-    ],
-    "source": "hessenschau.de Verkehrsservice",
-    "url": "https://www.hessenschau.de/verkehr/index.html#361289356",
-    "zeit": "07:43"
-  },
-  {
-    "id": "wacht-rhein-festtagsbuffets-2026",
-    "checked": "2026-12-10",
-    "valid_until": "2026-12-31",
-    "categories": [
-      "termine",
-      "genuss"
-    ],
-    "title": "Weihnachts- und Silvesterbuffet in der Wacht am Rhein",
-    "paragraphs": [
-      "Das Restaurant Wacht am Rhein bietet am 25. und 26. Dezember ein Weihnachtsbuffet und am 31. Dezember ein Silvesterbuffet an. Beide kosten 24,90 € pro Person und werden ab 20 Personen angeboten.",
-      "Für Weihnachten wird um Vorreservierung bis 22. Dezember gebeten, für Silvester bis 27. Dezember. Reservierung unter 06063 9518727. Die Speisen und weitere Angaben stehen in der Speisekarte."
-    ],
-    "source": "Restaurant Wacht am Rhein – Speisekarte auf BDKNG",
-    "url": "https://bdkng.de/speisekarte-wacht-am-rhein.html#termine"
-  },
-  {
-    "id": "q-2026-12-10-592006136",
-    "checked": "2026-12-10",
-    "zeit": "14:00",
-    "valid_until": "2026-12-24",
-    "categories": [
-      "verkehr",
-      "aktuell"
-    ],
-    "title": "Sperrung eines Forstwegs",
-    "paragraphs": [
-      "Hauptweg in den Abteilungen 22 und 24 für Lkw und Traktoren gesperrt. Der Hauptweg in den Abteilungen 22 und 24 wird zukünftig für Lastkraftwagen und Traktoren gesperrt. Auslöser ist die Beschädigung des Forstweges durch einen Holztransporter. Der Weg war erst kürzlich instandgesetzt worden und sollte nun wieder in einem guten Zustand genutzt werden können."
-    ],
-    "source": "Stadt Bad König",
-    "url": "https://www.badkoenig.de/aktuelle-nachrichten/wegsperrung/"
-  },
-  {
-    "id": "hk-2026-12-10-699749679",
-    "checked": "2026-12-10",
-    "valid_until": "2026-12-20",
-    "categories": [
-      "termine"
-    ],
-    "title": "Weihnachtsmenü am 25. Dezember in der Wandelhalle",
-    "paragraphs": [
-      "Die Wandelhalle (Apuliaexperience) bietet am 25. Dezember ein festliches Weihnachtsmenü an. Es beginnt mit einem Glas Prosecco, danach folgen Bruschetta mit Rindercarpaccio, Cannelloni mit Bolognese-Füllung und als Hauptgericht Schweinekotelett mit Gorgonzolasauce. Den Abschluss bildet Panettone mit Chantilly-Creme. Das Menü kostet 49,90 Euro pro Person, Getränke sind nicht enthalten. Ein Tisch muss vorab reserviert werden."
-    ],
-    "source": "Wandelhalle Apuliaexperience (Facebook)",
-    "url": "https://bdkng.de",
-    "zeit": "13:55"
-  },
-  {
-    "id": "hk-2026-12-10-361020941",
-    "checked": "2026-12-10",
-    "valid_until": "2026-12-20",
-    "categories": [
-      "termine"
-    ],
-    "title": "Mittagsmenü in der Wandelhalle am 17. Dezember",
-    "paragraphs": [
-      "Das Restaurant Wandelhalle lädt am Donnerstag, 17. Dezember 2026, von 12 bis 14 Uhr zum Mittagsmenü ein. Als Vorspeise gibt es eine cremige Erbsensuppe mit Croûtons. Zur Wahl stehen überbackene Bruschetta mit Aubergine für 12 €, Pasta mit Basilikumpesto, Tomaten und Pistazienkrokant für 14 € sowie ein paniertes Schweineschnitzel mit Kartoffeln für 16 €. Tische können telefonisch oder per WhatsApp reserviert werden."
-    ],
-    "source": "Restaurant Wandelhalle",
-    "url": "https://bdkng.de",
-    "zeit": "13:54"
-  },
-  {
-    "id": "medien-2026-12-10-130898103",
-    "checked": "2026-12-10",
-    "valid_until": "2026-12-20",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Bad König stellt Bänke gegen Diskriminierung auf",
-    "paragraphs": [
-      "Bad König setzt ein Zeichen für Vielfalt: Mit neuen Bänken will die Stadt Gewalt und Diskriminierung entgegenwirken und Gesprächsräume schaffen."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/bad-koenig-stellt-baenke-gegen-diskriminierung-auf-7313267",
-    "zeit": "13:00"
-  },
-  {
-    "id": "hand-2026-12-10-265849088",
-    "checked": "2026-12-10",
-    "valid_until": "2026-12-20",
-    "categories": [
-      "wichtig",
-      "aktuell"
-    ],
-    "title": "Schwerer Unfall zwischen Nieder- und Ober-Kinzig",
-    "paragraphs": [
-      "Auf der Landesstraße zwischen Nieder-Kinzig und Ober-Kinzig sind am Vormittag bei winterlichen Straßenverhältnissen zwei Fahrzeuge zusammengestoßen. Alarmiert waren Einsatzkräfte aus dem Kinzigtal und aus Bad König sowie Rettungsdienst und Polizei, gemeldet war eine eingeklemmte Person. Die Feuerwehr öffnete beide Unfallfahrzeuge seitlich mit hydraulischem Rettungsgerät, um die Insassen schonend zu befreien. Danach unterstützte sie den Rettungsdienst bei dessen Maßnahmen."
-    ],
-    "source": "Feuerwehr Bad König (Facebook)",
-    "url": "https://bdkng.de",
-    "zeit": "10:34"
-  },
-  {
-    "id": "q-2026-12-10-mo726872047",
-    "checked": "2026-12-10",
-    "zeit": "07:00",
-    "valid_until": "2026-12-20",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Der Odenwaldklub Bad König führt vom 16.–21.04.2027 eine Wanderfahrt ins Gebiet des Neandertalers durch.",
-    "paragraphs": [
-      "Der Odenwaldklub Bad König führt vom 16.–21.04.2027 eine Wanderfahrt ins Gebiet des Neandertalers durch. Vor Ort übernimmt die uns gut bekannte Martina Hottelmann mit dem Wanderverein Hochdahl die Führung der Wanderungen. Martina hat interessante und abwechslungsreiche Wanderungen vorgesehen. Weitere Infos und Fahrtausschreibung gibt es beim Vorsitzenden Roland Blecha, …"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/veranstaltungen-2173-2026-51-0-56188551"
-  },
-  {
-    "id": "q-2026-12-10-mo691692697",
-    "checked": "2026-12-10",
-    "zeit": "07:00",
-    "valid_until": "2026-12-20",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Pippi Langstrumpf zu Besuch in der Schule Am Bundesweiten Vorlesetag, dem 20. November, fand an der …",
-    "paragraphs": [
-      "Pippi Langstrumpf zu Besuch in der Schule Am Bundesweiten Vorlesetag, dem 20. November, fand an der Waldbachschule in Zell eine besondere Aktion statt. Zu Gast war Stefanie Fornoff, Mitarbeiterin der Volksbankfiliale, in welcher sich aktuell auch die Schule befindet. Frau Fornoff hatte ein ganz besonderes Buch mitgebracht: „Pippi Langstrumpf“ von Astrid Lindgren — ein Buch, …"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/veranstaltungen-2173-2026-51-0-56015949"
-  },
-  {
-    "id": "q-2026-12-10-mo230210107",
-    "checked": "2026-12-10",
-    "zeit": "07:00",
-    "valid_until": "2026-12-20",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Update: Restmüll: Montag, 21.12.2026 - Etzen-Gesäß, Fürstengrund Gelber Sack: Donnerstag, 24.12.2026 - …",
-    "paragraphs": [
-      "Restmüll: Montag, 21.12.2026 - Etzen-Gesäß, Fürstengrund Gelber Sack: Donnerstag, 24.12.2026 - Etzen-Gesäß, Fürstengrund, Gumpersberg, Momart, Nieder-Kinzig, Ober-Kinzig, Zell Fragen zur Müllabfuhr: 0800-9600100 (kostenlos)"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/aus-dem-rathaus-2173-2026-51-0-47282358"
-  },
-  {
-    "id": "hand-2026-12-09-931243336",
-    "checked": "2026-12-09",
-    "valid_until": "2026-12-19",
-    "categories": [
-      "wichtig",
-      "aktuell"
-    ],
-    "title": "Feuerwehr Bad König: Mehrere Einsätze in den letzten Tagen",
-    "paragraphs": [
-      "Die Feuerwehr Bad König hatte zuletzt einige Alarme abzuarbeiten. Zweimal rückte sie wegen Rauchmelder-Alarmen in Bad König aus, außerdem sicherte sie im Stadtgebiet eine Einsatzstelle für den Rettungsdienst ab. Zu einem Wohnungsbrand in Ober-Kinzig waren neben Bad König auch Kräfte aus Kinzigtal, Zell und Höchst (mit Drehleiter) sowie der Rettungsdienst im Einsatz. Der erste Einsatz war schon in der vergangenen Woche: Ein piepsender Rauchwarnmelder in einem verschlossenen Raum war zu hören."
-    ],
-    "source": "Feuerwehr Bad König (Facebook)",
-    "url": "https://bdkng.de",
-    "zeit": "15:27"
-  },
-  {
-    "id": "medien-2026-12-09-981027905",
-    "checked": "2026-12-09",
-    "valid_until": "2026-12-19",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Bäckerei Wilpert vor dem Aus: Warum im Odenwald immer mehr Betriebe schließen",
-    "paragraphs": [
-      "Nach 50 Jahren steht die Bad Königer Familienbäckerei vor dem Aus. Während expandierende Filialisten den Odenwald erobern, kämpfen kleine Betriebe ums Überleben."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/tradition-gegen-ketten-das-dilemma-der-baeckerei-wilpert-7193245",
-    "zeit": "14:00"
-  },
-  {
-    "id": "medien-2026-12-09-979274143",
-    "checked": "2026-12-09",
-    "valid_until": "2026-12-16",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwälder Kreisbeigeordneter Kevin Schmauß: B45-Ausbau muss kommen",
-    "paragraphs": [
-      "Der neue Kreisbeigeordnete Kevin Schmauß verantwortet im Odenwald zentrale Themen von Wirtschaft bis Tourismus. Wie er seinen Start in das neue Amt erlebt hat."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/odenwaelder-kreisbeigeordneter-schmauss-pocht-auf-b45-ausbau-7176666",
-    "zeit": "07:00"
-  },
-  {
-    "id": "medien-2026-12-07-976590037",
-    "checked": "2026-12-07",
-    "valid_until": "2026-12-17",
-    "categories": [
-      "sport"
-    ],
-    "title": "Handball: Frauen der HSG Odenwald bezwingen die HSG Kahl/Kleinostheim",
-    "paragraphs": [
-      "Handball-Bezirksoberligist HSG Odenwald bleibt durch den Sieg gegen Kahl oben dabei. Ein Zwischenspurt ebnet den Odenwälderinnen den Weg zum doppelten Punktgewinn."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/sport/handball/handball-odenwald-spessart/frauen-der-hsg-odenwald-zurueck-in-der-erfolgsspur-7149354",
-    "zeit": "19:00"
-  },
-  {
-    "id": "q-2026-12-07-mo251568325",
-    "checked": "2026-12-07",
-    "zeit": "15:00",
-    "valid_until": "2026-12-17",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Übergabe der „Bank - kein Platz für Diskriminierung“",
-    "paragraphs": [
-      "In der vergangenen Woche haben wir gemeinsam die Bank gegen Gewalt an Frauen eingeweiht. Einige Tage später durften wir bereits die nächste besondere Bank ihrer Bestimmung übergeben, die „Bank-kein Platz für Diskriminierung“. Zwei unterschiedliche Themen, die jedoch eine ganz wichtige Gemeinsamkeit haben, Gewalt, Ausgrenzung und Diskriminierung dürfen in unserer …"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/uebergabe-der-bank-kein-platz-fuer-diskriminierung-2173-2026-51-0-47306151"
-  },
-  {
-    "id": "hand-2026-12-07-761402225",
-    "checked": "2026-12-07",
-    "valid_until": "2026-12-17",
-    "categories": [
-      "termine"
-    ],
-    "title": "Geräucherte Forellen vom Angelverein am 19.12.",
-    "paragraphs": [
-      "Der Angelverein bietet am Samstag, 19.12.2026, geräucherte Forellen an. Die Abholung ist ab 15 Uhr möglich. Bestellen kann man per WhatsApp, und zwar bis einschließlich 13.12.2026."
-    ],
-    "source": "Angelverein (Facebook)",
-    "url": "https://bdkng.de",
-    "zeit": "11:52"
-  },
-  {
-    "id": "medien-2026-12-07-979240533",
-    "checked": "2026-12-07",
-    "valid_until": "2026-12-17",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "15.000 LEDs: Familie Papagni verwandelt ihr Haus in Etzen-Gesäß in Winterwelt",
-    "paragraphs": [
-      "Nicole Papagni schmückt gern: Immer wieder bremsen Autofahrer, die am Haus der Odenwälder Großfamilie im Bad Königer Stadtteil Etzen-Gesäß vorbeifahren. Das ist der Grund."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/winterwunderland-familie-in-etzen-gesaess-im-weihnachtsfieber-7175270",
-    "zeit": "11:00"
-  },
-  {
-    "id": "wetter-rueckblick-2026-11-30",
-    "checked": "2026-12-07",
-    "zeit": "06:30",
-    "valid_until": "2026-12-14",
-    "categories": [
-      "wetter"
-    ],
-    "title": "Wetterrückblick Bad König: 30. November bis 6. Dezember",
-    "paragraphs": [
-      "Die Woche in Zahlen: -5 bis 3 °C · 0,2 l/m² Regen · 8 Sonnenstunden · 7 trockene Tage.",
-      "Wärmster Tag: Do, 03.12. mit 3 °C. Kältester Morgen: So, 06.12. mit -5 °C.",
-      "Mo, 30.11.: -1 bis 1 °C · trocken · 0 h Sonne",
-      "Di, 01.12.: -1 bis 1 °C · trocken · 0 h Sonne",
-      "Mi, 02.12.: 1 bis 2 °C · trocken · 0 h Sonne",
-      "Do, 03.12.: 1 bis 3 °C · trocken · 0 h Sonne",
-      "Fr, 04.12.: 1 bis 2 °C · trocken · 0 h Sonne",
-      "Sa, 05.12.: -2 bis 1 °C · trocken · 3 h Sonne",
-      "So, 06.12.: -5 bis 1 °C · trocken · 6 h Sonne"
-    ],
-    "source": "Deutscher Wetterdienst (DWD), Messwerte über Bright Sky",
-    "url": "https://brightsky.dev/"
-  },
-  {
-    "id": "medien-2026-12-06-975515575",
-    "checked": "2026-12-06",
-    "valid_until": "2026-12-16",
-    "categories": [
-      "sport"
-    ],
-    "title": "VfL Michelstadt unterliegt im Verfolgerduell in Bad König",
-    "paragraphs": [
-      "Die FSV Erbach geht als Spitzenreiter der A-Liga Odenwald in die Winterpause. Verfolger VfL Michelstadt patzt gegen die SG Bad König/Zell. Die B-Liga-Spiele fallen aus."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/sport/fussball/fussball-odenwald/vfl-michelstadt-unterliegt-im-verfolgerduell-in-bad-koenig-7134132",
-    "zeit": "18:00"
-  },
-  {
-    "id": "medien-2026-12-04-975395362",
-    "checked": "2026-12-04",
-    "valid_until": "2026-12-14",
-    "categories": [
-      "sport"
-    ],
-    "title": "A-Liga Odenwald: Kann VfL Michelstadt im Aufstiegsrennen weiter Druck machen?",
-    "paragraphs": [
-      "Im Kampf um die Tabellenspitze zählt für den VfL Michelstadt in Bad König jeder Punkt. Spitzenreiter Erbach tritt zeitgleich in Brensbach an – auch kein leichtes Unterfangen."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/sport/fussball/fussball-odenwald/kann-vfl-michelstadt-im-aufstiegsrennen-weiter-druck-machen-7130007",
-    "zeit": "17:00"
-  },
-  {
-    "id": "q-2026-12-03-mo697963383",
-    "checked": "2026-12-03",
-    "zeit": "07:00",
-    "valid_until": "2026-12-13",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Kurseelsorge - Türe auf!",
-    "paragraphs": [
-      "Überall finden sich in diesen Wochen Adventskalender. Tag für Tag öffnet sich ein kleines Türchen. Dahinter verbirgt sich eine nette kleine Überraschung. Die Adventszeit ist die Zeit der offenen Türen. Nicht nur am Adventskalender. Advent, das heißt: Er kommt. Jesus kommt. Allerdings fällt er nicht einfach mit der Tür ins Haus. Er geht an verschlossenen Türen auch nicht …"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/kurseelsorge-tuere-auf-2173-2026-50-0-56042379"
-  },
-  {
-    "id": "q-2026-12-03-mo937584426",
-    "checked": "2026-12-03",
-    "zeit": "07:00",
-    "valid_until": "2026-12-13",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "TSG Bad König beim Nikolausmarkt vertreten Die TSG Bad König 1863 e.",
-    "paragraphs": [
-      "TSG Bad König beim Nikolausmarkt vertreten Die TSG Bad König 1863 e. V. ist vom 11. bis 13. Dezember beim Nikolausmarkt in Bad König auf der Freilichtbühne mit zwei Ständen vertreten. Besucherinnen und Besucher dürfen sich auf Pommes, Würstchen und süße Crêpes freuen. Die TSG lädt alle herzlich ein, vorbeizuschauen, die weihnachtliche Atmosphäre zu genießen und miteinander …"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/veranstaltungen-2173-2026-50-0-55820199"
-  },
-  {
-    "id": "hk-2026-12-02-341278857",
-    "checked": "2026-12-02",
-    "valid_until": "2026-12-12",
-    "categories": [
-      "wichtig",
-      "aktuell"
-    ],
-    "title": "Fehlalarm: Zimmerbrand in der Kernstadt war Kaminofen-Defekt",
-    "paragraphs": [
-      "Am Sonntagabend ging bei der Leitstelle die Meldung eines Zimmerbrands in der Bad Königer Kernstadt ein. Die Feuerwehr Bad König rückte zusammen mit den Kräften aus Zell und dem Rettungsdienst sofort aus. Vor Ort zeigte sich, dass es nicht brannte: Ein defekter Kaminofen hatte für etwas Rauch in der Wohnung gesorgt. Durch Lüften war das Problem schnell behoben."
-    ],
-    "source": "Feuerwehr Bad König (Facebook)",
-    "url": "https://bdkng.de",
-    "zeit": "20:30"
-  },
-  {
-    "id": "hk-2026-12-02-237379357",
-    "checked": "2026-12-02",
-    "valid_until": "2026-12-12",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Eisparadies Dolce Vita startet in die Winterpause",
-    "paragraphs": [
-      "Das Eisparadies Dolce Vita in Bad König geht wegen des Winterwetters früher in die Winterpause als geplant. Ab Montag, 7. Dezember 2026, bleibt es geschlossen. Bis einschließlich Sonntag, 6. Dezember, ist täglich von 12:00 bis 17:00 Uhr geöffnet. Nach der Pause geht es ab dem ersten Februar-Wochenende weiter."
-    ],
-    "source": "Eisparadies Dolce Vita Bad König (Facebook)",
-    "url": "https://bdkng.de",
-    "zeit": "20:29"
-  },
-  {
-    "id": "medien-2026-12-02-236789269",
-    "checked": "2026-12-02",
-    "valid_until": "2026-12-12",
-    "categories": [
-      "verkehr",
-      "aktuell"
-    ],
-    "title": "Neue Nutzung: Bäckerei Schäfer zieht in die ehemalige Erbacher Postbank",
-    "paragraphs": [
-      "Brot statt Päckchen: Das Limburger Familienunternehmen baut die Räume an der B45 derzeit um. Die Bäckereikette ist auf Expansionskurs und plant weitere Filialen im Odenwaldkreis."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/erbach-odenwaldkreis/baeckerei-schaefer-zieht-in-die-alte-erbacher-postbank-6697287",
-    "zeit": "11:00"
-  },
-  {
-    "id": "genuss-hinweise",
-    "categories": [
-      "genuss"
-    ],
-    "title": "Genuss und Alltag in Bad König",
-    "paragraphs": [
-      "Hier sammeln wir redaktionelle Meldungen über Gastronomie, Geschäfte und das örtliche Leben.",
-      "Du kennst einen öffentlich angekündigten Termin oder hast einen sachlichen Hinweis? Teile uns Datum, Ort und eine nachvollziehbare Quelle über die Kontaktseite mit."
-    ],
-    "source": "BDKNG · Redaktioneller Hinweis",
-    "url": "https://bdkng.de/kontakt.html",
-    "checked": "2026-11-02",
-    "valid_until": null
-  }
+ {
+  "id": "thermen-wochenangebot-2026-12-12",
+  "checked": "2026-12-12",
+  "zeit": "11:05",
+  "valid_until": "2026-12-13",
+  "categories": [
+   "genuss",
+   "aktuell"
+  ],
+  "title": "Thermen Restaurants: Wochenangebot mit Tortelli und Pilzcremesuppe",
+  "paragraphs": [
+   "Steinpilz-Ricotta-Tortelli mit Butter, Salbei und Grana Padano DOP: 13,90 €. Champignon-Steinpilz-Cremesuppe: 4,90 €. Der genaue Angebotszeitraum wurde nicht angegeben – bitte vor dem Besuch beim Restaurant nachfragen."
+  ],
+  "source": "Thermen Restaurants – Ankündigung",
+  "url": "https://bdkng.de/speisekarte-thermen-restaurants.html#mittag"
+ },
+ {
+  "id": "hand-2026-12-12-853722845",
+  "checked": "2026-12-12",
+  "valid_until": "2026-12-22",
+  "categories": [
+   "aktuell"
+  ],
+  "title": "Voice of Germany: Timo Görnhardt aus Brombachtal auf Platz 2",
+  "paragraphs": [
+   "Großer Erfolg für die Region: Der Odenwälder Timo Görnhardt, der in Brombachtal wohnt, hat im Finale von The Voice of Germany den zweiten Platz belegt. Den Sieg verpasste er nur knapp. Die Entscheidung gibt es laut Bericht auch auf YouTube zu sehen."
+  ],
+  "source": "bild.de (laut Screenshot)",
+  "url": "https://bdkng.de",
+  "zeit": "08:52"
+ },
+ {
+  "id": "2026-12-11-termine",
+  "checked": "2026-12-11",
+  "zeit": "10:00",
+  "valid_until": "2026-12-18",
+  "categories": [
+   "termine"
+  ],
+  "title": "TERMINE & VERANSTALTUNGEN · Das Wochenende",
+  "paragraphs": [
+   "• Freitag, 11.12.: Nikolausmarkt Bad König 2026 – Rentmeisterei, Schlossplatz 2. Laut TSG-Meldung vom 11. bis 13. Dezember; Uhrzeit 17:00 nur für Freitag genannt",
+   "• Freitag, 11.12., 19:00 Uhr: Musikalische Adventsandacht – Schlosskirche Bad König",
+   "• Samstag, 12.12., 13:00 Uhr: Handball (Frauen): HSG Haibach/Glattbach II – HSG Odenwald II",
+   "• Samstag, 12.12., 17:00 Uhr: Handball (Männer): HSG Haibach/Glattbach – HSG Odenwald",
+   "• Sonntag, 13.12., 10:30 Uhr: Georg-Vetter-Museum – Georg-Vetter-Museum, Alexanderstraße 2",
+   "Änderungen bitte beim Veranstalter prüfen. Quellen: Stadt Bad König, Veranstaltungskalender; nuLiga (Handball) https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/ Stand: 11.12.2026. Automatisch zusammengestellt."
+  ],
+  "source": "Stadt Bad König, Veranstaltungskalender; nuLiga (Handball)",
+  "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/"
+ },
+ {
+  "id": "stadtverkehr-390793629",
+  "checked": "2026-12-11",
+  "valid_until": "2026-12-25",
+  "categories": [
+   "verkehr"
+  ],
+  "title": "Haltverbot Am Rosengarten wegen Autokran",
+  "paragraphs": [
+   "Am 18.12.2026 (ca. 7.00–18.00 Uhr) gilt im gesamten Verlauf der Straße Am Rosengarten Haltverbot wegen der Anfahrt eines Autokranes zur Baumaterial-Anlieferung. Anlieger wurden schriftlich informiert.",
+   "Stand: 11.12.2026. Aus den Bad Königer Stadtnachrichten bzw. meinOrt zusammengefasst."
+  ],
+  "source": "Bad Königer Stadtnachrichten / meinOrt",
+  "url": "https://meinort.de/neues?ort=2307#v390793629",
+  "zeit": "10:00"
+ },
+ {
+  "id": "verkehr-live-891470625",
+  "checked": "2026-12-11",
+  "valid_until": "2026-12-12",
+  "categories": [
+   "verkehr"
+  ],
+  "title": "B45: Höchst im Odenwald Michelstadt",
+  "paragraphs": [
+   "Die B45 Höchst im Odenwald - Michelstadt ist zwischen Asselbrunn und Bad König-Zell wegen Reinigungsarbeiten nach einem Unfall gesperrt, dadurch in beiden Richtungen jeweils 1 km Stau. Es wird gebeten, das Gebiet weiträumig zu umfahren.",
+   "Stand: 11.12.2026, 08:43 Uhr"
+  ],
+  "source": "hessenschau.de Verkehrsservice",
+  "url": "https://www.hessenschau.de/verkehr/index.html#891470625",
+  "zeit": "08:43"
+ },
+ {
+  "id": "verkehr-live-361289356",
+  "checked": "2026-12-11",
+  "valid_until": "2026-12-12",
+  "categories": [
+   "verkehr"
+  ],
+  "title": "B45: Höchst im Odenwald Michelstadt zwischen K212 und B426",
+  "paragraphs": [
+   "B45 Höchst im Odenwald - Michelstadt zwischen dem Abzweig nach Höchst im Odenwald und der B426 ist nach einem Unfall für beide Richtungen nur ein Fahrstreifen abwechselnd frei.",
+   "Stand: 11.12.2026, 07:43 Uhr"
+  ],
+  "source": "hessenschau.de Verkehrsservice",
+  "url": "https://www.hessenschau.de/verkehr/index.html#361289356",
+  "zeit": "07:43"
+ },
+ {
+  "id": "wacht-rhein-festtagsbuffets-2026",
+  "checked": "2026-12-10",
+  "valid_until": "2026-12-31",
+  "categories": [
+   "termine",
+   "genuss"
+  ],
+  "title": "Weihnachts- und Silvesterbuffet in der Wacht am Rhein",
+  "paragraphs": [
+   "Das Restaurant Wacht am Rhein bietet am 25. und 26. Dezember ein Weihnachtsbuffet und am 31. Dezember ein Silvesterbuffet an. Beide kosten 24,90 € pro Person und werden ab 20 Personen angeboten.",
+   "Für Weihnachten wird um Vorreservierung bis 22. Dezember gebeten, für Silvester bis 27. Dezember. Reservierung unter 06063 9518727. Die Speisen und weitere Angaben stehen in der Speisekarte."
+  ],
+  "source": "Restaurant Wacht am Rhein – Speisekarte auf BDKNG",
+  "url": "https://bdkng.de/speisekarte-wacht-am-rhein.html#termine"
+ },
+ {
+  "id": "q-2026-12-10-592006136",
+  "checked": "2026-12-10",
+  "zeit": "14:00",
+  "valid_until": "2026-12-24",
+  "categories": [
+   "verkehr",
+   "aktuell"
+  ],
+  "title": "Sperrung eines Forstwegs",
+  "paragraphs": [
+   "Hauptweg in den Abteilungen 22 und 24 für Lkw und Traktoren gesperrt. Der Hauptweg in den Abteilungen 22 und 24 wird zukünftig für Lastkraftwagen und Traktoren gesperrt. Auslöser ist die Beschädigung des Forstweges durch einen Holztransporter. Der Weg war erst kürzlich instandgesetzt worden und sollte nun wieder in einem guten Zustand genutzt werden können."
+  ],
+  "source": "Stadt Bad König",
+  "url": "https://www.badkoenig.de/aktuelle-nachrichten/wegsperrung/"
+ },
+ {
+  "id": "hk-2026-12-10-699749679",
+  "checked": "2026-12-10",
+  "valid_until": "2026-12-20",
+  "categories": [
+   "termine"
+  ],
+  "title": "Weihnachtsmenü am 25. Dezember in der Wandelhalle",
+  "paragraphs": [
+   "Die Wandelhalle (Apuliaexperience) bietet am 25. Dezember ein festliches Weihnachtsmenü an. Es beginnt mit einem Glas Prosecco, danach folgen Bruschetta mit Rindercarpaccio, Cannelloni mit Bolognese-Füllung und als Hauptgericht Schweinekotelett mit Gorgonzolasauce. Den Abschluss bildet Panettone mit Chantilly-Creme. Das Menü kostet 49,90 Euro pro Person, Getränke sind nicht enthalten. Ein Tisch muss vorab reserviert werden."
+  ],
+  "source": "Wandelhalle Apuliaexperience (Facebook)",
+  "url": "https://bdkng.de",
+  "zeit": "13:55"
+ },
+ {
+  "id": "hk-2026-12-10-361020941",
+  "checked": "2026-12-10",
+  "valid_until": "2026-12-20",
+  "categories": [
+   "termine"
+  ],
+  "title": "Mittagsmenü in der Wandelhalle am 17. Dezember",
+  "paragraphs": [
+   "Das Restaurant Wandelhalle lädt am Donnerstag, 17. Dezember 2026, von 12 bis 14 Uhr zum Mittagsmenü ein. Als Vorspeise gibt es eine cremige Erbsensuppe mit Croûtons. Zur Wahl stehen überbackene Bruschetta mit Aubergine für 12 €, Pasta mit Basilikumpesto, Tomaten und Pistazienkrokant für 14 € sowie ein paniertes Schweineschnitzel mit Kartoffeln für 16 €. Tische können telefonisch oder per WhatsApp reserviert werden."
+  ],
+  "source": "Restaurant Wandelhalle",
+  "url": "https://bdkng.de",
+  "zeit": "13:54"
+ },
+ {
+  "id": "medien-2026-12-10-130898103",
+  "checked": "2026-12-10",
+  "valid_until": "2026-12-20",
+  "categories": [
+   "aktuell"
+  ],
+  "title": "Bad König stellt Bänke gegen Diskriminierung auf",
+  "paragraphs": [
+   "Bad König setzt ein Zeichen für Vielfalt: Mit neuen Bänken will die Stadt Gewalt und Diskriminierung entgegenwirken und Gesprächsräume schaffen."
+  ],
+  "source": "Echo Online",
+  "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/bad-koenig-stellt-baenke-gegen-diskriminierung-auf-7313267",
+  "zeit": "13:00"
+ },
+ {
+  "id": "hand-2026-12-10-265849088",
+  "checked": "2026-12-10",
+  "valid_until": "2026-12-20",
+  "categories": [
+   "wichtig",
+   "aktuell"
+  ],
+  "title": "Schwerer Unfall zwischen Nieder- und Ober-Kinzig",
+  "paragraphs": [
+   "Auf der Landesstraße zwischen Nieder-Kinzig und Ober-Kinzig sind am Vormittag bei winterlichen Straßenverhältnissen zwei Fahrzeuge zusammengestoßen. Alarmiert waren Einsatzkräfte aus dem Kinzigtal und aus Bad König sowie Rettungsdienst und Polizei, gemeldet war eine eingeklemmte Person. Die Feuerwehr öffnete beide Unfallfahrzeuge seitlich mit hydraulischem Rettungsgerät, um die Insassen schonend zu befreien. Danach unterstützte sie den Rettungsdienst bei dessen Maßnahmen."
+  ],
+  "source": "Feuerwehr Bad König (Facebook)",
+  "url": "https://bdkng.de",
+  "zeit": "10:34"
+ },
+ {
+  "id": "q-2026-12-10-mo726872047",
+  "checked": "2026-12-10",
+  "zeit": "07:00",
+  "valid_until": "2026-12-20",
+  "categories": [
+   "aktuell"
+  ],
+  "title": "Der Odenwaldklub Bad König führt vom 16.–21.04.2027 eine Wanderfahrt ins Gebiet des Neandertalers durch.",
+  "paragraphs": [
+   "Der Odenwaldklub Bad König führt vom 16.–21.04.2027 eine Wanderfahrt ins Gebiet des Neandertalers durch. Vor Ort übernimmt die uns gut bekannte Martina Hottelmann mit dem Wanderverein Hochdahl die Führung der Wanderungen. Martina hat interessante und abwechslungsreiche Wanderungen vorgesehen. Weitere Infos und Fahrtausschreibung gibt es beim Vorsitzenden Roland Blecha, …"
+  ],
+  "source": "Bad Königer Stadtnachrichten (meinOrt)",
+  "url": "https://meinort.de/bad-koenig/neues/veranstaltungen-2173-2026-51-0-56188551"
+ },
+ {
+  "id": "q-2026-12-10-mo691692697",
+  "checked": "2026-12-10",
+  "zeit": "07:00",
+  "valid_until": "2026-12-20",
+  "categories": [
+   "aktuell"
+  ],
+  "title": "Pippi Langstrumpf zu Besuch in der Schule Am Bundesweiten Vorlesetag, dem 20. November, fand an der …",
+  "paragraphs": [
+   "Pippi Langstrumpf zu Besuch in der Schule Am Bundesweiten Vorlesetag, dem 20. November, fand an der Waldbachschule in Zell eine besondere Aktion statt. Zu Gast war Stefanie Fornoff, Mitarbeiterin der Volksbankfiliale, in welcher sich aktuell auch die Schule befindet. Frau Fornoff hatte ein ganz besonderes Buch mitgebracht: „Pippi Langstrumpf“ von Astrid Lindgren — ein Buch, …"
+  ],
+  "source": "Bad Königer Stadtnachrichten (meinOrt)",
+  "url": "https://meinort.de/bad-koenig/neues/veranstaltungen-2173-2026-51-0-56015949"
+ },
+ {
+  "id": "q-2026-12-10-mo230210107",
+  "checked": "2026-12-10",
+  "zeit": "07:00",
+  "valid_until": "2026-12-20",
+  "categories": [
+   "aktuell"
+  ],
+  "title": "Update: Restmüll: Montag, 21.12.2026 - Etzen-Gesäß, Fürstengrund Gelber Sack: Donnerstag, 24.12.2026 - …",
+  "paragraphs": [
+   "Restmüll: Montag, 21.12.2026 - Etzen-Gesäß, Fürstengrund Gelber Sack: Donnerstag, 24.12.2026 - Etzen-Gesäß, Fürstengrund, Gumpersberg, Momart, Nieder-Kinzig, Ober-Kinzig, Zell Fragen zur Müllabfuhr: 0800-9600100 (kostenlos)"
+  ],
+  "source": "Bad Königer Stadtnachrichten (meinOrt)",
+  "url": "https://meinort.de/bad-koenig/neues/aus-dem-rathaus-2173-2026-51-0-47282358"
+ },
+ {
+  "id": "hand-2026-12-09-931243336",
+  "checked": "2026-12-09",
+  "valid_until": "2026-12-19",
+  "categories": [
+   "wichtig",
+   "aktuell"
+  ],
+  "title": "Feuerwehr Bad König: Mehrere Einsätze in den letzten Tagen",
+  "paragraphs": [
+   "Die Feuerwehr Bad König hatte zuletzt einige Alarme abzuarbeiten. Zweimal rückte sie wegen Rauchmelder-Alarmen in Bad König aus, außerdem sicherte sie im Stadtgebiet eine Einsatzstelle für den Rettungsdienst ab. Zu einem Wohnungsbrand in Ober-Kinzig waren neben Bad König auch Kräfte aus Kinzigtal, Zell und Höchst (mit Drehleiter) sowie der Rettungsdienst im Einsatz. Der erste Einsatz war schon in der vergangenen Woche: Ein piepsender Rauchwarnmelder in einem verschlossenen Raum war zu hören."
+  ],
+  "source": "Feuerwehr Bad König (Facebook)",
+  "url": "https://bdkng.de",
+  "zeit": "15:27"
+ },
+ {
+  "id": "medien-2026-12-09-981027905",
+  "checked": "2026-12-09",
+  "valid_until": "2026-12-19",
+  "categories": [
+   "aktuell"
+  ],
+  "title": "Bäckerei Wilpert vor dem Aus: Warum im Odenwald immer mehr Betriebe schließen",
+  "paragraphs": [
+   "Nach 50 Jahren steht die Bad Königer Familienbäckerei vor dem Aus. Während expandierende Filialisten den Odenwald erobern, kämpfen kleine Betriebe ums Überleben."
+  ],
+  "source": "Echo Online",
+  "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/tradition-gegen-ketten-das-dilemma-der-baeckerei-wilpert-7193245",
+  "zeit": "14:00"
+ },
+ {
+  "id": "medien-2026-12-09-979274143",
+  "checked": "2026-12-09",
+  "valid_until": "2026-12-16",
+  "categories": [
+   "verkehr"
+  ],
+  "title": "Odenwälder Kreisbeigeordneter Kevin Schmauß: B45-Ausbau muss kommen",
+  "paragraphs": [
+   "Der neue Kreisbeigeordnete Kevin Schmauß verantwortet im Odenwald zentrale Themen von Wirtschaft bis Tourismus. Wie er seinen Start in das neue Amt erlebt hat."
+  ],
+  "source": "Echo Online",
+  "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/odenwaelder-kreisbeigeordneter-schmauss-pocht-auf-b45-ausbau-7176666",
+  "zeit": "07:00"
+ },
+ {
+  "id": "medien-2026-12-07-976590037",
+  "checked": "2026-12-07",
+  "valid_until": "2026-12-17",
+  "categories": [
+   "sport"
+  ],
+  "title": "Handball: Frauen der HSG Odenwald bezwingen die HSG Kahl/Kleinostheim",
+  "paragraphs": [
+   "Handball-Bezirksoberligist HSG Odenwald bleibt durch den Sieg gegen Kahl oben dabei. Ein Zwischenspurt ebnet den Odenwälderinnen den Weg zum doppelten Punktgewinn."
+  ],
+  "source": "Echo Online",
+  "url": "https://www.echo-online.de/sport/handball/handball-odenwald-spessart/frauen-der-hsg-odenwald-zurueck-in-der-erfolgsspur-7149354",
+  "zeit": "19:00"
+ },
+ {
+  "id": "q-2026-12-07-mo251568325",
+  "checked": "2026-12-07",
+  "zeit": "15:00",
+  "valid_until": "2026-12-17",
+  "categories": [
+   "aktuell"
+  ],
+  "title": "Übergabe der „Bank - kein Platz für Diskriminierung“",
+  "paragraphs": [
+   "In der vergangenen Woche haben wir gemeinsam die Bank gegen Gewalt an Frauen eingeweiht. Einige Tage später durften wir bereits die nächste besondere Bank ihrer Bestimmung übergeben, die „Bank-kein Platz für Diskriminierung“. Zwei unterschiedliche Themen, die jedoch eine ganz wichtige Gemeinsamkeit haben, Gewalt, Ausgrenzung und Diskriminierung dürfen in unserer …"
+  ],
+  "source": "Bad Königer Stadtnachrichten (meinOrt)",
+  "url": "https://meinort.de/bad-koenig/neues/uebergabe-der-bank-kein-platz-fuer-diskriminierung-2173-2026-51-0-47306151"
+ },
+ {
+  "id": "hand-2026-12-07-761402225",
+  "checked": "2026-12-07",
+  "valid_until": "2026-12-17",
+  "categories": [
+   "termine"
+  ],
+  "title": "Geräucherte Forellen vom Angelverein am 19.12.",
+  "paragraphs": [
+   "Der Angelverein bietet am Samstag, 19.12.2026, geräucherte Forellen an. Die Abholung ist ab 15 Uhr möglich. Bestellen kann man per WhatsApp, und zwar bis einschließlich 13.12.2026."
+  ],
+  "source": "Angelverein (Facebook)",
+  "url": "https://bdkng.de",
+  "zeit": "11:52"
+ },
+ {
+  "id": "medien-2026-12-07-979240533",
+  "checked": "2026-12-07",
+  "valid_until": "2026-12-17",
+  "categories": [
+   "aktuell"
+  ],
+  "title": "15.000 LEDs: Familie Papagni verwandelt ihr Haus in Etzen-Gesäß in Winterwelt",
+  "paragraphs": [
+   "Nicole Papagni schmückt gern: Immer wieder bremsen Autofahrer, die am Haus der Odenwälder Großfamilie im Bad Königer Stadtteil Etzen-Gesäß vorbeifahren. Das ist der Grund."
+  ],
+  "source": "Echo Online",
+  "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/winterwunderland-familie-in-etzen-gesaess-im-weihnachtsfieber-7175270",
+  "zeit": "11:00"
+ },
+ {
+  "id": "medien-2026-12-06-975515575",
+  "checked": "2026-12-06",
+  "valid_until": "2026-12-16",
+  "categories": [
+   "sport"
+  ],
+  "title": "VfL Michelstadt unterliegt im Verfolgerduell in Bad König",
+  "paragraphs": [
+   "Die FSV Erbach geht als Spitzenreiter der A-Liga Odenwald in die Winterpause. Verfolger VfL Michelstadt patzt gegen die SG Bad König/Zell. Die B-Liga-Spiele fallen aus."
+  ],
+  "source": "Echo Online",
+  "url": "https://www.echo-online.de/sport/fussball/fussball-odenwald/vfl-michelstadt-unterliegt-im-verfolgerduell-in-bad-koenig-7134132",
+  "zeit": "18:00"
+ },
+ {
+  "id": "medien-2026-12-04-975395362",
+  "checked": "2026-12-04",
+  "valid_until": "2026-12-14",
+  "categories": [
+   "sport"
+  ],
+  "title": "A-Liga Odenwald: Kann VfL Michelstadt im Aufstiegsrennen weiter Druck machen?",
+  "paragraphs": [
+   "Im Kampf um die Tabellenspitze zählt für den VfL Michelstadt in Bad König jeder Punkt. Spitzenreiter Erbach tritt zeitgleich in Brensbach an – auch kein leichtes Unterfangen."
+  ],
+  "source": "Echo Online",
+  "url": "https://www.echo-online.de/sport/fussball/fussball-odenwald/kann-vfl-michelstadt-im-aufstiegsrennen-weiter-druck-machen-7130007",
+  "zeit": "17:00"
+ },
+ {
+  "id": "q-2026-12-03-mo697963383",
+  "checked": "2026-12-03",
+  "zeit": "07:00",
+  "valid_until": "2026-12-13",
+  "categories": [
+   "aktuell"
+  ],
+  "title": "Kurseelsorge - Türe auf!",
+  "paragraphs": [
+   "Überall finden sich in diesen Wochen Adventskalender. Tag für Tag öffnet sich ein kleines Türchen. Dahinter verbirgt sich eine nette kleine Überraschung. Die Adventszeit ist die Zeit der offenen Türen. Nicht nur am Adventskalender. Advent, das heißt: Er kommt. Jesus kommt. Allerdings fällt er nicht einfach mit der Tür ins Haus. Er geht an verschlossenen Türen auch nicht …"
+  ],
+  "source": "Bad Königer Stadtnachrichten (meinOrt)",
+  "url": "https://meinort.de/bad-koenig/neues/kurseelsorge-tuere-auf-2173-2026-50-0-56042379"
+ },
+ {
+  "id": "q-2026-12-03-mo937584426",
+  "checked": "2026-12-03",
+  "zeit": "07:00",
+  "valid_until": "2026-12-13",
+  "categories": [
+   "aktuell"
+  ],
+  "title": "TSG Bad König beim Nikolausmarkt vertreten Die TSG Bad König 1863 e.",
+  "paragraphs": [
+   "TSG Bad König beim Nikolausmarkt vertreten Die TSG Bad König 1863 e. V. ist vom 11. bis 13. Dezember beim Nikolausmarkt in Bad König auf der Freilichtbühne mit zwei Ständen vertreten. Besucherinnen und Besucher dürfen sich auf Pommes, Würstchen und süße Crêpes freuen. Die TSG lädt alle herzlich ein, vorbeizuschauen, die weihnachtliche Atmosphäre zu genießen und miteinander …"
+  ],
+  "source": "Bad Königer Stadtnachrichten (meinOrt)",
+  "url": "https://meinort.de/bad-koenig/neues/veranstaltungen-2173-2026-50-0-55820199"
+ },
+ {
+  "id": "hk-2026-12-02-341278857",
+  "checked": "2026-12-02",
+  "valid_until": "2026-12-12",
+  "categories": [
+   "wichtig",
+   "aktuell"
+  ],
+  "title": "Fehlalarm: Zimmerbrand in der Kernstadt war Kaminofen-Defekt",
+  "paragraphs": [
+   "Am Sonntagabend ging bei der Leitstelle die Meldung eines Zimmerbrands in der Bad Königer Kernstadt ein. Die Feuerwehr Bad König rückte zusammen mit den Kräften aus Zell und dem Rettungsdienst sofort aus. Vor Ort zeigte sich, dass es nicht brannte: Ein defekter Kaminofen hatte für etwas Rauch in der Wohnung gesorgt. Durch Lüften war das Problem schnell behoben."
+  ],
+  "source": "Feuerwehr Bad König (Facebook)",
+  "url": "https://bdkng.de",
+  "zeit": "20:30"
+ },
+ {
+  "id": "hk-2026-12-02-237379357",
+  "checked": "2026-12-02",
+  "valid_until": "2026-12-12",
+  "categories": [
+   "aktuell"
+  ],
+  "title": "Eisparadies Dolce Vita startet in die Winterpause",
+  "paragraphs": [
+   "Das Eisparadies Dolce Vita in Bad König geht wegen des Winterwetters früher in die Winterpause als geplant. Ab Montag, 7. Dezember 2026, bleibt es geschlossen. Bis einschließlich Sonntag, 6. Dezember, ist täglich von 12:00 bis 17:00 Uhr geöffnet. Nach der Pause geht es ab dem ersten Februar-Wochenende weiter."
+  ],
+  "source": "Eisparadies Dolce Vita Bad König (Facebook)",
+  "url": "https://bdkng.de",
+  "zeit": "20:29"
+ },
+ {
+  "id": "medien-2026-12-02-236789269",
+  "checked": "2026-12-02",
+  "valid_until": "2026-12-12",
+  "categories": [
+   "verkehr",
+   "aktuell"
+  ],
+  "title": "Neue Nutzung: Bäckerei Schäfer zieht in die ehemalige Erbacher Postbank",
+  "paragraphs": [
+   "Brot statt Päckchen: Das Limburger Familienunternehmen baut die Räume an der B45 derzeit um. Die Bäckereikette ist auf Expansionskurs und plant weitere Filialen im Odenwaldkreis."
+  ],
+  "source": "Echo Online",
+  "url": "https://www.echo-online.de/lokales/odenwaldkreis/erbach-odenwaldkreis/baeckerei-schaefer-zieht-in-die-alte-erbacher-postbank-6697287",
+  "zeit": "11:00"
+ },
+ {
+  "id": "genuss-hinweise",
+  "categories": [
+   "genuss"
+  ],
+  "title": "Genuss und Alltag in Bad König",
+  "paragraphs": [
+   "Hier sammeln wir redaktionelle Meldungen über Gastronomie, Geschäfte und das örtliche Leben.",
+   "Du kennst einen öffentlich angekündigten Termin oder hast einen sachlichen Hinweis? Teile uns Datum, Ort und eine nachvollziehbare Quelle über die Kontaktseite mit."
+  ],
+  "source": "BDKNG · Redaktioneller Hinweis",
+  "url": "https://bdkng.de/kontakt.html",
+  "checked": "2026-11-02",
+  "valid_until": null
+ }
 ]
