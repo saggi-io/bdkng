@@ -96,7 +96,10 @@ def render(n):
 outputs={}
 for slug in categories:
  path=root/(slug+'.html');text=path.read_text(encoding='utf-8')
- if slug=='wichtig':
+ if slug=='wetter':
+  # Die Wetterseite zeigt die Vorhersage der privaten Wetterstation im Live-Kasten.
+  items=[n for n in news if 'wetter' in n['categories'] and not re.search(r'bright\s*sky|brightsky\.dev', n.get('source','')+' '+n.get('url',''), re.I) and not n['id'].endswith('-wetter') and not n['id'].startswith('wetter-rueckblick')]
+ elif slug=='wichtig':
   # Wichtiges: eigene Einträge plus aktuelle Polizei-, Feuerwehr-, Warn- und Sperrungsmeldungen (letzte 7 Tage)
   from datetime import date,timedelta
   grenze=(date.today()-timedelta(days=7)).isoformat()
