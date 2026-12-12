@@ -1,7 +1,35 @@
 {
- "stand": "2026-12-11T06:00",
+ "stand": "2026-12-12T06:00",
  "quelle": "FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
  "spiele": [
+  {
+   "date": "2026-12-27",
+   "time": "12:54",
+   "home": "SV Gammelsbach",
+   "away": "SG Bad König/Zell",
+   "team": "m1"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "14:25",
+   "home": "SG Bad König/Zell",
+   "away": "Türkspor Beerfelden",
+   "team": "m1"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "15:30",
+   "home": "SG Bad König/Zell",
+   "away": "SV Beerfelden",
+   "team": "m1"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "16:22",
+   "home": "SG Sandbach",
+   "away": "SG Bad König/Zell",
+   "team": "m1"
+  },
   {
    "date": "2027-02-14",
    "time": "13:00",
