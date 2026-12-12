@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-07T05:30",
- "von": "2026-12-07",
- "bis": "2027-04-06",
+ "stand": "2026-12-12T05:30",
+ "von": "2026-12-12",
+ "bis": "2027-04-11",
  "quelle": "Stadt Bad König, Veranstaltungskalender; Freilichtbühne Bad König (freilichtbuehne-bad-koenig.de)",
  "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/",
  "termine": [
@@ -13,15 +13,6 @@
    "ort": "Rentmeisterei, Schlossplatz 2",
    "veranstalter": "",
    "info": ""
-  },
-  {
-   "datum": "2026-12-11",
-   "bis": "",
-   "uhrzeit": "19:00",
-   "titel": "Musikalische Adventsandacht",
-   "ort": "Schlosskirche Bad König",
-   "veranstalter": "",
-   "info": "Mit Johannes Schmidtke (Orgel) und Pfarrer Martin Hecker."
   },
   {
    "datum": "2026-12-13",
