@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T17:40",
+ "stand": "2026-12-12T19:40",
  "quelle": "FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -926,8 +926,8 @@
    "team": "Männer",
    "home": "HSG Haibach/Glattbach",
    "away": "HSG Odenwald",
-   "hg": 17,
-   "ag": 20
+   "hg": 35,
+   "ag": 37
   },
   {
    "date": "2026-12-05",
