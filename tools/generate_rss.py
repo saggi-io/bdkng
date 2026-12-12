@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 
 root = Path(__file__).resolve().parents[1]
 news = json.loads((root / "data/news.json").read_text(encoding="utf-8"))
-today = date.today().isoformat()
+today = datetime.now(ZoneInfo("Europe/Berlin")).date().isoformat()
 categories = {"aktuell", "verkehr", "termine", "sport", "genuss", "wichtig", "wetter", "muell"}
 items = []
 for item in news:
@@ -33,7 +33,7 @@ field(channel, "title", "BDKNG – Bad König kompakt")
 field(channel, "link", "https://bdkng.de/")
 field(channel, "description", "Aktuelle Meldungen aus Bad König und Umgebung.")
 field(channel, "language", "de-de")
-ET.SubElement(channel, "atom:link", {"href": "https://bdkng.de/rss.xml", "rel": "self", "type": "application/rss+xml"})
+ET.SubElement(channel, "atom:link", {"href": "https://raw.githubusercontent.com/saggi-io/bdkng/main/rss.xml", "rel": "self", "type": "application/rss+xml"})
 for published, item, category in items[:30]:
     url = f'https://bdkng.de/{category}.html#{item["id"]}'
     entry = ET.SubElement(channel, "item")
