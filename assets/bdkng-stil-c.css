@@ -41,3 +41,6 @@ html.stil-c #genuss h3::before{content:'🍴 '}html.stil-c #wichtig h3::before{c
 html.stil-c .sozial-breit{background:linear-gradient(135deg,#FF7A59,#C86DD7);border:0;color:#fff;box-shadow:0 14px 34px rgba(200,109,215,.25)}
 html.stil-c .sozial-breit h2,html.stil-c .sozial-breit p{color:#fff}
 html.stil-c .sozial-breit .kicker{background:#fff;color:#C2456B}
+
+/* Den allgemeinen Hinweis im neuen Look nicht anzeigen. */
+html.stil-c .subhero-note{display:none!important}
