@@ -1,5 +1,20 @@
 [
   {
+    "id": "hand-2026-12-12-853722845",
+    "checked": "2026-12-12",
+    "valid_until": "2026-12-22",
+    "categories": [
+      "aktuell"
+    ],
+    "title": "Voice of Germany: Timo Görnhardt aus Brombachtal auf Platz 2",
+    "paragraphs": [
+      "Großer Erfolg für die Region: Der Odenwälder Timo Görnhardt, der in Brombachtal wohnt, hat im Finale von The Voice of Germany den zweiten Platz belegt. Den Sieg verpasste er nur knapp. Die Entscheidung gibt es laut Bericht auch auf YouTube zu sehen."
+    ],
+    "source": "bild.de (laut Screenshot)",
+    "url": "https://bdkng.de",
+    "zeit": "08:52"
+  },
+  {
     "id": "2026-12-11-wetter",
     "checked": "2026-12-11",
     "zeit": "19:00",
