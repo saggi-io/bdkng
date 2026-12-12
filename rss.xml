@@ -7,6 +7,13 @@
     <language>de-de</language>
     <atom:link href="https://bdkng.de/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>WETTER · Die nächsten 3 Tage</title>
+      <link>https://bdkng.de/wetter.html#2026-12-12-wetter</link>
+      <guid isPermaLink="true">https://bdkng.de/wetter.html#2026-12-12-wetter</guid>
+      <pubDate>Sat, 12 Dec 2026 19:00:00 +0100</pubDate>
+      <category>wetter</category>
+    </item>
+    <item>
       <title>Bad Königer Malerbetrieb in Premium-Malerverbund</title>
       <link>https://bdkng.de/aktuell.html#hand-2026-12-12-919559655</link>
       <guid isPermaLink="true">https://bdkng.de/aktuell.html#hand-2026-12-12-919559655</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://bdkng.de/aktuell.html#hk-2026-12-02-237379357</guid>
       <pubDate>Wed, 02 Dec 2026 20:29:00 +0100</pubDate>
       <category>aktuell</category>
-    </item>
-    <item>
-      <title>Neue Nutzung: Bäckerei Schäfer zieht in die ehemalige Erbacher Postbank</title>
-      <link>https://bdkng.de/verkehr.html#medien-2026-12-02-236789269</link>
-      <guid isPermaLink="true">https://bdkng.de/verkehr.html#medien-2026-12-02-236789269</guid>
-      <pubDate>Wed, 02 Dec 2026 11:00:00 +0100</pubDate>
-      <category>verkehr</category>
     </item>
   </channel>
 </rss>
