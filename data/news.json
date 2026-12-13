@@ -46,21 +46,6 @@
     "url": "https://bdkng.de/speisekarte-thermen-restaurants.html#mittag"
   },
   {
-    "id": "hand-2026-12-12-853722845",
-    "checked": "2026-12-12",
-    "valid_until": "2026-12-22",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Voice of Germany: Timo Görnhardt aus Brombachtal auf Platz 2",
-    "paragraphs": [
-      "Großer Erfolg für die Region: Der Odenwälder Timo Görnhardt, der in Brombachtal wohnt, hat im Finale von The Voice of Germany den zweiten Platz belegt. Den Sieg verpasste er nur knapp. Die Entscheidung gibt es laut Bericht auch auf YouTube zu sehen."
-    ],
-    "source": "bild.de (laut Screenshot)",
-    "url": "https://bdkng.de",
-    "zeit": "08:52"
-  },
-  {
     "id": "2026-12-11-termine",
     "checked": "2026-12-11",
     "zeit": "10:00",
@@ -95,38 +80,6 @@
     "source": "Bad Königer Stadtnachrichten / meinOrt",
     "url": "https://meinort.de/neues?ort=2307#v390793629",
     "zeit": "10:00"
-  },
-  {
-    "id": "verkehr-live-891470625",
-    "checked": "2026-12-11",
-    "valid_until": "2026-12-12",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "B45: Höchst im Odenwald Michelstadt",
-    "paragraphs": [
-      "Die B45 Höchst im Odenwald - Michelstadt ist zwischen Asselbrunn und Bad König-Zell wegen Reinigungsarbeiten nach einem Unfall gesperrt, dadurch in beiden Richtungen jeweils 1 km Stau. Es wird gebeten, das Gebiet weiträumig zu umfahren.",
-      "Stand: 11.12.2026, 08:43 Uhr"
-    ],
-    "source": "hessenschau.de Verkehrsservice",
-    "url": "https://www.hessenschau.de/verkehr/index.html#891470625",
-    "zeit": "08:43"
-  },
-  {
-    "id": "verkehr-live-361289356",
-    "checked": "2026-12-11",
-    "valid_until": "2026-12-12",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "B45: Höchst im Odenwald Michelstadt zwischen K212 und B426",
-    "paragraphs": [
-      "B45 Höchst im Odenwald - Michelstadt zwischen dem Abzweig nach Höchst im Odenwald und der B426 ist nach einem Unfall für beide Richtungen nur ein Fahrstreifen abwechselnd frei.",
-      "Stand: 11.12.2026, 07:43 Uhr"
-    ],
-    "source": "hessenschau.de Verkehrsservice",
-    "url": "https://www.hessenschau.de/verkehr/index.html#361289356",
-    "zeit": "07:43"
   },
   {
     "id": "wacht-rhein-festtagsbuffets-2026",
@@ -431,53 +384,6 @@
     ],
     "source": "Bad Königer Stadtnachrichten (meinOrt)",
     "url": "https://meinort.de/bad-koenig/neues/veranstaltungen-2173-2026-50-0-55820199"
-  },
-  {
-    "id": "hk-2026-12-02-341278857",
-    "checked": "2026-12-02",
-    "valid_until": "2026-12-12",
-    "categories": [
-      "wichtig",
-      "aktuell"
-    ],
-    "title": "Fehlalarm: Zimmerbrand in der Kernstadt war Kaminofen-Defekt",
-    "paragraphs": [
-      "Am Sonntagabend ging bei der Leitstelle die Meldung eines Zimmerbrands in der Bad Königer Kernstadt ein. Die Feuerwehr Bad König rückte zusammen mit den Kräften aus Zell und dem Rettungsdienst sofort aus. Vor Ort zeigte sich, dass es nicht brannte: Ein defekter Kaminofen hatte für etwas Rauch in der Wohnung gesorgt. Durch Lüften war das Problem schnell behoben."
-    ],
-    "source": "Feuerwehr Bad König (Facebook)",
-    "url": "https://bdkng.de",
-    "zeit": "20:30"
-  },
-  {
-    "id": "hk-2026-12-02-237379357",
-    "checked": "2026-12-02",
-    "valid_until": "2026-12-12",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Eisparadies Dolce Vita startet in die Winterpause",
-    "paragraphs": [
-      "Das Eisparadies Dolce Vita in Bad König geht wegen des Winterwetters früher in die Winterpause als geplant. Ab Montag, 7. Dezember 2026, bleibt es geschlossen. Bis einschließlich Sonntag, 6. Dezember, ist täglich von 12:00 bis 17:00 Uhr geöffnet. Nach der Pause geht es ab dem ersten Februar-Wochenende weiter."
-    ],
-    "source": "Eisparadies Dolce Vita Bad König (Facebook)",
-    "url": "https://bdkng.de",
-    "zeit": "20:29"
-  },
-  {
-    "id": "medien-2026-12-02-236789269",
-    "checked": "2026-12-02",
-    "valid_until": "2026-12-12",
-    "categories": [
-      "verkehr",
-      "aktuell"
-    ],
-    "title": "Neue Nutzung: Bäckerei Schäfer zieht in die ehemalige Erbacher Postbank",
-    "paragraphs": [
-      "Brot statt Päckchen: Das Limburger Familienunternehmen baut die Räume an der B45 derzeit um. Die Bäckereikette ist auf Expansionskurs und plant weitere Filialen im Odenwaldkreis."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/erbach-odenwaldkreis/baeckerei-schaefer-zieht-in-die-alte-erbacher-postbank-6697287",
-    "zeit": "11:00"
   },
   {
     "id": "genuss-hinweise",
