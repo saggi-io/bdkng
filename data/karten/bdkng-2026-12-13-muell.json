@@ -1,0 +1,41 @@
+{
+ "rubrik": "muell",
+ "titel": "Welche Tonne ist diese Woche dran?",
+ "ueber": "So. 13.12. · 19:04 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Papier – Montag, 14.12.",
+   "e": "🔵"
+  },
+  {
+   "t": "nur in: Kernstadt, Etzen-Gesäß, Fürstengrund, Kimbach",
+   "e": "📍"
+  },
+  {
+   "t": "Biotonne – Dienstag, 15.12.",
+   "e": "🟤"
+  },
+  {
+   "t": "überall (Kernstadt und alle Ortsteile)",
+   "e": "📍"
+  },
+  {
+   "t": "Gelbe Säcke – Mittwoch, 16.12.",
+   "e": "🟡"
+  },
+  {
+   "t": "nur in: Kernstadt, Kimbach",
+   "e": "📍"
+  },
+  {
+   "t": "Danach: Nächste Woche (21.12.–27.12.)",
+   "e": "📆"
+  },
+  {
+   "t": "Restmüll – Montag, 21.12.",
+   "e": "⚫"
+  }
+ ],
+ "quelle": "RESO Odenwald, Stadt Bad König"
+}
