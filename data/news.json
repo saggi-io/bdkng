@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-13-news-212132130",
+    "checked": "2026-12-13",
+    "zeit": "21:30",
+    "valid_until": "2026-12-20",
+    "categories": [
+      "sport"
+    ],
+    "title": "Handball: Die Ergebnisse vom Wochenende",
+    "paragraphs": [
+      "Handball\n• Sa 12.12. · Frauen II: HSG Haibach/Glattbach II – HSG Odenwald II 28:34\n• Sa 12.12. · Männer: HSG Haibach/Glattbach – HSG Odenwald 35:37"
+    ],
+    "source": "nuLiga Handball (HHV)",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "2026-12-13-muell",
     "checked": "2026-12-13",
     "zeit": "19:04",
