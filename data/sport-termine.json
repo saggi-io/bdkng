@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T19:40",
+ "stand": "2026-12-13T06:00",
  "quelle": "FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -886,22 +886,6 @@
  ],
  "handball": [
   {
-   "date": "2026-12-12",
-   "time": "13:00",
-   "liga": "F-BL",
-   "team": "Frauen",
-   "home": "HSG Haibach/Glattbach II",
-   "away": "HSG Odenwald II"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "17:00",
-   "liga": "M-BOL",
-   "team": "Männer",
-   "home": "HSG Haibach/Glattbach",
-   "away": "HSG Odenwald"
-  },
-  {
    "date": "2026-12-19",
    "time": "17:00",
    "liga": "F-BOL",
@@ -955,15 +939,6 @@
    "away": "HSG Aschafftal",
    "hg": 35,
    "ag": 19
-  },
-  {
-   "date": "2026-12-04",
-   "liga": "F-BL",
-   "team": "Frauen",
-   "home": "HSG Odenwald II",
-   "away": "HSG Kahl/Kleinostheim II",
-   "hg": 26,
-   "ag": 27
   }
  ],
  "tischtennis": [],
