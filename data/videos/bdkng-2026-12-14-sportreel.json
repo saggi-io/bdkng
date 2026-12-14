@@ -1,0 +1,22 @@
+{
+ "typ": "sport",
+ "titel": "Die Ergebnisse",
+ "ueber": "Wochenende 11.–13.12.",
+ "quelle": "nuLiga Handball",
+ "kopfzeile": "Sport-Wochenende in Bad König",
+ "hook": "Sieg! HSG Haibach/Glattbach II – HSG Odenwald II 28:34",
+ "hook_label": "Handball · Frauen II",
+ "unten": "+ 1 weitere Ergebnisse",
+ "zeilen": [
+  {
+   "t": "HSG Haibach/Glattbach II – HSG Odenwald II 28:34",
+   "r": "sport",
+   "k": "Handball · Frauen II · Sa"
+  },
+  {
+   "t": "HSG Haibach/Glattbach – HSG Odenwald 35:37",
+   "r": "sport",
+   "k": "Handball · Männer · Sa"
+  }
+ ]
+}
