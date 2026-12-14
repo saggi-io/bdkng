@@ -1,5 +1,20 @@
 [
   {
+    "id": "medien-2026-12-14-136351592",
+    "checked": "2026-12-14",
+    "valid_until": "2026-12-24",
+    "categories": [
+      "sport"
+    ],
+    "title": "Handball-Bezirksoberliga: Odenwälder Mannschaften holen Siege vor Weihnachten",
+    "paragraphs": [
+      "Die HSG Odenwald behauptet gegen die HSG Haibach/Glattbach ungeschlagen die Tabellenspitze in der Handball-Bezirksoberliga. Auch die HSG Odenwald und der TV Beerfelden gewinnen."
+    ],
+    "source": "Echo Online",
+    "url": "https://www.echo-online.de/sport/handball/handball-odenwald-spessart/tv-beerfelden-ueberwintert-nach-sieg-als-dritter-7370407",
+    "zeit": "16:00"
+  },
+  {
     "id": "2026-12-14-termine",
     "checked": "2026-12-14",
     "zeit": "09:20",
