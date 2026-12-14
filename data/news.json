@@ -1,5 +1,21 @@
 [
   {
+    "id": "bahn-2026-12-14",
+    "checked": "2026-12-14",
+    "zeit": "18:10",
+    "valid_until": "2026-12-14",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "Odenwaldbahn: Störung ab Bad König",
+    "paragraphs": [
+      "RB 82 (Zug 25179) Bad König → Erbach, 18:35: +29 Min – Polizeieinsatz",
+      "Stand: 14.12.2026, 18:10 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
+    ],
+    "source": "Echtzeitdaten der Deutschen Bahn",
+    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
+  },
+  {
     "id": "medien-2026-12-14-136351592",
     "checked": "2026-12-14",
     "valid_until": "2026-12-24",
