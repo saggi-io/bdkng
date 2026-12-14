@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13",
+ "stand": "2026-12-14",
  "karten": [
   {
    "slug": "cafe-endlich",
@@ -98,31 +98,7 @@
    "extern": false,
    "emoji": "🍽️",
    "telefon": "",
-   "mittagstisch": {
-    "titel": "Wochenangebot",
-    "text": "Der genaue Angebotszeitraum ist auf dem Foto nicht genannt. Bitte beim Restaurant nachfragen.",
-    "tage": [
-     {
-      "tag": "Wochenangebot",
-      "gerichte": [
-       [
-        "",
-        "Steinpilz-Ricotta-Tortelli",
-        "In Butter und Salbei geschwenkt, mit Grana Padano DOP",
-        "13,90"
-       ],
-       [
-        "",
-        "Champignon-Steinpilz-Cremesuppe",
-        "Cremig und aromatisch",
-        "4,90"
-       ]
-      ]
-     }
-    ],
-    "anzeige_bis": "2026-12-13",
-    "bild": "/assets/speisekarten/therme-wochenangebot.jpg"
-   },
+   "mittagstisch": null,
    "stand": "Speise- und Frühstückskarte laut Fotos vom 12.12.2026. Preise und Angebot können sich ändern."
   },
   {
