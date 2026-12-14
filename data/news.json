@@ -51,21 +51,6 @@
     "url": "https://bdkng.de"
   },
   {
-    "id": "2026-12-12-wetter",
-    "checked": "2026-12-12",
-    "zeit": "19:00",
-    "valid_until": "2026-12-15",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Sonntag, 13.12.: Regen, 0 bis 7 °C, Regenrisiko 100 % (ca. 5 l/m²), Böen bis 50 km/h. Frost möglich  Montag, 14.12.: leichter Regen, 4 bis 7 °C, Regenrisiko 100 % (ca. 7 l/m²)  Dienstag, 15.12.: bedeckt, 6 bis 9 °C"
-    ],
-    "source": "Wetter Bad König – wetter-badkoenig.de",
-    "url": "https://bdkng.de"
-  },
-  {
     "id": "hand-2026-12-12-919559655",
     "checked": "2026-12-12",
     "valid_until": "2026-12-22",
@@ -79,22 +64,6 @@
     "source": "Zeitungsanzeige (Zeitungsausschnitt, Zeitung nicht erkennbar)",
     "url": "https://bdkng.de",
     "zeit": "11:11"
-  },
-  {
-    "id": "thermen-wochenangebot-2026-12-12",
-    "checked": "2026-12-12",
-    "zeit": "11:05",
-    "valid_until": "2026-12-13",
-    "categories": [
-      "genuss",
-      "aktuell"
-    ],
-    "title": "Thermen Restaurants: Wochenangebot mit Tortelli und Pilzcremesuppe",
-    "paragraphs": [
-      "Steinpilz-Ricotta-Tortelli mit Butter, Salbei und Grana Padano DOP: 13,90 €. Champignon-Steinpilz-Cremesuppe: 4,90 €. Der genaue Angebotszeitraum wurde nicht angegeben – bitte vor dem Besuch beim Restaurant nachfragen."
-    ],
-    "source": "Thermen Restaurants – Ankündigung",
-    "url": "https://bdkng.de/speisekarte-thermen-restaurants.html#mittag"
   },
   {
     "id": "2026-12-11-termine",
@@ -405,36 +374,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/sport/fussball/fussball-odenwald/kann-vfl-michelstadt-im-aufstiegsrennen-weiter-druck-machen-7130007",
     "zeit": "17:00"
-  },
-  {
-    "id": "q-2026-12-03-mo697963383",
-    "checked": "2026-12-03",
-    "zeit": "07:00",
-    "valid_until": "2026-12-13",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Kurseelsorge - Türe auf!",
-    "paragraphs": [
-      "Überall finden sich in diesen Wochen Adventskalender. Tag für Tag öffnet sich ein kleines Türchen. Dahinter verbirgt sich eine nette kleine Überraschung. Die Adventszeit ist die Zeit der offenen Türen. Nicht nur am Adventskalender. Advent, das heißt: Er kommt. Jesus kommt. Allerdings fällt er nicht einfach mit der Tür ins Haus. Er geht an verschlossenen Türen auch nicht …"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/kurseelsorge-tuere-auf-2173-2026-50-0-56042379"
-  },
-  {
-    "id": "q-2026-12-03-mo937584426",
-    "checked": "2026-12-03",
-    "zeit": "07:00",
-    "valid_until": "2026-12-13",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "TSG Bad König beim Nikolausmarkt vertreten Die TSG Bad König 1863 e.",
-    "paragraphs": [
-      "TSG Bad König beim Nikolausmarkt vertreten Die TSG Bad König 1863 e. V. ist vom 11. bis 13. Dezember beim Nikolausmarkt in Bad König auf der Freilichtbühne mit zwei Ständen vertreten. Besucherinnen und Besucher dürfen sich auf Pommes, Würstchen und süße Crêpes freuen. Die TSG lädt alle herzlich ein, vorbeizuschauen, die weihnachtliche Atmosphäre zu genießen und miteinander …"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/veranstaltungen-2173-2026-50-0-55820199"
   },
   {
     "id": "genuss-hinweise",
