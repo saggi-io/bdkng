@@ -1,5 +1,21 @@
 [
   {
+    "id": "stadtverkehr-543235581",
+    "checked": "2026-12-14",
+    "valid_until": "2026-12-28",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "Haltverbot in der Straße Am Rosengarten wegen Autokran",
+    "paragraphs": [
+      "Am 18.12.2026 gilt von ca. 7.00 bis 18.00 Uhr im gesamten Verlauf der Straße Am Rosengarten Haltverbot, weil ein Autokran Baumaterial anliefert. Die Anlieger wurden schriftlich informiert.",
+      "Stand: 14.12.2026. Aus den Bad Königer Stadtnachrichten bzw. meinOrt zusammengefasst."
+    ],
+    "source": "Bad Königer Stadtnachrichten / meinOrt",
+    "url": "https://meinort.de/neues?ort=2307#v543235581",
+    "zeit": "09:20"
+  },
+  {
     "id": "2026-12-13-news-212132130",
     "checked": "2026-12-13",
     "zeit": "21:30",
