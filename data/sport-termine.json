@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T06:00",
+ "stand": "2026-12-14T06:00",
  "quelle": "FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -912,33 +912,6 @@
    "away": "HSG Odenwald",
    "hg": 35,
    "ag": 37
-  },
-  {
-   "date": "2026-12-05",
-   "liga": "F-BOL",
-   "team": "Frauen",
-   "home": "HSG Odenwald",
-   "away": "HSG Kahl/Kleinostheim",
-   "hg": 41,
-   "ag": 30
-  },
-  {
-   "date": "2026-12-05",
-   "liga": "M-BL",
-   "team": "Männer",
-   "home": "HSG Odenwald II",
-   "away": "HSG Aschafftal II",
-   "hg": 50,
-   "ag": 19
-  },
-  {
-   "date": "2026-12-05",
-   "liga": "M-BOL",
-   "team": "Männer",
-   "home": "HSG Odenwald",
-   "away": "HSG Aschafftal",
-   "hg": 35,
-   "ag": 19
   }
  ],
  "tischtennis": [],
