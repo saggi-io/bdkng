@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-14-wetter",
+    "checked": "2026-12-14",
+    "zeit": "19:00",
+    "valid_until": "2026-12-17",
+    "categories": [
+      "wetter"
+    ],
+    "title": "WETTER · Die nächsten 3 Tage",
+    "paragraphs": [
+      "Dienstag, 15.12.: bedeckt, 6 bis 9 °C  Mittwoch, 16.12.: bedeckt, 4 bis 9 °C  Donnerstag, 17.12.: bedeckt, 3 bis 9 °C"
+    ],
+    "source": "Wetter Bad König – wetter-badkoenig.de",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "bahn-2026-12-14",
     "checked": "2026-12-14",
     "zeit": "18:10",
