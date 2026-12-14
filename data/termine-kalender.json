@@ -1,28 +1,10 @@
 {
- "stand": "2026-12-12T05:30",
- "von": "2026-12-12",
- "bis": "2027-04-11",
+ "stand": "2026-12-14T05:30",
+ "von": "2026-12-14",
+ "bis": "2027-04-13",
  "quelle": "Stadt Bad König, Veranstaltungskalender; Freilichtbühne Bad König (freilichtbuehne-bad-koenig.de)",
  "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/",
  "termine": [
-  {
-   "datum": "2026-12-11",
-   "bis": "2026-12-13",
-   "uhrzeit": "",
-   "titel": "Nikolausmarkt Bad König 2026",
-   "ort": "Rentmeisterei, Schlossplatz 2",
-   "veranstalter": "",
-   "info": ""
-  },
-  {
-   "datum": "2026-12-13",
-   "bis": "",
-   "uhrzeit": "10:30",
-   "titel": "Georg-Vetter-Museum",
-   "ort": "Georg-Vetter-Museum, Alexanderstraße 2",
-   "veranstalter": "",
-   "info": "Frau Traudel Uhrig führt Sie gerne durch die Ausstellung"
-  },
   {
    "datum": "2026-12-17",
    "bis": "",
