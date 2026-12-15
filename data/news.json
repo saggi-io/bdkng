@@ -1,5 +1,20 @@
 [
   {
+    "id": "medien-2026-12-15-132865083",
+    "checked": "2026-12-15",
+    "valid_until": "2026-12-25",
+    "categories": [
+      "aktuell"
+    ],
+    "title": "Spritpreisdeckel: Tankstellenbetreiber aus Bad König warnt vor Folgen",
+    "paragraphs": [
+      "Die Bundesregierung hat für das kommende Jahr einen Benzinpreisdeckel beschlossen. Warum freie Tankstellen im Odenwaldkreis heftig dagegen protestieren."
+    ],
+    "source": "Echo Online",
+    "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/wenn-tanken-zum-verlustgeschaeft-wird-7337306",
+    "zeit": "14:00"
+  },
+  {
     "id": "bahn-2026-12-15",
     "checked": "2026-12-15",
     "zeit": "07:50",
