@@ -15,22 +15,6 @@
     "url": "https://bdkng.de"
   },
   {
-    "id": "bahn-2026-12-14",
-    "checked": "2026-12-14",
-    "zeit": "18:10",
-    "valid_until": "2026-12-14",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Störung ab Bad König",
-    "paragraphs": [
-      "RB 82 (Zug 25179) Bad König → Erbach, 18:35: +29 Min – Polizeieinsatz",
-      "Stand: 14.12.2026, 18:10 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
-  },
-  {
     "id": "medien-2026-12-14-136351592",
     "checked": "2026-12-14",
     "valid_until": "2026-12-24",
@@ -118,21 +102,6 @@
     ],
     "source": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2026",
     "url": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2026"
-  },
-  {
-    "id": "2026-12-13-wetter",
-    "checked": "2026-12-13",
-    "zeit": "19:00",
-    "valid_until": "2026-12-16",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Montag, 14.12.: leichter Regen, 4 bis 6 °C, Regenrisiko 100 % (ca. 6 l/m²)  Dienstag, 15.12.: bedeckt, 5 bis 9 °C  Mittwoch, 16.12.: bedeckt, 3 bis 9 °C"
-    ],
-    "source": "Wetter Bad König – wetter-badkoenig.de",
-    "url": "https://bdkng.de"
   },
   {
     "id": "hand-2026-12-12-919559655",
@@ -423,21 +392,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/sport/fussball/fussball-odenwald/vfl-michelstadt-unterliegt-im-verfolgerduell-in-bad-koenig-7134132",
     "zeit": "18:00"
-  },
-  {
-    "id": "medien-2026-12-04-975395362",
-    "checked": "2026-12-04",
-    "valid_until": "2026-12-14",
-    "categories": [
-      "sport"
-    ],
-    "title": "A-Liga Odenwald: Kann VfL Michelstadt im Aufstiegsrennen weiter Druck machen?",
-    "paragraphs": [
-      "Im Kampf um die Tabellenspitze zählt für den VfL Michelstadt in Bad König jeder Punkt. Spitzenreiter Erbach tritt zeitgleich in Brensbach an – auch kein leichtes Unterfangen."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/sport/fussball/fussball-odenwald/kann-vfl-michelstadt-im-aufstiegsrennen-weiter-druck-machen-7130007",
-    "zeit": "17:00"
   },
   {
     "id": "genuss-hinweise",
