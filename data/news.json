@@ -1,5 +1,21 @@
 [
   {
+    "id": "bahn-2026-12-15",
+    "checked": "2026-12-15",
+    "zeit": "19:20",
+    "valid_until": "2026-12-15",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "Odenwaldbahn: Störung ab Bad König",
+    "paragraphs": [
+      "RE 85 (Zug 25133) Bad König → Erbach, 19:53: +3 Min – Defekt an einem Signal",
+      "Stand: 15.12.2026, 19:20 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
+    ],
+    "source": "Echtzeitdaten der Deutschen Bahn",
+    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
+  },
+  {
     "id": "2026-12-15-wetter",
     "checked": "2026-12-15",
     "zeit": "19:00",
@@ -43,22 +59,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/wenn-tanken-zum-verlustgeschaeft-wird-7337306",
     "zeit": "14:00"
-  },
-  {
-    "id": "bahn-2026-12-15",
-    "checked": "2026-12-15",
-    "zeit": "07:50",
-    "valid_until": "2026-12-15",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Zugausfall ab Bad König",
-    "paragraphs": [
-      "RE 80 (Zug 25306) Bad König → Darmstadt Hbf, 08:04: fällt aus – Verzögerungen im Betriebsablauf",
-      "Stand: 15.12.2026, 07:50 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
   },
   {
     "id": "2026-12-14-wetter",
