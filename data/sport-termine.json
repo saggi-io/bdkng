@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T06:00",
+ "stand": "2026-12-15T06:00",
  "quelle": "FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -884,36 +884,8 @@
    "ag": 0
   }
  ],
- "handball": [
-  {
-   "date": "2026-12-19",
-   "time": "17:00",
-   "liga": "F-BOL",
-   "team": "Frauen",
-   "home": "HSG Aschaffenburg 08",
-   "away": "HSG Odenwald"
-  }
- ],
- "handball_ergebnisse": [
-  {
-   "date": "2026-12-12",
-   "liga": "F-BL",
-   "team": "Frauen",
-   "home": "HSG Haibach/Glattbach II",
-   "away": "HSG Odenwald II",
-   "hg": 28,
-   "ag": 34
-  },
-  {
-   "date": "2026-12-12",
-   "liga": "M-BOL",
-   "team": "Männer",
-   "home": "HSG Haibach/Glattbach",
-   "away": "HSG Odenwald",
-   "hg": 35,
-   "ag": 37
-  }
- ],
+ "handball": [],
+ "handball_ergebnisse": [],
  "tischtennis": [],
  "leichtathletik": [
   {
