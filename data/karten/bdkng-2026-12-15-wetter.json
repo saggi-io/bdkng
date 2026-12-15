@@ -1,0 +1,24 @@
+{
+ "rubrik": "wetter",
+ "titel": "Morgen: Schauer, 3 bis 10 °C",
+ "ueber": "Di. 15.12. · 19:00 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Mittwoch, 16.12.: bedeckt, 4 bis 9 °C",
+   "e": "☁️"
+  },
+  {
+   "t": "Donnerstag, 17.12.: Schauer, 3 bis 10 °C, Regenrisiko 41 %",
+   "e": "🌦️"
+  },
+  {
+   "t": "Freitag, 18.12.: bedeckt, 4 bis 8 °C",
+   "e": "☁️"
+  },
+  {
+   "t": "Stand der Vorhersage: 15.12.2026, 13:03 Uhr."
+  }
+ ],
+ "quelle": "Wetter Bad König – wetter-badkoenig.de"
+}
