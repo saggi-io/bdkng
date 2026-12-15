@@ -1,5 +1,21 @@
 [
   {
+    "id": "bahn-2026-12-15",
+    "checked": "2026-12-15",
+    "zeit": "06:40",
+    "valid_until": "2026-12-15",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "Odenwaldbahn: Störung ab Bad König",
+    "paragraphs": [
+      "RB 81 (Zug 25213) Bad König → Eberbach, 07:07: +13 Min – Defekt an einem Signal",
+      "Stand: 15.12.2026, 06:40 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
+    ],
+    "source": "Echtzeitdaten der Deutschen Bahn",
+    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
+  },
+  {
     "id": "2026-12-14-wetter",
     "checked": "2026-12-14",
     "zeit": "19:00",
