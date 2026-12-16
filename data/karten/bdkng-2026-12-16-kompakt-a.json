@@ -1,0 +1,24 @@
+{
+ "rubrik": "aktuell",
+ "titel": "Heute in Bad König: 3 Neuigkeiten",
+ "ueber": "Mi. 16.12. · 18:00 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Heute",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Morgen, 17.12.",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Meldungen",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  }
+ ],
+ "quelle": "BDKNG"
+}
