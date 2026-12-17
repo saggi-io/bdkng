@@ -15,21 +15,6 @@
     "url": "https://bdkng.de"
   },
   {
-    "id": "2026-12-15-wetter",
-    "checked": "2026-12-15",
-    "zeit": "19:00",
-    "valid_until": "2026-12-18",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Mittwoch, 16.12.: bedeckt, 4 bis 9 °C  Donnerstag, 17.12.: Schauer, 3 bis 10 °C, Regenrisiko 41 %  Freitag, 18.12.: bedeckt, 4 bis 8 °C"
-    ],
-    "source": "Wetter Bad König – wetter-badkoenig.de",
-    "url": "https://bdkng.de"
-  },
-  {
     "id": "medien-2026-12-15-945012477",
     "checked": "2026-12-15",
     "valid_until": "2026-12-25",
@@ -349,21 +334,6 @@
     "zeit": "14:00"
   },
   {
-    "id": "medien-2026-12-09-979274143",
-    "checked": "2026-12-09",
-    "valid_until": "2026-12-16",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwälder Kreisbeigeordneter Kevin Schmauß: B45-Ausbau muss kommen",
-    "paragraphs": [
-      "Der neue Kreisbeigeordnete Kevin Schmauß verantwortet im Odenwald zentrale Themen von Wirtschaft bis Tourismus. Wie er seinen Start in das neue Amt erlebt hat."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/odenwaelder-kreisbeigeordneter-schmauss-pocht-auf-b45-ausbau-7176666",
-    "zeit": "07:00"
-  },
-  {
     "id": "medien-2026-12-07-976590037",
     "checked": "2026-12-07",
     "valid_until": "2026-12-17",
@@ -422,21 +392,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/winterwunderland-familie-in-etzen-gesaess-im-weihnachtsfieber-7175270",
     "zeit": "11:00"
-  },
-  {
-    "id": "medien-2026-12-06-975515575",
-    "checked": "2026-12-06",
-    "valid_until": "2026-12-16",
-    "categories": [
-      "sport"
-    ],
-    "title": "VfL Michelstadt unterliegt im Verfolgerduell in Bad König",
-    "paragraphs": [
-      "Die FSV Erbach geht als Spitzenreiter der A-Liga Odenwald in die Winterpause. Verfolger VfL Michelstadt patzt gegen die SG Bad König/Zell. Die B-Liga-Spiele fallen aus."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/sport/fussball/fussball-odenwald/vfl-michelstadt-unterliegt-im-verfolgerduell-in-bad-koenig-7134132",
-    "zeit": "18:00"
   },
   {
     "id": "genuss-hinweise",
