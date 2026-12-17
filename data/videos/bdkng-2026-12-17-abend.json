@@ -1,0 +1,52 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Do. 17.12. · 19:30 Uhr",
+ "quelle": "Echo Online",
+ "zeilen": [
+  {
+   "t": "Wie die evangelische Kirchengemeinde Zell den Brückenarbeitern dankt",
+   "r": "verkehr",
+   "k": "Verkehr"
+  },
+  {
+   "t": "Gegen Branchentrend: Ober-Kinziger Malerbetrieb Ballheimer wächst weiter",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  }
+ ],
+ "morgen_ueber": "Fr. 18.12.",
+ "morgen": [
+  [
+   "☁️",
+   "Wetter",
+   "Bedeckt, 4 bis 8 °C"
+  ],
+  [
+   "📅",
+   "Termine",
+   "19:00 Uhr: Vortrag der Naturfreunde Bad König"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,70 € (Reichelsheim), Diesel ab 1,96 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
