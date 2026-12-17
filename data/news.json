@@ -1,5 +1,21 @@
 [
   {
+    "id": "medien-2026-12-17-165007835",
+    "checked": "2026-12-17",
+    "valid_until": "2026-12-27",
+    "categories": [
+      "verkehr",
+      "aktuell"
+    ],
+    "title": "Wie die evangelische Kirchengemeinde Zell den Brückenarbeitern dankt",
+    "paragraphs": [
+      "Brücken bauen und Menschen zusammenbringen: Nach diesem Motto gab es nun bei der evangelischen Kirchengemeinde Zell ein gemeinsames Mittagessen der besonderen Art."
+    ],
+    "source": "Echo Online",
+    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/wie-zeller-kirchengemeinde-den-brueckenarbeitern-dankt-7471165",
+    "zeit": "13:00"
+  },
+  {
     "id": "2026-12-16-wetter",
     "checked": "2026-12-16",
     "zeit": "19:00",
