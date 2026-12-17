@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03",
+ "stand": "2026-12-17",
  "quelle_hinweis": "Wöchentlich automatisch aus den Bad Königer Stadtnachrichten und den Seiten der Stadt Bad König aktualisiert; Angaben ohne Gewähr, bitte bei Wichtigem bei der Stadt prüfen.",
  "eintraege": [
   {
@@ -39,9 +39,9 @@
   },
   {
    "titel": "Apotheken-Notdienst in Bad König",
-   "text": "In der Ausgabe der Stadtnachrichten 50/2026 steht für Bad König: Freitag, 04.12.2026 hat die Neue Schloss Apotheke (Bahnhofstraße 54, Tel. 06063 9517560) Notdienst; Montag, 07.12.2026 hat die Kur Apotheke (Bahnhofstr. 11, Tel. 06063 1418) Notdienst; Mittwoch, 09.12.2026 hat die Brunnen Apotheke (Elisabethenstr. 11, Tel. 06063 912318) Notdienst; Samstag, 19.12.2026 hat die Brunnen Apotheke (Elisabethenstr. 11, Tel. 06063 912318) Notdienst; Dienstag, 29.12.2026 hat die Neue Schloss Apotheke (Bahnhofstraße 54, Tel. 06063 9517560) Notdienst.",
+   "text": "In der Ausgabe der Stadtnachrichten 51/2026 steht für Bad König: Samstag, 19.12.2026 hat die Brunnen Apotheke (Elisabethenstr. 11, Tel. 06063 912318) Notdienst; Dienstag, 29.12.2026 hat die Neue Schloss Apotheke (Bahnhofstraße 54, Tel. 06063 9517560) Notdienst; Montag, 11.01.2027 hat die Neue Schloss Apotheke (Bahnhofstraße 54, Tel. 06063 9517560) Notdienst.",
    "url": "https://epaper.wittich.de/frontend/mvc/catalog/by-name/2173/newest",
-   "gueltig_bis": "2026-12-29"
+   "gueltig_bis": "2027-01-11"
   },
   {
    "titel": "Müllabfuhr Hotline und Grünschnitt",
@@ -76,7 +76,7 @@
   },
   {
    "titel": "Bevölkerungsschutz Bad König",
-   "text": "Die Stadt Bad König arbeitet im Bevölkerungsschutz eng mit Feuerwehr, Rettungsdiensten, THW und Freiwilligen zusammen: Vorsorge, Warnung und Information, koordiniertes Handeln im Ernstfall. Themen der Stadt: Stromausfall, Afrikanische Schweinepest, Warntag. Weitere Infos beim Bundesamt für Bevölkerungsschutz (bbk.bund.de).",
+   "text": "Die Stadt Bad König arbeitet im Bevölkerungsschutz eng mit Feuerwehr, Rettungsdiensten, THW und Freiwilligen zusammen: Vorsorge, Warnung und Information, koordiniertes Handeln im Ernstfall. Themen der Stadt: Stromausfall, Afrikanische Schweinepest, Warntag. Aktuell (Sicher durch Weihnachten & Silvester): Kerzen und Lichterketten nie unbeaufsichtigt lassen und ausreichend Abstand zu brennbaren Gegenständen halten, am besten LED-Beleuchtung verwenden; Feuerwerk nur im Freien abbrennen und Abstand halten, Blindgänger liegen lassen; Rauch- und CO-Melder regelmäßig prüfen. Im Notfall ruhig bleiben, das Gebäude verlassen, die Tür hinter sich schließen und die Notrufnummer 112 wählen. Weitere Infos beim Bundesamt für Bevölkerungsschutz (bbk.bund.de).",
    "url": "https://www.badkoenig.de/leben-wohnen/schutz-hilfe/bevoelkerungsschutz/"
   },
   {
@@ -91,7 +91,7 @@
   },
   {
    "titel": "Odenwald-Therme Bad König: Öffnungszeiten und Kontakt",
-   "text": "Die Odenwald-Therme ist das Thermal- und Hallenbad von Bad König (mit Saunaland und Salzgrotte), Elisabethenstraße 13, 64732 Bad König, Telefon 06063 5785-0. Therme und Saunaland: täglich 9:00 bis 22:00 Uhr, Bade- und Saunabetrieb endet um 21:45 Uhr. Damensauna: jeden Montag 19:00 bis 22:00 Uhr, außer an Feiertagen. Sonder-Öffnungszeiten: Donnerstag 03.12.2026 9:00 bis 20:00 Uhr; 24.12.2026 und 31.12.2026 geschlossen; 01.01.2027 13:00 bis 22:00 Uhr. Salzgrotte-Termine an der Thermenkasse oder telefonisch. Eintrittspreise: https://www.odenwald-therme.de/eintrittspreise/ (Saunaland: https://www.odenwald-therme.de/saunaland/eintrittspreise-saunaland/). Aktuelle Auslastung: https://ampel.odenwald-therme.de/thermalbad.php",
+   "text": "Die Odenwald-Therme ist das Thermal- und Hallenbad von Bad König (mit Saunaland und Salzgrotte), Elisabethenstraße 13, 64732 Bad König, Telefon 06063 5785-0. Therme und Saunaland: täglich 9:00 bis 22:00 Uhr, Bade- und Saunabetrieb endet um 21:45 Uhr. Damensauna: jeden Montag 19:00 bis 22:00 Uhr, außer an Feiertagen. Sonder-Öffnungszeiten: 24.12.2026 und 31.12.2026 geschlossen; 01.01.2027 13:00 bis 22:00 Uhr. Salzgrotte-Termine an der Thermenkasse oder telefonisch. Eintrittspreise: https://www.odenwald-therme.de/eintrittspreise/ (Saunaland: https://www.odenwald-therme.de/saunaland/eintrittspreise-saunaland/). Aktuelle Auslastung: https://ampel.odenwald-therme.de/thermalbad.php",
    "url": "https://www.odenwald-therme.de/oeffnungszeiten/"
   },
   {
