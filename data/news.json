@@ -46,21 +46,6 @@
     "zeit": "13:00"
   },
   {
-    "id": "2026-12-16-wetter",
-    "checked": "2026-12-16",
-    "zeit": "19:00",
-    "valid_until": "2026-12-19",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Donnerstag, 17.12.: bedeckt, 3 bis 10 °C  Freitag, 18.12.: bedeckt, 5 bis 8 °C  Samstag, 19.12.: leichter Regen, 4 bis 9 °C, Regenrisiko 100 % (ca. 3 l/m²)"
-    ],
-    "source": "Wetter Bad König – wetter-badkoenig.de",
-    "url": "https://bdkng.de"
-  },
-  {
     "id": "medien-2026-12-15-945012477",
     "checked": "2026-12-15",
     "valid_until": "2026-12-25",
@@ -378,66 +363,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/tradition-gegen-ketten-das-dilemma-der-baeckerei-wilpert-7193245",
     "zeit": "14:00"
-  },
-  {
-    "id": "medien-2026-12-07-976590037",
-    "checked": "2026-12-07",
-    "valid_until": "2026-12-17",
-    "categories": [
-      "sport"
-    ],
-    "title": "Handball: Frauen der HSG Odenwald bezwingen die HSG Kahl/Kleinostheim",
-    "paragraphs": [
-      "Handball-Bezirksoberligist HSG Odenwald bleibt durch den Sieg gegen Kahl oben dabei. Ein Zwischenspurt ebnet den Odenwälderinnen den Weg zum doppelten Punktgewinn."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/sport/handball/handball-odenwald-spessart/frauen-der-hsg-odenwald-zurueck-in-der-erfolgsspur-7149354",
-    "zeit": "19:00"
-  },
-  {
-    "id": "q-2026-12-07-mo251568325",
-    "checked": "2026-12-07",
-    "zeit": "15:00",
-    "valid_until": "2026-12-17",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Übergabe der „Bank - kein Platz für Diskriminierung“",
-    "paragraphs": [
-      "In der vergangenen Woche haben wir gemeinsam die Bank gegen Gewalt an Frauen eingeweiht. Einige Tage später durften wir bereits die nächste besondere Bank ihrer Bestimmung übergeben, die „Bank-kein Platz für Diskriminierung“. Zwei unterschiedliche Themen, die jedoch eine ganz wichtige Gemeinsamkeit haben, Gewalt, Ausgrenzung und Diskriminierung dürfen in unserer …"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/uebergabe-der-bank-kein-platz-fuer-diskriminierung-2173-2026-51-0-47306151"
-  },
-  {
-    "id": "hand-2026-12-07-761402225",
-    "checked": "2026-12-07",
-    "valid_until": "2026-12-17",
-    "categories": [
-      "termine"
-    ],
-    "title": "Geräucherte Forellen vom Angelverein am 19.12.",
-    "paragraphs": [
-      "Der Angelverein bietet am Samstag, 19.12.2026, geräucherte Forellen an. Die Abholung ist ab 15 Uhr möglich. Bestellen kann man per WhatsApp, und zwar bis einschließlich 13.12.2026."
-    ],
-    "source": "Angelverein (Facebook)",
-    "url": "https://bdkng.de",
-    "zeit": "11:52"
-  },
-  {
-    "id": "medien-2026-12-07-979240533",
-    "checked": "2026-12-07",
-    "valid_until": "2026-12-17",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "15.000 LEDs: Familie Papagni verwandelt ihr Haus in Etzen-Gesäß in Winterwelt",
-    "paragraphs": [
-      "Nicole Papagni schmückt gern: Immer wieder bremsen Autofahrer, die am Haus der Odenwälder Großfamilie im Bad Königer Stadtteil Etzen-Gesäß vorbeifahren. Das ist der Grund."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/winterwunderland-familie-in-etzen-gesaess-im-weihnachtsfieber-7175270",
-    "zeit": "11:00"
   },
   {
     "id": "genuss-hinweise",
