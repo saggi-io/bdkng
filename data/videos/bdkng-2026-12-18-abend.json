@@ -1,0 +1,52 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Fr. 18.12. · 19:30 Uhr",
+ "quelle": "Bad Königer Stadtnachrichten",
+ "zeilen": [
+  {
+   "t": "Termine am Wochenende – alle auf bdkng.de",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Feuerwehren der Stadt Bad König",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  }
+ ],
+ "morgen_ueber": "Sa. 19.12.",
+ "morgen": [
+  [
+   "🌧️",
+   "Wetter",
+   "Regen, 1 bis 8 °C, 2,8 l/m²"
+  ],
+  [
+   "📅",
+   "Termine",
+   "12:00 Uhr: TECMUMAS Technikmuseum Bad König · 17:30 Uhr: Adventskonzert mit dem CHOR4you"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,71 € (Reichelsheim), Diesel ab 1,97 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
