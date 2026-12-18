@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-18-termine",
+    "checked": "2026-12-18",
+    "zeit": "10:00",
+    "valid_until": "2026-12-25",
+    "categories": [
+      "termine"
+    ],
+    "title": "TERMINE & VERANSTALTUNGEN · Das Wochenende",
+    "paragraphs": [
+      "• Freitag, 18.12., 10:15 Uhr: Weihnachtsgottesdienst der Evangelischen Kita mit Weihnachtsmusical – Evangelische Schlosskirche Bad König, Schlossplatz 3, Kernstadt (Evangelische Kita Bad König)",
+      "• Freitag, 18.12., 17:00 Uhr: Gute-Nacht-Geschichte im Advent – Kirche, Kernstadt (Evangelische Kirchengemeinde Bad König)",
+      "• Freitag, 18.12., 19:00 Uhr: Vortrag der Naturfreunde Bad König – Alte Schule Bad König, Schulstraße 7 (Naturfreunde Bad König)",
+      "• Samstag, 19.12., 12:00 Uhr: TECMUMAS Technikmuseum Bad König – Kulturdenkmal \"Hamburger Zigarrenfabrik\", Kimbacher Straße 79 (TECMUMAS Technikmuseum Bad König)",
+      "• Samstag, 19.12., 15:00 Uhr: Geräucherte Forellen: Abholung",
+      "• Samstag, 19.12., 17:30 Uhr: Adventskonzert mit dem CHOR4you – Hofreite neben der Volksbank, Michelstädter Straße",
+      "• Sonntag, 20.12., 10:30 Uhr: Georg-Vetter-Museum – Georg-Vetter-Museum, Alexanderstraße 2",
+      "• Sonntag, 20.12., 10:30 Uhr: Heimatmuseum Bad König – Schlosshof, Schlossplatz 3 (Heimat- und Geschichtsverein Bad König e.V.)",
+      "• Sonntag, 20.12., 12:00 Uhr: TECMUMAS Technikmuseum Bad König – Kulturdenkmal \"Hamburger Zigarrenfabrik\", Kimbacher Straße 79 (TECMUMAS Technikmuseum Bad König)",
+      "• Sonntag, 20.12., 14:00 Uhr: Seniorennachmittag im Stadtteil Zell – Gemeindesaal der Zeller Kirche (Ortsbeirat Zell und Kirchengemeinde Zell)",
+      "• Sonntag, 20.12., 14:00 Uhr: Tanz & Tee – Wandelhalle Bad König (Kurgesellschaft Bad König)",
+      "Änderungen bitte beim Veranstalter prüfen. Quellen: Stadt Bad König, Veranstaltungskalender; Bad Königer Stadtnachrichten (meinOrt-App) https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/ https://meinort.de/neues?ort=2307 Stand: 18.12.2026. Automatisch zusammengestellt."
+    ],
+    "source": "Stadt Bad König, Veranstaltungskalender; Bad Königer Stadtnachrichten (meinOrt-App)",
+    "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/"
+  },
+  {
     "id": "q-2026-12-18-mo725803354",
     "checked": "2026-12-18",
     "zeit": "07:00",
@@ -104,28 +130,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/sport/handball/handball-odenwald-spessart/tv-beerfelden-ueberwintert-nach-sieg-als-dritter-7370407",
     "zeit": "16:00"
-  },
-  {
-    "id": "2026-12-14-termine",
-    "checked": "2026-12-14",
-    "zeit": "09:20",
-    "valid_until": "2026-12-21",
-    "categories": [
-      "termine"
-    ],
-    "title": "TERMINE & VERANSTALTUNGEN · Diese Woche",
-    "paragraphs": [
-      "• Mittwoch, 16.12., 16:00 Uhr: Budenzauber auf der Weihnachtsmarkt-Terrasse (bis 19 Uhr) – Weihnachtsmusik, Leckereien wie auf dem Weihnachtsmarkt, warme Decken; bei Kälte auch drinnen im Café & Restaurant „Parkblick“ – Residenz & Hotel „Am Kurpark“ Bad König",
-      "• Donnerstag, 17.12., 12:00 Uhr: Mittagsmenü (12 bis 14 Uhr) – Restaurant Wandelhalle, Bad König",
-      "• Donnerstag, 17.12., 14:30 Uhr: Adventscafé im Rahmen des Seniorennachmittags der AWO Tagespflege – AWO Tagespflege, Schwimmbadstraße 2b",
-      "• Donnerstag, 17.12., 17:00 Uhr: XL-Hähnchen-Tag (Abholung 17-20 Uhr, Vorbestellung bis 14 Uhr) – Eulbacher Hof, Königer Straße 16, Bad König-Zell",
-      "• Freitag, 18.12., 10:15 Uhr: Weihnachtsgottesdienst der Evangelischen Kita mit Weihnachtsmusical – Evangelische Schlosskirche Bad König, Schlossplatz 3, Kernstadt (Evangelische Kita Bad König)",
-      "• Freitag, 18.12., 17:00 Uhr: Gute-Nacht-Geschichte im Advent – Kirche, Kernstadt (Evangelische Kirchengemeinde Bad König)",
-      "• Freitag, 18.12., 19:00 Uhr: Vortrag der Naturfreunde Bad König – Alte Schule Bad König, Schulstraße 7 (Naturfreunde Bad König)",
-      "Änderungen bitte beim Veranstalter prüfen. Quellen: Stadt Bad König, Veranstaltungskalender; Bad Königer Stadtnachrichten (meinOrt-App) https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/ https://meinort.de/neues?ort=2307 Stand: 14.12.2026. Automatisch zusammengestellt."
-    ],
-    "source": "Stadt Bad König, Veranstaltungskalender; Bad Königer Stadtnachrichten (meinOrt-App)",
-    "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/"
   },
   {
     "id": "stadtverkehr-543235581",
