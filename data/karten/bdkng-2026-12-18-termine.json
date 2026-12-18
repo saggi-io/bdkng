@@ -1,0 +1,41 @@
+{
+ "rubrik": "termine",
+ "titel": "Das ist am Wochenende los",
+ "ueber": "Fr. 18.12. · 10:00 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Freitag, 18.12., 10:15 Uhr: Weihnachtsgottesdienst der Evangelischen Kita mit Weihnachtsmusical – Evangelische Schlosskirche Bad König, …",
+   "r": "termine"
+  },
+  {
+   "t": "Freitag, 18.12., 17:00 Uhr: Gute-Nacht-Geschichte im Advent – Kirche, Kernstadt (Evangelische Kirchengemeinde Bad König)",
+   "r": "termine"
+  },
+  {
+   "t": "Freitag, 18.12., 19:00 Uhr: Vortrag der Naturfreunde Bad König – Alte Schule Bad König, Schulstraße 7 (Naturfreunde Bad König)",
+   "r": "termine"
+  },
+  {
+   "t": "Samstag, 19.12., 12:00 Uhr: TECMUMAS Technikmuseum Bad König – Kulturdenkmal \"Hamburger Zigarrenfabrik\", Kimbacher Straße 79 (TECMUMAS …",
+   "r": "termine"
+  },
+  {
+   "t": "Samstag, 19.12., 15:00 Uhr: Geräucherte Forellen: Abholung",
+   "r": "termine"
+  },
+  {
+   "t": "Samstag, 19.12., 17:30 Uhr: Adventskonzert mit dem CHOR4you – Hofreite neben der Volksbank, Michelstädter Straße",
+   "r": "termine"
+  },
+  {
+   "t": "Sonntag, 20.12., 10:30 Uhr: Georg-Vetter-Museum – Georg-Vetter-Museum, Alexanderstraße 2",
+   "r": "termine"
+  },
+  {
+   "t": "Sonntag, 20.12., 10:30 Uhr: Heimatmuseum Bad König – Schlosshof, Schlossplatz 3 (Heimat- und Geschichtsverein Bad König e.V.)",
+   "r": "termine"
+  }
+ ],
+ "quelle": "Stadt Bad König, Veranstaltungskalender; Bad Königer Stadtnachrichten "
+}
