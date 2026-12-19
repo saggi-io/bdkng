@@ -15,22 +15,6 @@
     "url": "https://bdkng.de"
   },
   {
-    "id": "bahn-2026-12-18",
-    "checked": "2026-12-18",
-    "zeit": "14:40",
-    "valid_until": "2026-12-18",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Zugausfall ab Bad König",
-    "paragraphs": [
-      "RB 82 (Zug 25180) Bad König → Frankfurt Hbf, 16:19: fällt aus",
-      "Stand: 18.12.2026, 14:40 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
-  },
-  {
     "id": "2026-12-18-termine",
     "checked": "2026-12-18",
     "zeit": "10:00",
@@ -70,21 +54,6 @@
     ],
     "source": "Bad Königer Stadtnachrichten (meinOrt)",
     "url": "https://meinort.de/bad-koenig/neues/feuerwehren-der-stadt-bad-koenig-2173-2026-51-0-56173932"
-  },
-  {
-    "id": "2026-12-17-wetter",
-    "checked": "2026-12-17",
-    "zeit": "19:00",
-    "valid_until": "2026-12-20",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Freitag, 18.12.: bedeckt, 4 bis 8 °C  Samstag, 19.12.: leichter Regen, 4 bis 9 °C, Regenrisiko 100 % (ca. 2 l/m²)  Sonntag, 20.12.: leichter Regen, 6 bis 10 °C, Regenrisiko 45 %"
-    ],
-    "source": "Wetter Bad König – wetter-badkoenig.de",
-    "url": "https://bdkng.de"
   },
   {
     "id": "medien-2026-12-17-135693338",
