@@ -1,5 +1,57 @@
 [
   {
+    "id": "strassner-weihnachten-2026",
+    "checked": "2026-12-19",
+    "valid_until": "2027-01-04",
+    "categories": [
+      "aktuell",
+      "genuss"
+    ],
+    "title": "Backecke Straßner: Öffnungszeiten über Weihnachten und Neujahr",
+    "paragraphs": [
+      "Die Backecke Straßner in Bad König passt ihre Öffnungszeiten vom 21. Dezember bis zum Jahreswechsel an.",
+      "21., 23., 28. und 30.12.: 6:30–12:30 und 14:30–18:00 Uhr. 22. und 29.12.: 6:30–12:30 Uhr. Heiligabend (24.12.) und Silvester (31.12.): 7:00–12:00 Uhr.",
+      "25.–27.12.: geschlossen. Betriebsurlaub vom 01. bis einschließlich 03.01.2027. Ab Montag, 04.01.2027 gelten wieder die üblichen Öffnungszeiten.",
+      "Königer Straße 9, Bad König · Telefon 06063 2963."
+    ],
+    "source": "Backecke A. Strassner – eigene Bekanntmachung auf Facebook (19.12.2026 geprüft)",
+    "url": "https://bdkng.de/genuss.html#wirtschaften"
+  },
+  {
+    "id": "hey-sushi-bento-16-2026-12-19",
+    "checked": "2026-12-19",
+    "valid_until": "2026-12-29",
+    "categories": [
+      "aktuell",
+      "genuss"
+    ],
+    "title": "Hey Sushi stellt das Nigiri Special Bento Nr. 16 vor",
+    "paragraphs": [
+      "Hey Sushi in Bad König präsentiert sein Nigiri Special Bento Nr. 16 mit verschiedenen Nigiri und Sushi-Rollen. Das Gericht ist zum Abholen und zur Lieferung erhältlich.",
+      "Bestellungen laut Anbieter per WhatsApp unter 0152 15486399. Ein Preis wird in der Bekanntmachung nicht genannt. Die Speisekarte ist online einsehbar."
+    ],
+    "source": "Hey Sushi – eigener Facebook-Beitrag (19.12.2026 geprüft)",
+    "url": "https://bdkng.de/speisekarte-hey-sushi.html"
+  },
+  {
+    "id": "eulbacher-hof-weihnachten-2026",
+    "checked": "2026-12-19",
+    "valid_until": "2027-01-02",
+    "categories": [
+      "aktuell",
+      "genuss"
+    ],
+    "title": "Eulbacher Hof in Zell: Öffnungszeiten an den Feiertagen",
+    "paragraphs": [
+      "Der Eulbacher Hof hat am 23.12. von 16:30 bis ca. 21 Uhr geöffnet; am 24.12. bleibt das Restaurant geschlossen.",
+      "25.12.: 11:30–ca. 21 Uhr; 26.12.: 11:30–ca. 15 Uhr. An beiden Weihnachtsfeiertagen waren laut Bekanntmachung bereits alle Tische belegt. Am 27.12. ist von 11:30 bis ca. 21 Uhr geöffnet; Reservierungen sind laut Betrieb möglich.",
+      "28.12. Ruhetag, 29.12. geschlossene Gesellschaften, 30.12. zusätzlicher Ruhetag. Am 31.12. sowie 01.01.2027 geschlossen.",
+      "Ab 02.01.2027 wieder regulär geöffnet: Mittwoch bis Samstag ab 16:30 Uhr, Sonntag 11:30–ca. 21 Uhr; Montag und Dienstag Ruhetag. Königer Straße 16, Bad König-Zell · Reservierung: 06063 1281."
+    ],
+    "source": "Eulbacher Hof – eigene Bekanntmachung auf Facebook (19.12.2026 geprüft)",
+    "url": "https://eulbacherhof.de"
+  },
+  {
     "id": "bahn-2026-12-19",
     "checked": "2026-12-19",
     "zeit": "15:30",
