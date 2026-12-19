@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-19-wetter",
+    "checked": "2026-12-19",
+    "zeit": "19:00",
+    "valid_until": "2026-12-22",
+    "categories": [
+      "wetter"
+    ],
+    "title": "WETTER · Die nächsten 3 Tage",
+    "paragraphs": [
+      "Sonntag, 20.12.: leichter Regen, 5 bis 10 °C, Regenrisiko 88 % (ca. 2 l/m²)  Montag, 21.12.: bedeckt, 3 bis 8 °C  Dienstag, 22.12.: leichter Regen, 1 bis 6 °C, Regenrisiko 70 %"
+    ],
+    "source": "Wetter Bad König – wetter-badkoenig.de",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "hand-2026-12-19-545277313",
     "checked": "2026-12-19",
     "valid_until": "2026-12-29",
