@@ -1,0 +1,62 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Sa. 19.12. · 19:18 Uhr",
+ "quelle": "TSG Bad König – Facebook-Beitrag vom 19.12.2026",
+ "zeilen": [
+  {
+   "t": "SG Bad König/Zell: Marco und Sven bleiben Trainer bis 2027/28",
+   "r": "sport",
+   "k": "Sport"
+  },
+  {
+   "t": "Backecke Straßner: Öffnungszeiten über Weihnachten und Neujahr",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Hey Sushi stellt das Nigiri Special Bento Nr. 16 vor",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Eulbacher Hof in Zell: Öffnungszeiten an den Feiertagen",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  }
+ ],
+ "morgen_ueber": "So. 20.12.",
+ "morgen": [
+  [
+   "🌧️",
+   "Wetter",
+   "Regen, 5 bis 10 °C, 2,1 l/m²"
+  ],
+  [
+   "📅",
+   "Termine",
+   "10:30 Uhr: Georg-Vetter-Museum · 10:30 Uhr: Heimatmuseum Bad König"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,68 € (Reichelsheim), Diesel ab 1,96 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
