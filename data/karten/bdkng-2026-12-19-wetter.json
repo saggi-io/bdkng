@@ -1,0 +1,24 @@
+{
+ "rubrik": "wetter",
+ "titel": "Morgen: leichter Regen, 5 bis 10 °C",
+ "ueber": "Sa. 19.12. · 19:00 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Sonntag, 20.12.: leichter Regen, 5 bis 10 °C, Regenrisiko 88 % (ca. 2 l/m²)",
+   "e": "🌧️"
+  },
+  {
+   "t": "Montag, 21.12.: bedeckt, 3 bis 8 °C",
+   "e": "☁️"
+  },
+  {
+   "t": "Dienstag, 22.12.: leichter Regen, 1 bis 6 °C, Regenrisiko 70 %",
+   "e": "🌧️"
+  },
+  {
+   "t": "Stand der Vorhersage: 19.12.2026, 14:03 Uhr."
+  }
+ ],
+ "quelle": "Wetter Bad König – wetter-badkoenig.de"
+}
