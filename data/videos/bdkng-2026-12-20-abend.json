@@ -1,0 +1,47 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "So. 20.12. · 18:30 Uhr",
+ "quelle": "Echo Online",
+ "zeilen": [
+  {
+   "t": "Handball: Frauen der HSG Odenwald bleiben im Bezirksoberliga-Titelkampf dabei",
+   "r": "sport",
+   "k": "Sport"
+  }
+ ],
+ "morgen_ueber": "Mo. 21.12.",
+ "morgen": [
+  [
+   "🌧️",
+   "Wetter",
+   "Regen, 2 bis 8 °C"
+  ],
+  [
+   "🗑️",
+   "Müll",
+   "Restmüll: Etzen-Gesäß, Fürstengrund"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,71 € (Reichelsheim), Diesel ab 1,96 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
