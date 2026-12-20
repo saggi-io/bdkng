@@ -2,15 +2,15 @@
   {
     "id": "bahn-2026-12-20",
     "checked": "2026-12-20",
-    "zeit": "10:00",
+    "zeit": "11:40",
     "valid_until": "2026-12-20",
     "categories": [
       "verkehr"
     ],
     "title": "Odenwaldbahn: Zugausfall ab Bad König",
     "paragraphs": [
-      "RB 82 (Zug 25165) Bad König → Eberbach, 11:35: fällt aus",
-      "Stand: 20.12.2026, 10:00 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
+      "RB 82 (Zug 25194) Bad König → Darmstadt Nord, 13:19: fällt aus",
+      "Stand: 20.12.2026, 11:40 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
     ],
     "source": "Echtzeitdaten der Deutschen Bahn",
     "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
