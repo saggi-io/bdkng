@@ -83,37 +83,6 @@
     "url": "https://eulbacherhof.de"
   },
   {
-    "id": "bahn-2026-12-19",
-    "checked": "2026-12-19",
-    "zeit": "15:30",
-    "valid_until": "2026-12-19",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Störung ab Bad König",
-    "paragraphs": [
-      "RE 85 (Zug 25129) Bad König → Erbach, 15:51: +11 Min – Polizeieinsatz",
-      "Stand: 19.12.2026, 15:30 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
-  },
-  {
-    "id": "2026-12-18-wetter",
-    "checked": "2026-12-18",
-    "zeit": "19:00",
-    "valid_until": "2026-12-21",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Samstag, 19.12.: leichter Regen, 1 bis 8 °C, Regenrisiko 100 % (ca. 3 l/m²). Frost möglich  Sonntag, 20.12.: bedeckt, 4 bis 11 °C  Montag, 21.12.: leichter Regen, 5 bis 8 °C, Regenrisiko 82 % (ca. 2 l/m²)"
-    ],
-    "source": "Wetter Bad König – wetter-badkoenig.de",
-    "url": "https://bdkng.de"
-  },
-  {
     "id": "2026-12-18-termine",
     "checked": "2026-12-18",
     "zeit": "10:00",
@@ -450,37 +419,6 @@
     ],
     "source": "Bad Königer Stadtnachrichten (meinOrt)",
     "url": "https://meinort.de/bad-koenig/neues/aus-dem-rathaus-2173-2026-51-0-47282358"
-  },
-  {
-    "id": "hand-2026-12-09-931243336",
-    "checked": "2026-12-09",
-    "valid_until": "2026-12-19",
-    "categories": [
-      "wichtig",
-      "aktuell"
-    ],
-    "title": "Feuerwehr Bad König: Mehrere Einsätze in den letzten Tagen",
-    "paragraphs": [
-      "Die Feuerwehr Bad König hatte zuletzt einige Alarme abzuarbeiten. Zweimal rückte sie wegen Rauchmelder-Alarmen in Bad König aus, außerdem sicherte sie im Stadtgebiet eine Einsatzstelle für den Rettungsdienst ab. Zu einem Wohnungsbrand in Ober-Kinzig waren neben Bad König auch Kräfte aus Kinzigtal, Zell und Höchst (mit Drehleiter) sowie der Rettungsdienst im Einsatz. Der erste Einsatz war schon in der vergangenen Woche: Ein piepsender Rauchwarnmelder in einem verschlossenen Raum war zu hören."
-    ],
-    "source": "Feuerwehr Bad König (Facebook)",
-    "url": "https://bdkng.de",
-    "zeit": "15:27"
-  },
-  {
-    "id": "medien-2026-12-09-981027905",
-    "checked": "2026-12-09",
-    "valid_until": "2026-12-19",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Bäckerei Wilpert vor dem Aus: Warum im Odenwald immer mehr Betriebe schließen",
-    "paragraphs": [
-      "Nach 50 Jahren steht die Bad Königer Familienbäckerei vor dem Aus. Während expandierende Filialisten den Odenwald erobern, kämpfen kleine Betriebe ums Überleben."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/tradition-gegen-ketten-das-dilemma-der-baeckerei-wilpert-7193245",
-    "zeit": "14:00"
   },
   {
     "id": "genuss-hinweise",
