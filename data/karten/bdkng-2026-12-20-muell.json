@@ -1,0 +1,41 @@
+{
+ "rubrik": "muell",
+ "titel": "Welche Tonne ist diese Woche dran?",
+ "ueber": "So. 20.12. · 19:04 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Restmüll – Montag, 21.12.",
+   "e": "⚫"
+  },
+  {
+   "t": "nur in: Etzen-Gesäß, Fürstengrund",
+   "e": "📍"
+  },
+  {
+   "t": "Gelbe Säcke – Donnerstag, 24.12.",
+   "e": "🟡"
+  },
+  {
+   "t": "nur in: Etzen-Gesäß, Fürstengrund, Gumpersberg, Momart, Nieder-Kinzig, Ober-Kinzig, Zell",
+   "e": "📍"
+  },
+  {
+   "t": "Danach: Nächste Woche (28.12.–03.01.)",
+   "e": "📆"
+  },
+  {
+   "t": "Biotonne – Dienstag, 29.12.",
+   "e": "🟤"
+  },
+  {
+   "t": "überall (Kernstadt und alle Ortsteile)",
+   "e": "📍"
+  },
+  {
+   "t": "Gelbe Säcke – Mittwoch, 30.12.",
+   "e": "🟡"
+  }
+ ],
+ "quelle": "RESO Odenwald, Stadt Bad König"
+}
