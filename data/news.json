@@ -1,5 +1,20 @@
 [
   {
+    "id": "medien-2026-12-20-138317796",
+    "checked": "2026-12-20",
+    "valid_until": "2026-12-30",
+    "categories": [
+      "sport"
+    ],
+    "title": "Handball: Frauen der HSG Odenwald bleiben im Bezirksoberliga-Titelkampf dabei",
+    "paragraphs": [
+      "Die Handballerinnen der HSG Odenwald lösen die letzte Aufgabe des Jahres erfolgreich und wahren sich so die Titelchancen in der Bezirksoberliga."
+    ],
+    "source": "Echo Online",
+    "url": "https://www.echo-online.de/sport/handball/handball-odenwald-spessart/frauen-der-hsg-odenwald-bleiben-im-titelrennen-dabei-7394405",
+    "zeit": "14:00"
+  },
+  {
     "id": "bahn-2026-12-20",
     "checked": "2026-12-20",
     "zeit": "11:40",
