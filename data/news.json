@@ -1,5 +1,21 @@
 [
   {
+    "id": "bahn-2026-12-20",
+    "checked": "2026-12-20",
+    "zeit": "14:20",
+    "valid_until": "2026-12-20",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "Odenwaldbahn: Zugausfall ab Bad König",
+    "paragraphs": [
+      "RE 85 (Zug 25129) Bad König → Erbach, 15:51: fällt aus",
+      "Stand: 20.12.2026, 14:20 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
+    ],
+    "source": "Echtzeitdaten der Deutschen Bahn",
+    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
+  },
+  {
     "id": "medien-2026-12-20-138317796",
     "checked": "2026-12-20",
     "valid_until": "2026-12-30",
@@ -13,22 +29,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/sport/handball/handball-odenwald-spessart/frauen-der-hsg-odenwald-bleiben-im-titelrennen-dabei-7394405",
     "zeit": "14:00"
-  },
-  {
-    "id": "bahn-2026-12-20",
-    "checked": "2026-12-20",
-    "zeit": "11:40",
-    "valid_until": "2026-12-20",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Zugausfall ab Bad König",
-    "paragraphs": [
-      "RB 82 (Zug 25194) Bad König → Darmstadt Nord, 13:19: fällt aus",
-      "Stand: 20.12.2026, 11:40 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
   },
   {
     "id": "2026-12-19-wetter",
