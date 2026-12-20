@@ -21,13 +21,6 @@
       <category>sport</category>
     </item>
     <item>
-      <title>Odenwaldbahn: Störung ab Bad König</title>
-      <link>https://bdkng.de/verkehr.html#bahn-2026-12-19</link>
-      <guid isPermaLink="true">https://bdkng.de/verkehr.html#bahn-2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 15:30:00 +0100</pubDate>
-      <category>verkehr</category>
-    </item>
-    <item>
       <title>Backecke Straßner: Öffnungszeiten über Weihnachten und Neujahr</title>
       <link>https://bdkng.de/aktuell.html#strassner-weihnachten-2026</link>
       <guid isPermaLink="true">https://bdkng.de/aktuell.html#strassner-weihnachten-2026</guid>
@@ -47,13 +40,6 @@
       <guid isPermaLink="true">https://bdkng.de/aktuell.html#eulbacher-hof-weihnachten-2026</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0100</pubDate>
       <category>aktuell</category>
-    </item>
-    <item>
-      <title>WETTER · Die nächsten 3 Tage</title>
-      <link>https://bdkng.de/wetter.html#2026-12-18-wetter</link>
-      <guid isPermaLink="true">https://bdkng.de/wetter.html#2026-12-18-wetter</guid>
-      <pubDate>Fri, 18 Dec 2026 19:00:00 +0100</pubDate>
-      <category>wetter</category>
     </item>
     <item>
       <title>TERMINE &amp; VERANSTALTUNGEN · Das Wochenende</title>
@@ -201,20 +187,6 @@
       <guid isPermaLink="true">https://bdkng.de/termine.html#wacht-rhein-festtagsbuffets-2026</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0100</pubDate>
       <category>termine</category>
-    </item>
-    <item>
-      <title>Feuerwehr Bad König: Mehrere Einsätze in den letzten Tagen</title>
-      <link>https://bdkng.de/wichtig.html#hand-2026-12-09-931243336</link>
-      <guid isPermaLink="true">https://bdkng.de/wichtig.html#hand-2026-12-09-931243336</guid>
-      <pubDate>Wed, 09 Dec 2026 15:27:00 +0100</pubDate>
-      <category>wichtig</category>
-    </item>
-    <item>
-      <title>Bäckerei Wilpert vor dem Aus: Warum im Odenwald immer mehr Betriebe schließen</title>
-      <link>https://bdkng.de/aktuell.html#medien-2026-12-09-981027905</link>
-      <guid isPermaLink="true">https://bdkng.de/aktuell.html#medien-2026-12-09-981027905</guid>
-      <pubDate>Wed, 09 Dec 2026 14:00:00 +0100</pubDate>
-      <category>aktuell</category>
     </item>
   </channel>
 </rss>
