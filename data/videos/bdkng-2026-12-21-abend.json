@@ -1,0 +1,62 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Mo. 21.12. · 18:30 Uhr",
+ "quelle": "Wandelhalle Apuliaexperience, Echo Online",
+ "zeilen": [
+  {
+   "t": "Weihnachtsmenü im Ristorante Wandelhalle am 25.12.",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Weihnachtsumtrunk im Ristorante Wandelhalle am 24.12.",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Termine dieser Woche – alle auf bdkng.de",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Kommentar zu Müllablagerungen: Kameras machen Müllsündern das Leben schwer",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Weihnachtskugel-Wettbewerb der CWS",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  }
+ ],
+ "morgen_ueber": "Di. 22.12.",
+ "morgen": [
+  [
+   "🌫️",
+   "Wetter",
+   "Nebel, 0 bis 6 °C"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,72 € (Reichelsheim), Diesel ab 2,01 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
