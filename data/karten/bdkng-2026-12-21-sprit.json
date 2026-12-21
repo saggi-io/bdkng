@@ -1,0 +1,29 @@
+{
+ "rubrik": "verkehr",
+ "titel": "E10 heute ab 1,68⁹ € bei Jet Höchst",
+ "ueber": "Mo. 21.12. · 07:30 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Jet Höchst: E10 1,68⁹ · Diesel 1,96⁹",
+   "e": "⛽"
+  },
+  {
+   "t": "Classic Brombachtal: E10 1,69⁹ · Diesel 1,97⁹",
+   "e": "⛽"
+  },
+  {
+   "t": "Esso Bad König: E10 1,71⁹ · Diesel 1,99⁹",
+   "e": "⛽"
+  },
+  {
+   "t": "bft Bad König: E5 1,76⁹ · Diesel 1,98⁹",
+   "e": "⛽"
+  },
+  {
+   "t": "Heute: bedeckt, 2 bis 7 °C",
+   "e": "☁️"
+  }
+ ],
+ "quelle": "MTS-K über Tankerkönig, DWD"
+}
