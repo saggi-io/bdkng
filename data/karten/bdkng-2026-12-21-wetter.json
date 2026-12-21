@@ -1,0 +1,24 @@
+{
+ "rubrik": "wetter",
+ "titel": "Morgen: Nebel, 0 bis 6 °C. Frost möglich",
+ "ueber": "Mo. 21.12. · 19:00 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Dienstag, 22.12.: Nebel, 0 bis 6 °C. Frost möglich",
+   "e": "🌫️"
+  },
+  {
+   "t": "Mittwoch, 23.12.: leichter Regen, 1 bis 6 °C, Regenrisiko 78 % (ca. 2 l/m²). Frost möglich",
+   "e": "🌧️"
+  },
+  {
+   "t": "Donnerstag, 24.12.: leichter Regen, 4 bis 9 °C, Regenrisiko 100 % (ca. 7 l/m²)",
+   "e": "🌧️"
+  },
+  {
+   "t": "Stand der Vorhersage: 21.12.2026, 12:02 Uhr."
+  }
+ ],
+ "quelle": "Wetter Bad König – wetter-badkoenig.de"
+}
