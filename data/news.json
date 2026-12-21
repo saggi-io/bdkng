@@ -1,5 +1,21 @@
 [
   {
+    "id": "bahn-2026-12-21",
+    "checked": "2026-12-21",
+    "zeit": "09:40",
+    "valid_until": "2026-12-21",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "Odenwaldbahn: Zugausfall ab Bad König",
+    "paragraphs": [
+      "RB 82 (Zug 25170) Bad König → Frankfurt Hbf, 11:19: fällt aus",
+      "Stand: 21.12.2026, 09:40 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
+    ],
+    "source": "Echtzeitdaten der Deutschen Bahn",
+    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
+  },
+  {
     "id": "2026-12-21-termine",
     "checked": "2026-12-21",
     "zeit": "09:20",
@@ -19,22 +35,6 @@
     ],
     "source": "Stadt Bad König, Veranstaltungskalender; Bad Königer Stadtnachrichten (meinOrt-App)",
     "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/"
-  },
-  {
-    "id": "bahn-2026-12-21",
-    "checked": "2026-12-21",
-    "zeit": "06:20",
-    "valid_until": "2026-12-21",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Zugausfall ab Bad König",
-    "paragraphs": [
-      "RE 80 (Zug 25302) Bad König → Darmstadt Hbf, 06:35: fällt aus – Kurzfristiger Personalausfall",
-      "Stand: 21.12.2026, 06:20 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
   },
   {
     "id": "2026-12-20-muell",
