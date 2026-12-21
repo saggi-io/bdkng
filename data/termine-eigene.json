@@ -1,39 +1,7 @@
 {
- "stand": "2026-12-10",
+ "stand": "2026-12-21",
  "quelle": "Von BDKNG eingetragen (z. B. aus Beiträgen von Vereinen und Geschäften)",
  "termine": [
-  {
-   "datum": "2026-12-16",
-   "bis": "",
-   "uhrzeit": "16:00",
-   "titel": "Budenzauber auf der Weihnachtsmarkt-Terrasse (bis 19 Uhr) – Weihnachtsmusik, Leckereien wie auf dem Weihnachtsmarkt, warme Decken; bei Kälte auch drinnen im Café & Restaurant „Parkblick“",
-   "ort": "Residenz & Hotel „Am Kurpark“ Bad König",
-   "quelle": "Residenz & Hotel „Am Kurpark“ (Facebook)"
-  },
-  {
-   "datum": "2026-12-17",
-   "bis": "",
-   "uhrzeit": "12:00",
-   "titel": "Mittagsmenü (12 bis 14 Uhr)",
-   "ort": "Restaurant Wandelhalle, Bad König",
-   "quelle": "Restaurant Wandelhalle"
-  },
-  {
-   "datum": "2026-12-17",
-   "bis": "",
-   "uhrzeit": "17:00",
-   "titel": "XL-Hähnchen-Tag (Abholung 17-20 Uhr, Vorbestellung bis 14 Uhr)",
-   "ort": "Eulbacher Hof, Königer Straße 16, Bad König-Zell",
-   "quelle": "Eulbacher Hof (Facebook)"
-  },
-  {
-   "datum": "2026-12-19",
-   "bis": "",
-   "uhrzeit": "15:00",
-   "titel": "Geräucherte Forellen: Abholung",
-   "ort": "",
-   "quelle": "Angelverein (Facebook)"
-  },
   {
    "datum": "2026-12-23",
    "bis": "",
@@ -41,6 +9,14 @@
    "titel": "Budenzauber auf der Weihnachtsmarkt-Terrasse (bis 19 Uhr) – Weihnachtsmusik, Leckereien wie auf dem Weihnachtsmarkt, warme Decken; bei Kälte auch drinnen im Café & Restaurant „Parkblick“",
    "ort": "Residenz & Hotel „Am Kurpark“ Bad König",
    "quelle": "Residenz & Hotel „Am Kurpark“ (Facebook)"
+  },
+  {
+   "datum": "2026-12-24",
+   "bis": "",
+   "uhrzeit": "12:00",
+   "titel": "Weihnachtsumtrunk (bis 18:00 Uhr)",
+   "ort": "Ristorante Wandelhalle, Bad König",
+   "quelle": "Wandelhalle Apuliaexperience (Facebook)"
   },
   {
    "datum": "2026-12-25",
