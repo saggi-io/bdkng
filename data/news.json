@@ -35,22 +35,6 @@
     "url": "https://bdkng.de"
   },
   {
-    "id": "bahn-2026-12-20",
-    "checked": "2026-12-20",
-    "zeit": "14:20",
-    "valid_until": "2026-12-20",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Zugausfall ab Bad König",
-    "paragraphs": [
-      "RE 85 (Zug 25129) Bad König → Erbach, 15:51: fällt aus",
-      "Stand: 20.12.2026, 14:20 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
-  },
-  {
     "id": "medien-2026-12-20-138317796",
     "checked": "2026-12-20",
     "valid_until": "2026-12-30",
@@ -64,21 +48,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/sport/handball/handball-odenwald-spessart/frauen-der-hsg-odenwald-bleiben-im-titelrennen-dabei-7394405",
     "zeit": "14:00"
-  },
-  {
-    "id": "2026-12-19-wetter",
-    "checked": "2026-12-19",
-    "zeit": "19:00",
-    "valid_until": "2026-12-22",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Sonntag, 20.12.: leichter Regen, 5 bis 10 °C, Regenrisiko 88 % (ca. 2 l/m²)  Montag, 21.12.: bedeckt, 3 bis 8 °C  Dienstag, 22.12.: leichter Regen, 1 bis 6 °C, Regenrisiko 70 %"
-    ],
-    "source": "Wetter Bad König – wetter-badkoenig.de",
-    "url": "https://bdkng.de"
   },
   {
     "id": "hand-2026-12-19-545277313",
@@ -282,21 +251,6 @@
     "zeit": "09:20"
   },
   {
-    "id": "2026-12-13-news-212132130",
-    "checked": "2026-12-13",
-    "zeit": "21:30",
-    "valid_until": "2026-12-20",
-    "categories": [
-      "sport"
-    ],
-    "title": "Handball: Die Ergebnisse vom Wochenende",
-    "paragraphs": [
-      "Handball\n• Sa 12.12. · Frauen II: HSG Haibach/Glattbach II – HSG Odenwald II 28:34\n• Sa 12.12. · Männer: HSG Haibach/Glattbach – HSG Odenwald 35:37"
-    ],
-    "source": "nuLiga Handball (HHV)",
-    "url": "https://bdkng.de"
-  },
-  {
     "id": "hand-2026-12-12-919559655",
     "checked": "2026-12-12",
     "valid_until": "2026-12-22",
@@ -358,112 +312,6 @@
     ],
     "source": "Stadt Bad König",
     "url": "https://www.badkoenig.de/aktuelle-nachrichten/wegsperrung/"
-  },
-  {
-    "id": "hk-2026-12-10-699749679",
-    "checked": "2026-12-10",
-    "valid_until": "2026-12-20",
-    "categories": [
-      "termine"
-    ],
-    "title": "Weihnachtsmenü am 25. Dezember in der Wandelhalle",
-    "paragraphs": [
-      "Die Wandelhalle (Apuliaexperience) bietet am 25. Dezember ein festliches Weihnachtsmenü an. Es beginnt mit einem Glas Prosecco, danach folgen Bruschetta mit Rindercarpaccio, Cannelloni mit Bolognese-Füllung und als Hauptgericht Schweinekotelett mit Gorgonzolasauce. Den Abschluss bildet Panettone mit Chantilly-Creme. Das Menü kostet 49,90 Euro pro Person, Getränke sind nicht enthalten. Ein Tisch muss vorab reserviert werden."
-    ],
-    "source": "Wandelhalle Apuliaexperience (Facebook)",
-    "url": "https://bdkng.de",
-    "zeit": "13:55"
-  },
-  {
-    "id": "hk-2026-12-10-361020941",
-    "checked": "2026-12-10",
-    "valid_until": "2026-12-20",
-    "categories": [
-      "termine"
-    ],
-    "title": "Mittagsmenü in der Wandelhalle am 17. Dezember",
-    "paragraphs": [
-      "Das Restaurant Wandelhalle lädt am Donnerstag, 17. Dezember 2026, von 12 bis 14 Uhr zum Mittagsmenü ein. Als Vorspeise gibt es eine cremige Erbsensuppe mit Croûtons. Zur Wahl stehen überbackene Bruschetta mit Aubergine für 12 €, Pasta mit Basilikumpesto, Tomaten und Pistazienkrokant für 14 € sowie ein paniertes Schweineschnitzel mit Kartoffeln für 16 €. Tische können telefonisch oder per WhatsApp reserviert werden."
-    ],
-    "source": "Restaurant Wandelhalle",
-    "url": "https://bdkng.de",
-    "zeit": "13:54"
-  },
-  {
-    "id": "medien-2026-12-10-130898103",
-    "checked": "2026-12-10",
-    "valid_until": "2026-12-20",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Bad König stellt Bänke gegen Diskriminierung auf",
-    "paragraphs": [
-      "Bad König setzt ein Zeichen für Vielfalt: Mit neuen Bänken will die Stadt Gewalt und Diskriminierung entgegenwirken und Gesprächsräume schaffen."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/bad-koenig-stellt-baenke-gegen-diskriminierung-auf-7313267",
-    "zeit": "13:00"
-  },
-  {
-    "id": "hand-2026-12-10-265849088",
-    "checked": "2026-12-10",
-    "valid_until": "2026-12-20",
-    "categories": [
-      "wichtig",
-      "aktuell"
-    ],
-    "title": "Schwerer Unfall zwischen Nieder- und Ober-Kinzig",
-    "paragraphs": [
-      "Auf der Landesstraße zwischen Nieder-Kinzig und Ober-Kinzig sind am Vormittag bei winterlichen Straßenverhältnissen zwei Fahrzeuge zusammengestoßen. Alarmiert waren Einsatzkräfte aus dem Kinzigtal und aus Bad König sowie Rettungsdienst und Polizei, gemeldet war eine eingeklemmte Person. Die Feuerwehr öffnete beide Unfallfahrzeuge seitlich mit hydraulischem Rettungsgerät, um die Insassen schonend zu befreien. Danach unterstützte sie den Rettungsdienst bei dessen Maßnahmen."
-    ],
-    "source": "Feuerwehr Bad König (Facebook)",
-    "url": "https://bdkng.de",
-    "zeit": "10:34"
-  },
-  {
-    "id": "q-2026-12-10-mo726872047",
-    "checked": "2026-12-10",
-    "zeit": "07:00",
-    "valid_until": "2026-12-20",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Der Odenwaldklub Bad König führt vom 16.–21.04.2027 eine Wanderfahrt ins Gebiet des Neandertalers durch.",
-    "paragraphs": [
-      "Der Odenwaldklub Bad König führt vom 16.–21.04.2027 eine Wanderfahrt ins Gebiet des Neandertalers durch. Vor Ort übernimmt die uns gut bekannte Martina Hottelmann mit dem Wanderverein Hochdahl die Führung der Wanderungen. Martina hat interessante und abwechslungsreiche Wanderungen vorgesehen. Weitere Infos und Fahrtausschreibung gibt es beim Vorsitzenden Roland Blecha, …"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/veranstaltungen-2173-2026-51-0-56188551"
-  },
-  {
-    "id": "q-2026-12-10-mo691692697",
-    "checked": "2026-12-10",
-    "zeit": "07:00",
-    "valid_until": "2026-12-20",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Pippi Langstrumpf zu Besuch in der Schule Am Bundesweiten Vorlesetag, dem 20. November, fand an der …",
-    "paragraphs": [
-      "Pippi Langstrumpf zu Besuch in der Schule Am Bundesweiten Vorlesetag, dem 20. November, fand an der Waldbachschule in Zell eine besondere Aktion statt. Zu Gast war Stefanie Fornoff, Mitarbeiterin der Volksbankfiliale, in welcher sich aktuell auch die Schule befindet. Frau Fornoff hatte ein ganz besonderes Buch mitgebracht: „Pippi Langstrumpf“ von Astrid Lindgren — ein Buch, …"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/veranstaltungen-2173-2026-51-0-56015949"
-  },
-  {
-    "id": "q-2026-12-10-mo230210107",
-    "checked": "2026-12-10",
-    "zeit": "07:00",
-    "valid_until": "2026-12-20",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Update: Restmüll: Montag, 21.12.2026 - Etzen-Gesäß, Fürstengrund Gelber Sack: Donnerstag, 24.12.2026 - …",
-    "paragraphs": [
-      "Restmüll: Montag, 21.12.2026 - Etzen-Gesäß, Fürstengrund Gelber Sack: Donnerstag, 24.12.2026 - Etzen-Gesäß, Fürstengrund, Gumpersberg, Momart, Nieder-Kinzig, Ober-Kinzig, Zell Fragen zur Müllabfuhr: 0800-9600100 (kostenlos)"
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/aus-dem-rathaus-2173-2026-51-0-47282358"
   },
   {
     "id": "genuss-hinweise",
