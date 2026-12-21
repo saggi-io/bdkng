@@ -1,5 +1,20 @@
 [
   {
+    "id": "medien-2026-12-21-165992702",
+    "checked": "2026-12-21",
+    "valid_until": "2026-12-31",
+    "categories": [
+      "aktuell"
+    ],
+    "title": "Kommentar zu Müllablagerungen: Kameras machen Müllsündern das Leben schwer",
+    "paragraphs": [
+      "Wilder Müll verschandelt Plätze im Odenwald und kostet viel Geld. KI-Kameras sind kein Allheilmittel, aber sie setzen Müllsündern Grenzen, kommentiert Gerda Seibert."
+    ],
+    "source": "Echo Online",
+    "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/muellsuender-sollen-nicht-laenger-ungestraft-davonkommen-7483312",
+    "zeit": "15:00"
+  },
+  {
     "id": "bahn-2026-12-21",
     "checked": "2026-12-21",
     "zeit": "13:00",
