@@ -1,5 +1,21 @@
 [
   {
+    "id": "bahn-2026-12-21",
+    "checked": "2026-12-21",
+    "zeit": "06:20",
+    "valid_until": "2026-12-21",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "Odenwaldbahn: Zugausfall ab Bad König",
+    "paragraphs": [
+      "RE 80 (Zug 25302) Bad König → Darmstadt Hbf, 06:35: fällt aus – Kurzfristiger Personalausfall",
+      "Stand: 21.12.2026, 06:20 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
+    ],
+    "source": "Echtzeitdaten der Deutschen Bahn",
+    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
+  },
+  {
     "id": "2026-12-20-muell",
     "checked": "2026-12-20",
     "zeit": "19:04",
