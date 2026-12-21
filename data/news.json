@@ -1,5 +1,21 @@
 [
   {
+    "id": "bahn-2026-12-21",
+    "checked": "2026-12-21",
+    "zeit": "13:00",
+    "valid_until": "2026-12-21",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "Odenwaldbahn: Zugausfall ab Bad König",
+    "paragraphs": [
+      "RB 82 (Zug 25171) Bad König → Erbach, 14:35: fällt aus",
+      "Stand: 21.12.2026, 13:00 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
+    ],
+    "source": "Echtzeitdaten der Deutschen Bahn",
+    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
+  },
+  {
     "id": "medien-2026-12-21-166080125",
     "checked": "2026-12-21",
     "valid_until": "2026-12-31",
@@ -13,22 +29,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/weihnachtskugel-wettbewerb-der-cws-7486105",
     "zeit": "12:00"
-  },
-  {
-    "id": "bahn-2026-12-21",
-    "checked": "2026-12-21",
-    "zeit": "09:40",
-    "valid_until": "2026-12-21",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Zugausfall ab Bad König",
-    "paragraphs": [
-      "RB 82 (Zug 25170) Bad König → Frankfurt Hbf, 11:19: fällt aus",
-      "Stand: 21.12.2026, 09:40 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
   },
   {
     "id": "2026-12-21-termine",
