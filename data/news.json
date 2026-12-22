@@ -45,37 +45,6 @@
     "zeit": "15:26"
   },
   {
-    "id": "medien-2026-12-21-165992702",
-    "checked": "2026-12-21",
-    "valid_until": "2026-12-31",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Kommentar zu Müllablagerungen: Kameras machen Müllsündern das Leben schwer",
-    "paragraphs": [
-      "Wilder Müll verschandelt Plätze im Odenwald und kostet viel Geld. KI-Kameras sind kein Allheilmittel, aber sie setzen Müllsündern Grenzen, kommentiert Gerda Seibert."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/muellsuender-sollen-nicht-laenger-ungestraft-davonkommen-7483312",
-    "zeit": "15:00"
-  },
-  {
-    "id": "bahn-2026-12-21",
-    "checked": "2026-12-21",
-    "zeit": "13:00",
-    "valid_until": "2026-12-21",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Zugausfall ab Bad König",
-    "paragraphs": [
-      "RB 82 (Zug 25171) Bad König → Erbach, 14:35: fällt aus",
-      "Stand: 21.12.2026, 13:00 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
-  },
-  {
     "id": "medien-2026-12-21-166080125",
     "checked": "2026-12-21",
     "valid_until": "2026-12-31",
@@ -130,21 +99,6 @@
     ],
     "source": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2026",
     "url": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2026"
-  },
-  {
-    "id": "2026-12-20-wetter",
-    "checked": "2026-12-20",
-    "zeit": "19:00",
-    "valid_until": "2026-12-23",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Montag, 21.12.: leichter Regen, 2 bis 8 °C, Regenrisiko 39 %  Dienstag, 22.12.: Nebel, 1 bis 7 °C. Frost möglich  Mittwoch, 23.12.: leichter Regen, 1 bis 6 °C, Regenrisiko 100 % (ca. 2 l/m²)"
-    ],
-    "source": "Wetter Bad König – wetter-badkoenig.de",
-    "url": "https://bdkng.de"
   },
   {
     "id": "medien-2026-12-20-138317796",
