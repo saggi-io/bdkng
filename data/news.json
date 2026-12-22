@@ -1,5 +1,20 @@
 [
   {
+    "id": "hk-2026-12-22-308343336",
+    "checked": "2026-12-22",
+    "valid_until": "2027-01-01",
+    "categories": [
+      "aktuell"
+    ],
+    "title": "Pizzeria Odenwald: Weihnachtspause bis 31. Dezember",
+    "paragraphs": [
+      "Die Pizzeria Odenwald in Bad König legt über die Weihnachtsfeiertage eine Pause ein. Vom 23. bis zum 31. Dezember bleibt das Lokal geschlossen. Das Team wünscht seinen Gästen frohe Weihnachten."
+    ],
+    "source": "Pizzeria Odenwald (Facebook)",
+    "url": "https://bdkng.de",
+    "zeit": "05:13"
+  },
+  {
     "id": "2026-12-21-wetter",
     "checked": "2026-12-21",
     "zeit": "19:00",
