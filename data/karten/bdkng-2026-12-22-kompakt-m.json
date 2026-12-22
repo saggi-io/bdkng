@@ -1,0 +1,19 @@
+{
+ "rubrik": "aktuell",
+ "titel": "Heute früh in Bad König: 2 Neuigkeiten",
+ "ueber": "Di. 22.12. · 07:30 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Morgen, 23.12.",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Meldungen",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  }
+ ],
+ "quelle": "BDKNG"
+}
