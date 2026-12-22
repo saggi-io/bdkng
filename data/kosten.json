@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20",
+ "stand": "2026-12-22",
  "hinweis": "Laufende Kosten von BDKNG pro Monat. KI-Kosten: mindestens das geplante Budget, höher, wenn der gemessene Verbrauch darüber liegt.",
  "posten": [
   {
@@ -24,7 +24,7 @@
    "ab": "2026-12"
   }
  ],
- "spenden_monat": 45,
+ "spenden_monat": 50,
  "spenden_stand_monat": "2026-12",
  "ki_budget": 10.17
 }
