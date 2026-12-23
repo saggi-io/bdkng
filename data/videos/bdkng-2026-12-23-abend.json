@@ -1,0 +1,41 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Mi. 23.12. · 18:30 Uhr",
+ "quelle": "BDKNG",
+ "zeilen": [],
+ "morgen_ueber": "Do. 24.12.",
+ "morgen": [
+  [
+   "🌧️",
+   "Wetter",
+   "Regen, 5 bis 8 °C, 8,8 l/m²"
+  ],
+  [
+   "🗑️",
+   "Müll",
+   "Gelber Sack: mehrere Ortsteile"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,68 € (Reichelsheim), Diesel ab 2,01 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
