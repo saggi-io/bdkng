@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-23-wetter",
+    "checked": "2026-12-23",
+    "zeit": "19:00",
+    "valid_until": "2026-12-26",
+    "categories": [
+      "wetter"
+    ],
+    "title": "WETTER · Die nächsten 3 Tage",
+    "paragraphs": [
+      "Donnerstag, 24.12.: leichter Regen, 5 bis 8 °C, Regenrisiko 97 % (ca. 9 l/m²), Böen bis 56 km/h  Freitag, 25.12.: leichter Regen, 6 bis 11 °C, Regenrisiko 30 % (ca. 7 l/m²)  Samstag, 26.12.: Schauer, 8 bis 10 °C, Regenrisiko 30 %"
+    ],
+    "source": "Wetter Bad König – wetter-badkoenig.de",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "2026-12-22-wetter",
     "checked": "2026-12-22",
     "zeit": "19:00",
