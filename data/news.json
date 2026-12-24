@@ -1,5 +1,92 @@
 [
   {
+    "id": "service-2026-12-24-einkauf",
+    "checked": "2026-12-24",
+    "valid_until": "2026-12-24",
+    "categories": [
+      "aktuell"
+    ],
+    "title": "Heiligabend: So lange könnt ihr in Bad König noch einkaufen",
+    "paragraphs": [
+      "Am Donnerstag, 24. Dezember 2026: REWE 7–13 Uhr, EDEKA Löwe und Getränkemarkt 7–13 Uhr, ALDI SÜD 7–13:30 Uhr, ROSSMANN 8–14 Uhr.",
+      "Landmetzgerei Urich am Schlossplatz: 8–13 Uhr (Warenautomaten auch an den Feiertagen rund um die Uhr). Backecke Straßner in Zell: 7–12 Uhr. La Calabrisella: 9–12 Uhr.",
+      "Die genannten regulären Lebensmittelmärkte sind am 25. und 26. Dezember geschlossen; darauf folgt der Sonntag. Sie öffnen wieder am Montag, 28. Dezember. Andere Geschäfte können abweichende Zeiten haben.",
+      "Quellen: REWE https://www.rewe.de/marktseite/bad-koenig/240788/rewe-markt-berliner-strasse-3a/ · EDEKA https://www.edeka.de/maerkte/045182/ · ALDI https://www.aldi-sued.de/filialen/l/bad-koenig/frankfurter-strasse-72/b704 · ROSSMANN https://www.rossmann.de/de/filialen/hessen/bad-koenig/frankfurter-str--70.html · Urich https://landmetzgerei-urich.de/weihnachtsangebot/ · BDKNG-Beiträge zu Straßner und La Calabrisella vom 19. bzw. 22.12."
+    ],
+    "source": "Offizielle Filialseiten und Bekanntmachungen der Betriebe",
+    "url": "https://www.edeka.de/maerkte/045182/",
+    "kompakt_skip": true
+  },
+  {
+    "id": "service-2026-12-24-gottesdienste",
+    "checked": "2026-12-24",
+    "valid_until": "2026-12-26",
+    "categories": [
+      "termine"
+    ],
+    "title": "Weihnachtsgottesdienste in Bad König und den Ortsteilen",
+    "paragraphs": [
+      "Heiligabend, 24.12.: 15 Uhr Familiengottesdienst mit Singspiel in der evangelischen Schlosskirche; 16 Uhr Krabbelgottesdienst im evangelischen Gemeindehaus; 17:30 Uhr Gottesdienst mit Krippenspiel in der evangelischen Kirche Zell; 18 Uhr Christvesper in der Schlosskirche sowie Heiligabend-Gottesdienst in Fürstengrund.",
+      "Katholisch in Bad König: 16 Uhr Kinderkrippenfeier und 22 Uhr Christmette.",
+      "25.12.: 9 Uhr katholische Heilige Messe; 9:30 Uhr evangelischer Festgottesdienst mit Abendmahl in der Schlosskirche. 26.12.: 9:30 Uhr evangelischer Weihnachtsgottesdienst in Bad König; 16 Uhr katholische Messe im syro-malabarischen Ritus in Bad König.",
+      "Quellen: Evangelische Gottesdienstsuche https://gottesdienste.sinnundsegen.de/bad-k%C3%B6nig · Stadtnachrichten, Ausgabe 50/2026 · Pfarrei Guter Hirte https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html?page=5"
+    ],
+    "source": "Evangelische Kirchengemeinden / Pfarrei Guter Hirte im Odenwaldkreis",
+    "url": "https://gottesdienste.sinnundsegen.de/bad-k%C3%B6nig",
+    "kompakt_skip": true
+  },
+  {
+    "id": "service-2026-12-24-notdienst",
+    "checked": "2026-12-24",
+    "valid_until": "2026-12-26",
+    "categories": [
+      "wichtig"
+    ],
+    "title": "Weihnachten: Ärztlicher Bereitschaftsdienst und Notapotheken",
+    "paragraphs": [
+      "Bei akuten, nicht lebensbedrohlichen Beschwerden außerhalb der Sprechzeiten, die nicht bis zur nächsten Sprechstunde warten können: 116117. Bei lebensbedrohlichen Notfällen: 112.",
+      "Die jeweils diensthabenden Apotheken findet ihr in der offiziellen Notdienstsuche der Bundesapothekerkammer: PLZ 64732 eingeben und gewünschten Tag auswählen. Die Dienste können sich kurzfristig ändern; vor der Fahrt bitte noch einmal prüfen.",
+      "Ärztlicher Bereitschaftsdienst: https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php"
+    ],
+    "source": "Bundesapothekerkammer / 116117",
+    "url": "https://www.aponet.de/notdienstsuche/64732-Bad-K%C3%B6nig",
+    "kompakt_skip": true
+  },
+  {
+    "id": "service-2026-12-24-mobilitaet",
+    "checked": "2026-12-24",
+    "valid_until": "2026-12-26",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "Bus und Bahn über Weihnachten: Fahrten vorher prüfen",
+    "paragraphs": [
+      "Wer über die Feiertage mit Bus oder Odenwaldbahn unterwegs ist, sollte die Verbindung für den konkreten Reisetag in der Fahrplanauskunft prüfen. Es können Sonder- und Feiertagsfahrpläne gelten.",
+      "Bei garantiert mobil im Odenwaldkreis endet der Betrieb am 24.12. bereits um 15 Uhr; dies ist keine generelle Aussage über sämtliche Bus- und Bahnlinien.",
+      "Fahrpläne und Linien: https://www.odenwaldmobil.de/fahrplaene/ · Aktuelle Verkehrsmeldungen: https://www.odenwaldmobil.de/news/"
+    ],
+    "source": "OREG / Odenwaldmobil",
+    "url": "https://www.odenwaldmobil.de/nahverkehr/garantiert-mobil/",
+    "kompakt_skip": true
+  },
+  {
+    "id": "service-2026-12-24-rathaus-therme",
+    "checked": "2026-12-24",
+    "valid_until": "2027-01-01",
+    "categories": [
+      "aktuell"
+    ],
+    "title": "Rathaus und Odenwald-Therme: Öffnungszeiten über Weihnachten",
+    "paragraphs": [
+      "Die Stadtverwaltung bleibt vom 24.12.2026 bis einschließlich 01.01.2027 geschlossen. Standesamt, Einwohnermelde- und Passamt bieten am 28., 29. und 30.12. jeweils von 10 bis 12 Uhr einen Notdienst an. Regulär geöffnet ist wieder ab Montag, 04.01.2027.",
+      "Die Odenwald-Therme ist an Heiligabend sowie an Silvester geschlossen. An den Weihnachtsfeiertagen gilt laut veröffentlichter Öffnungszeiten der übliche Betrieb von 9–22 Uhr; am Neujahrstag 13–22 Uhr.",
+      "Quelle Therme: https://www.odenwald-therme.de/"
+    ],
+    "source": "Stadt Bad König und Odenwald-Therme",
+    "url": "https://www.badkoenig.de/",
+    "kompakt_skip": true
+  },
+  {
     "id": "2026-12-23-wetter",
     "checked": "2026-12-23",
     "zeit": "19:00",
