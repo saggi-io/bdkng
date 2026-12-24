@@ -1,5 +1,22 @@
 [
   {
+    "id": "weihnachtsgruss-2026",
+    "title": "Frohe Weihnachten, Bad König!",
+    "categories": [
+      "aktuell"
+    ],
+    "checked": "2026-12-24",
+    "valid_until": "2026-12-26",
+    "paragraphs": [
+      "24 Türchen Heimat liegen hinter uns. Danke, dass ihr mitgerätselt, Erinnerungen geteilt und uns eure Geschichten aus Bad König und den Stadtteilen geschickt habt.",
+      "Wir wünschen euch und euren Lieben ein frohes Weihnachtsfest, Zeit füreinander und viele schöne Momente. Ein besonderer Gruß geht an alle, die über die Feiertage für uns im Einsatz sind.",
+      "Wir sind Bad König. Gemeinsam sind wir BDKNG."
+    ],
+    "source": "Wir sind Bad König · BDKNG – Weihnachtskarte",
+    "url": "https://bdkng.de/assets/weihnachtsgruss26.png",
+    "zeit": "10:58"
+  },
+  {
     "id": "service-2026-12-24-einkauf",
     "checked": "2026-12-24",
     "valid_until": "2026-12-24",
