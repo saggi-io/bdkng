@@ -7,6 +7,13 @@
     <language>de-de</language>
     <atom:link href="https://bdkng.de/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Frohe Weihnachten, Bad König!</title>
+      <link>https://bdkng.de/aktuell.html#weihnachtsgruss-2026</link>
+      <guid isPermaLink="true">https://bdkng.de/aktuell.html#weihnachtsgruss-2026</guid>
+      <pubDate>Thu, 24 Dec 2026 10:58:00 +0100</pubDate>
+      <category>aktuell</category>
+    </item>
+    <item>
       <title>Rathaus und Odenwald-Therme: Öffnungszeiten über Weihnachten</title>
       <link>https://bdkng.de/aktuell.html#service-2026-12-24-rathaus-therme</link>
       <guid isPermaLink="true">https://bdkng.de/aktuell.html#service-2026-12-24-rathaus-therme</guid>
@@ -207,13 +214,6 @@
       <link>https://bdkng.de/verkehr.html#stadtverkehr-543235581</link>
       <guid isPermaLink="true">https://bdkng.de/verkehr.html#stadtverkehr-543235581</guid>
       <pubDate>Mon, 14 Dec 2026 09:20:00 +0100</pubDate>
-      <category>verkehr</category>
-    </item>
-    <item>
-      <title>Haltverbot Am Rosengarten wegen Autokran</title>
-      <link>https://bdkng.de/verkehr.html#stadtverkehr-390793629</link>
-      <guid isPermaLink="true">https://bdkng.de/verkehr.html#stadtverkehr-390793629</guid>
-      <pubDate>Fri, 11 Dec 2026 10:00:00 +0100</pubDate>
       <category>verkehr</category>
     </item>
   </channel>
