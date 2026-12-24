@@ -7,6 +7,41 @@
     <language>de-de</language>
     <atom:link href="https://bdkng.de/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Rathaus und Odenwald-Therme: Öffnungszeiten über Weihnachten</title>
+      <link>https://bdkng.de/aktuell.html#service-2026-12-24-rathaus-therme</link>
+      <guid isPermaLink="true">https://bdkng.de/aktuell.html#service-2026-12-24-rathaus-therme</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0100</pubDate>
+      <category>aktuell</category>
+    </item>
+    <item>
+      <title>Weihnachten: Ärztlicher Bereitschaftsdienst und Notapotheken</title>
+      <link>https://bdkng.de/wichtig.html#service-2026-12-24-notdienst</link>
+      <guid isPermaLink="true">https://bdkng.de/wichtig.html#service-2026-12-24-notdienst</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0100</pubDate>
+      <category>wichtig</category>
+    </item>
+    <item>
+      <title>Bus und Bahn über Weihnachten: Fahrten vorher prüfen</title>
+      <link>https://bdkng.de/verkehr.html#service-2026-12-24-mobilitaet</link>
+      <guid isPermaLink="true">https://bdkng.de/verkehr.html#service-2026-12-24-mobilitaet</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0100</pubDate>
+      <category>verkehr</category>
+    </item>
+    <item>
+      <title>Weihnachtsgottesdienste in Bad König und den Ortsteilen</title>
+      <link>https://bdkng.de/termine.html#service-2026-12-24-gottesdienste</link>
+      <guid isPermaLink="true">https://bdkng.de/termine.html#service-2026-12-24-gottesdienste</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0100</pubDate>
+      <category>termine</category>
+    </item>
+    <item>
+      <title>Heiligabend: So lange könnt ihr in Bad König noch einkaufen</title>
+      <link>https://bdkng.de/aktuell.html#service-2026-12-24-einkauf</link>
+      <guid isPermaLink="true">https://bdkng.de/aktuell.html#service-2026-12-24-einkauf</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0100</pubDate>
+      <category>aktuell</category>
+    </item>
+    <item>
       <title>WETTER · Die nächsten 3 Tage</title>
       <link>https://bdkng.de/wetter.html#2026-12-23-wetter</link>
       <guid isPermaLink="true">https://bdkng.de/wetter.html#2026-12-23-wetter</guid>
@@ -180,20 +215,6 @@
       <guid isPermaLink="true">https://bdkng.de/verkehr.html#stadtverkehr-390793629</guid>
       <pubDate>Fri, 11 Dec 2026 10:00:00 +0100</pubDate>
       <category>verkehr</category>
-    </item>
-    <item>
-      <title>Sperrung eines Forstwegs</title>
-      <link>https://bdkng.de/verkehr.html#q-2026-12-10-592006136</link>
-      <guid isPermaLink="true">https://bdkng.de/verkehr.html#q-2026-12-10-592006136</guid>
-      <pubDate>Thu, 10 Dec 2026 14:00:00 +0100</pubDate>
-      <category>verkehr</category>
-    </item>
-    <item>
-      <title>Weihnachts- und Silvesterbuffet in der Wacht am Rhein</title>
-      <link>https://bdkng.de/termine.html#wacht-rhein-festtagsbuffets-2026</link>
-      <guid isPermaLink="true">https://bdkng.de/termine.html#wacht-rhein-festtagsbuffets-2026</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0100</pubDate>
-      <category>termine</category>
     </item>
   </channel>
 </rss>
