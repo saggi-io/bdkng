@@ -1,0 +1,67 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Do. 24.12. · 18:30 Uhr",
+ "quelle": "Bundesapothekerkammer / 116117, OREG / Odenwaldmobil",
+ "zeilen": [
+  {
+   "t": "Weihnachten: Ärztlicher Bereitschaftsdienst und Notapotheken",
+   "r": "wichtig",
+   "k": "Wichtig"
+  },
+  {
+   "t": "Bus und Bahn über Weihnachten: Fahrten vorher prüfen",
+   "r": "verkehr",
+   "k": "Verkehr"
+  },
+  {
+   "t": "Weihnachtsgottesdienste in Bad König und den Ortsteilen",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Frohe Weihnachten, Bad König!",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Heiligabend: So lange könnt ihr in Bad König noch einkaufen",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Rathaus und Odenwald-Therme: Öffnungszeiten über Weihnachten",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  }
+ ],
+ "morgen_ueber": "Fr. 25.12.",
+ "morgen": [
+  [
+   "☁️",
+   "Wetter",
+   "Bedeckt, 6 bis 11 °C, 3,6 l/m²"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,71 € (Reichelsheim), Diesel ab 2,05 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
