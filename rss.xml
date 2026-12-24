@@ -7,6 +7,13 @@
     <language>de-de</language>
     <atom:link href="https://bdkng.de/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>WETTER · Die nächsten 3 Tage</title>
+      <link>https://bdkng.de/wetter.html#2026-12-24-wetter</link>
+      <guid isPermaLink="true">https://bdkng.de/wetter.html#2026-12-24-wetter</guid>
+      <pubDate>Thu, 24 Dec 2026 19:00:00 +0100</pubDate>
+      <category>wetter</category>
+    </item>
+    <item>
       <title>Frohe Weihnachten, Bad König!</title>
       <link>https://bdkng.de/aktuell.html#weihnachtsgruss-2026</link>
       <guid isPermaLink="true">https://bdkng.de/aktuell.html#weihnachtsgruss-2026</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://bdkng.de/sport.html#medien-2026-12-14-136351592</guid>
       <pubDate>Mon, 14 Dec 2026 16:00:00 +0100</pubDate>
       <category>sport</category>
-    </item>
-    <item>
-      <title>Haltverbot in der Straße Am Rosengarten wegen Autokran</title>
-      <link>https://bdkng.de/verkehr.html#stadtverkehr-543235581</link>
-      <guid isPermaLink="true">https://bdkng.de/verkehr.html#stadtverkehr-543235581</guid>
-      <pubDate>Mon, 14 Dec 2026 09:20:00 +0100</pubDate>
-      <category>verkehr</category>
     </item>
   </channel>
 </rss>
