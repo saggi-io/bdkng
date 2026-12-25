@@ -7,6 +7,13 @@
     <language>de-de</language>
     <atom:link href="https://bdkng.de/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Restaurant Poseidon: Öffnungszeiten an Weihnachten und Silvester</title>
+      <link>https://bdkng.de/termine.html#hk-2026-12-25-poseidon-feiertage</link>
+      <guid isPermaLink="true">https://bdkng.de/termine.html#hk-2026-12-25-poseidon-feiertage</guid>
+      <pubDate>Fri, 25 Dec 2026 10:52:00 +0100</pubDate>
+      <category>termine</category>
+    </item>
+    <item>
       <title>TERMINE &amp; VERANSTALTUNGEN · Das Wochenende</title>
       <link>https://bdkng.de/termine.html#2026-12-25-termine</link>
       <guid isPermaLink="true">https://bdkng.de/termine.html#2026-12-25-termine</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://bdkng.de/verkehr.html#stadtverkehr-390793629</guid>
       <pubDate>Fri, 11 Dec 2026 10:00:00 +0100</pubDate>
       <category>verkehr</category>
-    </item>
-    <item>
-      <title>Weihnachts- und Silvesterbuffet in der Wacht am Rhein</title>
-      <link>https://bdkng.de/termine.html#wacht-rhein-festtagsbuffets-2026</link>
-      <guid isPermaLink="true">https://bdkng.de/termine.html#wacht-rhein-festtagsbuffets-2026</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0100</pubDate>
-      <category>termine</category>
     </item>
   </channel>
 </rss>
