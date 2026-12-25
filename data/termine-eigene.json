@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22",
+ "stand": "2026-12-25",
  "quelle": "Von BDKNG eingetragen (z. B. aus Beiträgen von Vereinen und Geschäften)",
  "termine": [
   {
@@ -9,22 +9,6 @@
    "titel": "Pizzeria Odenwald geschlossen (Weihnachtspause)",
    "ort": "Pizzeria Odenwald, Bad König",
    "quelle": "Pizzeria Odenwald (Facebook)"
-  },
-  {
-   "datum": "2026-12-23",
-   "bis": "",
-   "uhrzeit": "16:00",
-   "titel": "Budenzauber auf der Weihnachtsmarkt-Terrasse (bis 19 Uhr) – Weihnachtsmusik, Leckereien wie auf dem Weihnachtsmarkt, warme Decken; bei Kälte auch drinnen im Café & Restaurant „Parkblick“",
-   "ort": "Residenz & Hotel „Am Kurpark“ Bad König",
-   "quelle": "Residenz & Hotel „Am Kurpark“ (Facebook)"
-  },
-  {
-   "datum": "2026-12-24",
-   "bis": "",
-   "uhrzeit": "12:00",
-   "titel": "Weihnachtsumtrunk (bis 18:00 Uhr)",
-   "ort": "Ristorante Wandelhalle, Bad König",
-   "quelle": "Wandelhalle Apuliaexperience (Facebook)"
   },
   {
    "datum": "2026-12-25",
@@ -68,6 +52,14 @@
    "titel": "Fafnirkeller: geöffnet zwischen den Jahren",
    "ort": "Fafnirkeller",
    "quelle": "Fafnirkeller (Facebook)"
+  },
+  {
+   "datum": "2026-12-29",
+   "bis": "",
+   "uhrzeit": "18:00",
+   "titel": "Jahresabschluss in der KULTurGARAGE33",
+   "ort": "KULTurGARAGE33",
+   "quelle": "KULTurGARAGE33 (Facebook)"
   },
   {
    "datum": "2027-01-07",
