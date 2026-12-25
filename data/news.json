@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-25-wetter",
+    "checked": "2026-12-25",
+    "zeit": "19:00",
+    "valid_until": "2026-12-28",
+    "categories": [
+      "wetter"
+    ],
+    "title": "WETTER · Die nächsten 3 Tage",
+    "paragraphs": [
+      "Samstag, 26.12.: bedeckt, 8 bis 11 °C  Sonntag, 27.12.: leichter Regen, 5 bis 9 °C, Regenrisiko 100 % (ca. 2 l/m²)  Montag, 28.12.: leichter Regen, 2 bis 7 °C, Regenrisiko 100 % (ca. 3 l/m²)"
+    ],
+    "source": "Wetter Bad König – wetter-badkoenig.de",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "hk-2026-12-25-858186721",
     "checked": "2026-12-25",
     "valid_until": "2027-01-04",
