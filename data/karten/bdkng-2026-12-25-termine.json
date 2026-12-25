@@ -1,0 +1,33 @@
+{
+ "rubrik": "termine",
+ "titel": "Das ist am Wochenende los",
+ "ueber": "Fr. 25.12. · 10:00 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Freitag, 25.12.: Weihnachtsmenü (Tischreservierung erforderlich) – Wandelhalle, Bad König",
+   "r": "termine"
+  },
+  {
+   "t": "Freitag, 25.12., 13:00 Uhr: Weihnachtsmenü (bis 16:00 Uhr) – Ristorante Wandelhalle, Bad König",
+   "r": "termine"
+  },
+  {
+   "t": "Samstag, 26.12., 18:00 Uhr: Offenes Singen der NaturFreunde Bad König – Alte Schule Bad König, Schulstraße 7 (NaturFreunde Bad König)",
+   "r": "termine"
+  },
+  {
+   "t": "Sonntag, 27.12.: Silvesterturnier der TSG Bad König, Abt. Fußball / Förderverein – Sportzentrum Bad König, Schwimmbadstraße 38 (TSG Bad …",
+   "r": "termine"
+  },
+  {
+   "t": "Sonntag, 27.12., 10:30 Uhr: Georg-Vetter-Museum – Georg-Vetter-Museum, Alexanderstraße 2",
+   "r": "termine"
+  },
+  {
+   "t": "Sonntag, 27.12., 17:00 Uhr: Kinnicher Budenzauber 2026 – Fußballturnier (Eintritt frei) – Ballsporthalle Bad König",
+   "r": "termine"
+  }
+ ],
+ "quelle": "Stadt Bad König, Veranstaltungskalender"
+}
