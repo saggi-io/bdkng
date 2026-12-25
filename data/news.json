@@ -1,5 +1,24 @@
 [
   {
+    "id": "hk-2026-12-25-poseidon-feiertage",
+    "checked": "2026-12-25",
+    "zeit": "10:52",
+    "valid_until": "2027-01-02",
+    "categories": [
+      "termine",
+      "genuss"
+    ],
+    "title": "Restaurant Poseidon: Öffnungszeiten an Weihnachten und Silvester",
+    "paragraphs": [
+      "Das Restaurant Poseidon in Bad König öffnet am 25. und 26.12. von 11 bis 21 Uhr (Küchenpause 15–17 Uhr). An Silvester ist ab 17 Uhr bis ca. 1 Uhr geöffnet – mit gemeinsamem Anstoßen um Mitternacht.",
+      "27.–30.12.: 11:30–14:30 Uhr und 17–21 Uhr.",
+      "31.12. (Silvester): 11:30–14:30 Uhr und 17 Uhr bis ca. 1 Uhr am Neujahrsmorgen.",
+      "01.01.2027: mittags geschlossen, ab 17 Uhr geöffnet. Ab 02.01. gelten wieder die regulären Öffnungszeiten."
+    ],
+    "source": "Restaurant Poseidon Bad König – eigener Facebook-Beitrag (Screenshot vom 25.12.2026)",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "2026-12-25-termine",
     "checked": "2026-12-25",
     "zeit": "10:00",
