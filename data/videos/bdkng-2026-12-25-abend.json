@@ -1,0 +1,57 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Fr. 25.12. · 18:30 Uhr",
+ "quelle": "KULTurGARAGE33, Stadt Bad König, Veranstaltungskalender",
+ "zeilen": [
+  {
+   "t": "Jahresabschluss in der KULTurGARAGE33",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Restaurant Poseidon: Öffnungszeiten an Weihnachten und Silvester",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Termine am Wochenende – alle auf bdkng.de",
+   "r": "termine",
+   "k": "Termine"
+  }
+ ],
+ "morgen_ueber": "Sa. 26.12.",
+ "morgen": [
+  [
+   "☁️",
+   "Wetter",
+   "Bedeckt, 8 bis 11 °C"
+  ],
+  [
+   "📅",
+   "Termine",
+   "18:00 Uhr: Offenes Singen der NaturFreunde Bad König"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,70 € (Reichelsheim), Diesel ab 1,99 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
