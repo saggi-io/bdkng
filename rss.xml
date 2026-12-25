@@ -7,6 +7,13 @@
     <language>de-de</language>
     <atom:link href="https://bdkng.de/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Jahresabschluss in der KULTurGARAGE33</title>
+      <link>https://bdkng.de/termine.html#hk-2026-12-25-858186721</link>
+      <guid isPermaLink="true">https://bdkng.de/termine.html#hk-2026-12-25-858186721</guid>
+      <pubDate>Fri, 25 Dec 2026 18:17:00 +0100</pubDate>
+      <category>termine</category>
+    </item>
+    <item>
       <title>Restaurant Poseidon: Öffnungszeiten an Weihnachten und Silvester</title>
       <link>https://bdkng.de/termine.html#hk-2026-12-25-poseidon-feiertage</link>
       <guid isPermaLink="true">https://bdkng.de/termine.html#hk-2026-12-25-poseidon-feiertage</guid>
@@ -207,13 +214,6 @@
       <link>https://bdkng.de/verkehr.html#stadtverkehr-543235581</link>
       <guid isPermaLink="true">https://bdkng.de/verkehr.html#stadtverkehr-543235581</guid>
       <pubDate>Mon, 14 Dec 2026 09:20:00 +0100</pubDate>
-      <category>verkehr</category>
-    </item>
-    <item>
-      <title>Haltverbot Am Rosengarten wegen Autokran</title>
-      <link>https://bdkng.de/verkehr.html#stadtverkehr-390793629</link>
-      <guid isPermaLink="true">https://bdkng.de/verkehr.html#stadtverkehr-390793629</guid>
-      <pubDate>Fri, 11 Dec 2026 10:00:00 +0100</pubDate>
       <category>verkehr</category>
     </item>
   </channel>
