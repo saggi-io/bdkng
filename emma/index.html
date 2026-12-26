@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GEMMA EMMA! – Emma Aicher Fancommunity (inoffiziell)</title>
 <meta name="description" content="Countdown, Rennkalender, Ergebnisse und News zu Emma Aicher. Inoffizielle, private Fancommunity.">
@@ -13,18 +13,29 @@
 <meta property="og:url" content="https://emma.bdkng.de/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0B4DA2">
-<link rel="icon" href="favicon.png" type="image/png">
-<link rel="apple-touch-icon" href="icon-180.png">
-<link rel="stylesheet" href="stil.css?v=2">
-<script src="app.js?v=2" defer></script>
+<meta name="application-name" content="GEMMA EMMA!">
+<meta name="apple-mobile-web-app-title" content="GEMMA EMMA!">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="app-180.png">
+<link rel="stylesheet" href="stil.css?v=3">
+<script src="sprache.js?v=3" defer></script>
+<script src="app.js?v=3" defer></script>
 </head>
 <body>
 <header class="held">
  <div class="b kopf"><img src="wortmarke.svg" alt="GEMMA EMMA!" width="150" height="21">
-  <nav aria-label="Bereiche"><a href="#rennen">Rennen</a><a href="#ergebnisse">Ergebnisse</a><a href="#news">News</a></nav></div>
+  <nav aria-label="Bereiche"><a href="#rennen" data-i="nRennen">Rennen</a><a href="#ergebnisse" data-i="nErg">Ergebnisse</a><a href="#news">News</a></nav>
+  <div class="sprachen" role="group" aria-label="Sprache / Language / Språk">
+   <button type="button" data-lang="de" aria-label="Deutsch"><svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#000" d="M0 0h30v7H0z"/><path fill="#D00" d="M0 6.67h30v7H0z"/><path fill="#FFCE00" d="M0 13.33h30V20H0z"/></svg></button>
+   <button type="button" data-lang="en" aria-label="English"><svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#012169" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="M0 0l30 20M30 0L0 20"/><path stroke="#C8102E" stroke-width="1.6" d="M0 0l30 20M30 0L0 20"/><path stroke="#fff" stroke-width="6.6" d="M15 0v20M0 10h30"/><path stroke="#C8102E" stroke-width="4" d="M15 0v20M0 10h30"/></svg></button>
+   <button type="button" data-lang="sv" aria-label="Svenska"><svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#006AA7" d="M0 0h30v20H0z"/><path fill="#FECC02" d="M9 0h4v20H9zM0 8h30v4H0z"/></svg></button></div></div>
  <div class="b innen">
   <h1>GEMMA EMMA!</h1>
-  <p style="margin:0"><span class="balken">Emma Aicher Fancommunity</span><span class="stempel">INOFFIZIELL</span></p>
+  <p class="zeile"><span class="balken">Emma Aicher Fancommunity</span><span class="stempel" data-i="inoff">INOFFIZIELL</span></p>
  </div>
  <svg class="hang" viewBox="0 0 1440 430" aria-hidden="true"><path d="M560 330 L770 40 L980 300 L1200 430 L560 430 Z" fill="#8FE0FF"/><path d="M770 40 L694 145 L738 166 L776 132 L818 176 L858 149 Z" fill="#fff"/><path d="M0 110 C420 170 860 330 1440 400 L1440 432 L0 432 Z" fill="#fff"/><g transform="translate(860 158) scale(1.05) rotate(14)">
 <path d="M-120 164 C-210 152 -270 118 -345 62 C-322 104 -340 112 -412 104 C-362 132 -380 146 -462 156 C-350 178 -230 180 -120 164 Z" fill="#FFFFFF"></path>
@@ -42,30 +53,43 @@
 </header>
 <main>
 <div class="zaehler"><div class="b">
- <h2>It’s Emma Time!</h2>
- <p class="wann" id="wann">Der Rennkalender wird geladen …</p>
- <div class="uhr" id="uhr" hidden><div><b id="t">0</b><span>Tage</span></div><div><b id="h">0</b><span>Stunden</span></div><div><b id="m">0</b><span>Minuten</span></div><div><b id="s">0</b><span>Sekunden</span></div></div>
+ <h2 class="spruch" lang="en">let’s have some <span>fuuuuuuun</span></h2>
+ <p class="klein"><a href="https://www.instagram.com/emmaaicher/p/DgzGPeKlx77/" rel="noopener" data-i="spruchQ">So schreibt es Emma selbst auf Instagram</a></p>
+ <p class="wann" id="wann" data-i="laedt">Der Rennkalender wird geladen …</p>
+ <div class="uhr" id="uhr" hidden><div><b id="t">0</b><span>Tage</span></div><div><b id="h">0</b><span data-i="std">Stunden</span></div><div><b id="m">0</b><span data-i="min">Minuten</span></div><div><b id="s">0</b><span data-i="sek">Sekunden</span></div></div>
  <p class="klein" id="hinweis"></p>
+ <div class="wetter" id="wetter" hidden></div>
  <noscript><p>Für Countdown und Rennkalender braucht die Seite JavaScript.</p></noscript>
 </div></div>
 <section id="rennen" class="eis"><div class="b">
- <h2>Die nächsten Rennen</h2>
+ <h2 data-i="hNext">Die nächsten Rennen</h2>
  <ul class="liste" id="naechste"></ul>
- <p class="klein">Weltcup der Frauen. Ob Emma startet, entscheidet sich jeweils kurz vorher.</p>
+ <p class="klein" data-i="start">Weltcup der Frauen. Ob Emma startet, entscheidet sich jeweils kurz vorher.</p>
+ <p class="klein" id="wquelle" hidden><span data-i="wq">Wetter für den Renntag:</span> <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a> (CC BY 4.0)</p>
 </div></section>
 <section id="ergebnisse"><div class="b zwei">
- <div><h2>Emmas Saison</h2><ul class="liste" id="saison"></ul></div>
- <div><h2>Gesamtweltcup</h2><ol class="wertung" id="wertung"></ol><p class="klein" id="wstand"></p></div>
-</div></section>
-<section id="news" class="eis"><div class="b"><h2>News über Emma</h2><ul class="news" id="meldungen"></ul>
- <p class="klein">Die Links führen direkt zu den Berichten der genannten Medien.</p></div></section>
-<section class="folgen"><div class="b"><h2>Fieber mit!</h2>
- <a class="knopf" href="https://www.facebook.com/61597891839924" rel="noopener">Auf Facebook folgen</a></div></section>
+ <div><h2 data-i="hSaison">Emmas Saison</h2><ul class="liste" id="saison"></ul></div>
+ <div><h2 data-i="hGesamt">Gesamtweltcup</h2><ol class="wertung" id="wertung"></ol><p class="klein" id="wstand"></p></div>
+</div>
+<div class="b"><h2 class="diszh" data-i="hDisz">Disziplinenweltcup</h2><div class="disz" id="disz"></div></div></section>
+<section id="news" class="eis"><div class="b"><h2 data-i="hNews">News über Emma</h2><ul class="news" id="meldungen"></ul>
+ <p class="klein" data-i="newsQ">Die Links führen direkt zu den Berichten der genannten Medien.</p></div></section>
+<section class="folgen"><div class="b zwei">
+ <div><h2 data-i="hFolgen">Fieber mit!</h2><p data-i="pFolgen">Rennen, Ergebnisse und News auch in deinem Feed.</p>
+  <a class="knopf" href="https://www.facebook.com/61597891839924" rel="noopener" data-i="kFb">Auf Facebook folgen</a></div>
+ <div><h2 data-i="hEmma">Direkt von Emma</h2><p data-i="pEmma">Ihre eigenen Beiträge, Bilder und Storys gibt es auf ihrem offiziellen Konto.</p>
+  <a class="knopf" href="https://www.instagram.com/emmaaicher/" rel="noopener">@emmaaicher</a></div></div></section>
+<section id="app"><div class="b"><h2 data-i="hApp">Als App installieren</h2>
+ <p data-i="pApp">GEMMA EMMA! passt auf jeden Startbildschirm. Kostenlos, ohne App Store und ohne Anmeldung.</p>
+ <button type="button" class="knopf" id="installieren" hidden data-i="kApp">Jetzt installieren</button>
+ <dl class="schritte"><div><dt>iPhone, iPad</dt><dd data-i="aIos">In Safari auf „Teilen“ tippen, dann „Zum Home-Bildschirm“.</dd></div>
+ <div><dt>Android</dt><dd data-i="aAnd">In Chrome auf die drei Punkte tippen, dann „App installieren“ oder „Zum Startbildschirm“.</dd></div>
+ <div><dt data-i="aPcT">PC und Mac</dt><dd data-i="aPc">In Chrome oder Edge rechts in der Adresszeile auf das Installieren-Symbol klicken.</dd></div></dl></div></section>
 </main>
 <footer><div class="b">
- <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="mailto:emma@bdkng.de">emma@bdkng.de</a></nav>
- <p>GEMMA EMMA! ist eine private, unabhängige Fancommunity. Es besteht keine offizielle Verbindung zu Emma Aicher, ihrem Management oder dem Deutschen Skiverband.</p>
- <p>Rennkalender: Data source: <a href="https://www.fis-ski.com/" rel="noopener">FIS – International Ski and Snowboard Federation</a>. Platzierungen und Punkte: Medienberichte und <a href="https://de.wikipedia.org/wiki/Alpiner_Skiweltcup_2026/27" rel="noopener">Wikipedia</a>. <span id="stand"></span></p>
+ <nav aria-label="Rechtliches"><a href="impressum.html" data-i="imp">Impressum</a><a href="datenschutz.html" data-i="ds">Datenschutz</a><a href="mailto:emma@bdkng.de">emma@bdkng.de</a></nav>
+ <p data-i="fuss">GEMMA EMMA! ist eine private, unabhängige Fancommunity. Es besteht keine offizielle Verbindung zu Emma Aicher, ihrem Management oder dem Deutschen Skiverband.</p>
+ <p><span data-i="q1">Rennkalender:</span> Data source: <a href="https://www.fis-ski.com/" rel="noopener">FIS – International Ski and Snowboard Federation</a>. <span data-i="q2">Platzierungen und Punkte: Medienberichte und</span> <a href="https://de.wikipedia.org/wiki/Alpiner_Skiweltcup_2026/27" rel="noopener">Wikipedia</a>. <span id="stand"></span></p>
 </div></footer>
 </body>
 </html>

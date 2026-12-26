@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /statistik
+
+Sitemap: https://emma.bdkng.de/sitemap.xml

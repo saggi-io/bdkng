@@ -1,0 +1,4 @@
+.stat{padding-top:1.5rem;padding-bottom:4rem}.stat h1{font-size:clamp(2.2rem,8vw,3.6rem);margin:0 0 1.5rem}.stat h2{font-size:1.5rem;margin:2.5rem 0 .8rem}
+.stat dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:1.2rem 2rem;margin:0}.stat dt{color:var(--grau)}.stat dd{margin:0;font-weight:900;font-style:italic;font-size:2.6rem;line-height:1.1}.stat dd+dd{font-weight:400;font-style:normal;font-size:1rem}
+.stat svg{display:block;width:100%;height:auto}.stat svg rect{fill:var(--blau)}.stat svg .ren{fill:var(--rot)}.stat svg text{font:400 12px Kanit,sans-serif;fill:var(--grau)}
+.stat table{border-collapse:collapse;width:100%;max-width:34rem}.stat td{padding:.4rem 0;border-top:1px solid rgba(7,18,49,.14)}.stat td:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
