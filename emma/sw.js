@@ -1,5 +1,5 @@
 // Immer zuerst das Netz, die gespeicherte Kopie nur ohne Internet
-var C='gemma-emma-4',KERN=['./','stil.css?v=3','sprache.js?v=4','app.js?v=3','daten.json','wortmarke.svg','favicon.svg','schrift/kanit-400-normal.woff2','schrift/kanit-600-normal.woff2','schrift/kanit-900-italic.woff2'];
+var C='gemma-emma-5',KERN=['./','stil.css?v=3','sprache.js?v=5','app.js?v=3','daten.json','wortmarke.svg','favicon.svg','schrift/kanit-400-normal.woff2','schrift/kanit-600-normal.woff2','schrift/kanit-900-italic.woff2'];
 self.addEventListener('install',function(e){e.waitUntil(caches.open(C).then(function(c){return c.addAll(KERN)}).then(function(){return self.skipWaiting()}))});
 self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(n){return n.indexOf('gemma-emma-')===0&&n!==C}).map(function(n){return caches.delete(n)}))}).then(function(){return self.clients.claim()}))});
 self.addEventListener('fetch',function(e){
