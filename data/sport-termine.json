@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T17:40",
+ "stand": "2026-12-26T21:40",
  "quelle": "FUSSBALL.DE, FuPa, nuLiga (HHV/HTV), click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -2027,15 +2027,6 @@
   },
   {
    "date": "2027-03-20",
-   "time": "17:00",
-   "liga": "EKL",
-   "verein": "TTC Kimbach",
-   "home": "TTC Kimbach",
-   "away": "TV 07 Stockheim IV",
-   "erg": ""
-  },
-  {
-   "date": "2027-03-20",
    "time": "18:00",
    "liga": "E3KK",
    "verein": "TTC Kimbach",
@@ -2050,6 +2041,15 @@
    "verein": "RV-TTC Fürstengrund",
    "home": "SV 1969 Airlenbach III",
    "away": "RV-TTC Fürstengrund II",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-25",
+   "time": "20:00",
+   "liga": "EKL",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach",
+   "away": "TV 07 Stockheim IV",
    "erg": ""
   },
   {
