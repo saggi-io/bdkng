@@ -40,7 +40,7 @@ def kurs(eng=False):
           f'<rect x="{min(ix,ix+s*54)}" y="{y-1}" width="54" height="16" rx="3" fill="#071231" opacity=".15"/><rect x="{min(ix,ix+s*54)}" y="{y-9}" width="54" height="16" rx="3" fill="{c}"/>')
     return f'<svg class="kurs" viewBox="0 0 300 376" preserveAspectRatio="xMidYMin meet"><path d="{d}" fill="none" stroke="#DCEBF5" stroke-width="30"/><path d="{d}" fill="none" stroke="#7FA9C6" stroke-width="4" transform="translate(-7 0)"/><path d="{d}" fill="none" stroke="#7FA9C6" stroke-width="4" transform="translate(7 0)"/>{tore}<path d="M70 370H230" stroke="#071231" stroke-width="8" stroke-dasharray="16 16"/></svg>'
 def bau(k):
-    typ=k['typ'];h=500 if typ=='ergebnis' else 730;n,nt=('215px',70) if typ=='ergebnis' else ('282px',84)
+    typ=k['typ'];h=500 if typ=='ergebnis' else 730;n,nt=('190px',84) if typ=='ergebnis' else ('236px',104)
     f=FOTO.get(k['ort'])
     if f: foto=f'<div class="b" style="background-image:url(file://{E}{f[0]});background-position:{f[2]}"></div><div class="nachweis">{f[1]}</div>'
     else: foto='<svg viewBox="0 0 1080 730" preserveAspectRatio="xMidYMax slice"><rect width="1080" height="730" fill="#0B4DA2"/><path d="M60 730L380 330 560 550 700 420 1010 730Z" fill="#8FE0FF"/><path d="M380 330L292 440 350 470 396 430 446 480 482 455Z M700 420L637 482 690 508 722 480 764 486Z" fill="#fff"/></svg>'
@@ -58,7 +58,11 @@ def bau(k):
         zt=''.join(f'<div>{i+1}. Durchgang<b>{e(x)}</b></div>' if len(t)>1 else f'<div>Start<b>{e(x)}</b></div>' for i,x in enumerate(t))
         inhalt=f'<h1>{e(k["disziplin"])}<br><b>in {e(k["ort"])}</b></h1>'+(f'<div class="z">{zt}</div>' if zt else '')
     extra=''
-    if typ!='ergebnis': kopf=kurs(k['disziplin']=='Slalom')+kopf
+    if typ=='start':
+        kopf=f'<div class="foto">{foto}</div><div class="name">GEMMA<b>EMMA!</b></div><div class="tag">Wir sind da!</div>{rund}'
+        inhalt='<h1 style="font-size:82px">Die Fancommunity<br><b>für Emma Aicher</b></h1><div class="z" style="width:auto">'+''.join(f'<div style="text-align:center;font:italic 900 40px/1.2 K;color:#FFE500;padding:22px 8px 26px">{x}</div>' for x in ('Rennen','Ergebnisse','News'))+'</div><p style="font:italic 900 46px/1 K;margin-top:34px">let’s have some fuuuuuuun!</p>'
+        fuss=fuss.replace('emma.bdkng.de</span>','emma.bdkng.de</span>')
+    if typ not in('ergebnis','start'): kopf=kurs(k['disziplin']=='Slalom')+kopf
     if typ=='abgesagt': extra='<div class="gross">ABGESAGT</div>'
     if typ=='verschoben': extra=f'<div class="gross" style="font-size:118px">VERSCHOBEN<i>{e("auf "+datum(k["neu"])) if k.get("neu") else "neuer Termin folgt"}</i></div>'
     if k.get('muster'): extra+='<div style="position:absolute;left:0;top:0;background:#C81E33;color:#fff;font-size:28px;padding:8px 22px">MUSTER</div>'
