@@ -1,0 +1,404 @@
+{
+ "stand": "2026-12-26T18:00:00+01:00",
+ "rennen": [
+  {
+   "id": "131577",
+   "datum": "2026-10-24",
+   "ort": "Sölden",
+   "land": "AUT",
+   "disziplin": "Riesenslalom",
+   "platz": 3,
+   "punkte": 60
+  },
+  {
+   "id": "131579",
+   "datum": "2026-11-14",
+   "ort": "Levi",
+   "land": "FIN",
+   "disziplin": "Slalom",
+   "platz": 1,
+   "punkte": 100
+  },
+  {
+   "id": "131581",
+   "datum": "2026-11-21",
+   "ort": "Gurgl",
+   "land": "AUT",
+   "disziplin": "Slalom",
+   "platz": 8,
+   "punkte": 32
+  },
+  {
+   "id": "131583",
+   "datum": "2026-11-28",
+   "ort": "Killington",
+   "land": "USA",
+   "disziplin": "Riesenslalom",
+   "platz": 19,
+   "punkte": 12
+  },
+  {
+   "id": "131584",
+   "datum": "2026-11-29",
+   "ort": "Killington",
+   "land": "USA",
+   "disziplin": "Slalom",
+   "platz": 7,
+   "punkte": 36
+  },
+  {
+   "id": "131597",
+   "datum": "2026-12-05",
+   "ort": "Tremblant",
+   "land": "CAN",
+   "disziplin": "Riesenslalom",
+   "status": "abgesagt"
+  },
+  {
+   "id": "131598",
+   "datum": "2026-12-06",
+   "ort": "Tremblant",
+   "land": "CAN",
+   "disziplin": "Riesenslalom",
+   "status": "abgesagt"
+  },
+  {
+   "id": "131601",
+   "datum": "2026-12-11",
+   "ort": "Beaver Creek",
+   "land": "USA",
+   "disziplin": "Abfahrt",
+   "platz": 17,
+   "punkte": 14
+  },
+  {
+   "id": "131602",
+   "datum": "2026-12-12",
+   "ort": "Beaver Creek",
+   "land": "USA",
+   "disziplin": "Abfahrt",
+   "platz": 7,
+   "punkte": 36
+  },
+  {
+   "id": "131603",
+   "datum": "2026-12-13",
+   "ort": "Beaver Creek",
+   "land": "USA",
+   "disziplin": "Super-G",
+   "platz": null,
+   "punkte": 0,
+   "ausfall": true
+  },
+  {
+   "id": "131604",
+   "datum": "2026-12-18",
+   "ort": "St. Moritz",
+   "land": "SUI",
+   "disziplin": "Super-G",
+   "platz": null,
+   "punkte": 0,
+   "ausfall": true
+  },
+  {
+   "id": "131605",
+   "datum": "2026-12-19",
+   "ort": "St. Moritz",
+   "land": "SUI",
+   "disziplin": "Super-G",
+   "status": "abgesagt"
+  },
+  {
+   "id": "131606",
+   "datum": "2026-12-20",
+   "ort": "St. Moritz",
+   "land": "SUI",
+   "disziplin": "Riesenslalom",
+   "status": "abgesagt"
+  },
+  {
+   "id": "131607",
+   "datum": "2026-12-22",
+   "ort": "Courchevel",
+   "land": "FRA",
+   "disziplin": "Slalom",
+   "hinweis": "Nachtrennen",
+   "platz": 4,
+   "punkte": 50
+  },
+  {
+   "id": "131608",
+   "datum": "2026-12-28",
+   "ort": "Gosau",
+   "land": "AUT",
+   "disziplin": "Riesenslalom",
+   "zeiten": [
+    "10:00",
+    "13:00"
+   ]
+  },
+  {
+   "id": "131609",
+   "datum": "2026-12-29",
+   "ort": "Gosau",
+   "land": "AUT",
+   "disziplin": "Slalom",
+   "zeiten": [
+    "10:00",
+    "13:00"
+   ]
+  },
+  {
+   "id": "131654",
+   "datum": "2027-01-04",
+   "ort": "Flachau",
+   "land": "AUT",
+   "disziplin": "Riesenslalom",
+   "hinweis": "Nachtrennen"
+  },
+  {
+   "id": "131655",
+   "datum": "2027-01-05",
+   "ort": "Flachau",
+   "land": "AUT",
+   "disziplin": "Slalom",
+   "hinweis": "Nachtrennen"
+  },
+  {
+   "id": "131658",
+   "datum": "2027-01-09",
+   "ort": "Val di Fassa",
+   "land": "ITA",
+   "disziplin": "Abfahrt"
+  },
+  {
+   "id": "131659",
+   "datum": "2027-01-10",
+   "ort": "Val di Fassa",
+   "land": "ITA",
+   "disziplin": "Super-G"
+  },
+  {
+   "id": "131664",
+   "datum": "2027-01-15",
+   "ort": "Cortina d'Ampezzo",
+   "land": "ITA",
+   "disziplin": "Abfahrt"
+  },
+  {
+   "id": "131665",
+   "datum": "2027-01-16",
+   "ort": "Cortina d'Ampezzo",
+   "land": "ITA",
+   "disziplin": "Abfahrt"
+  },
+  {
+   "id": "131666",
+   "datum": "2027-01-17",
+   "ort": "Cortina d'Ampezzo",
+   "land": "ITA",
+   "disziplin": "Super-G"
+  },
+  {
+   "id": "131667",
+   "datum": "2027-01-19",
+   "ort": "Kronplatz",
+   "land": "ITA",
+   "disziplin": "Riesenslalom"
+  },
+  {
+   "id": "135937",
+   "datum": "2027-01-20",
+   "ort": "Kronplatz",
+   "land": "ITA",
+   "disziplin": "Riesenslalom",
+   "hinweis": "Nachholrennen"
+  },
+  {
+   "id": "131668",
+   "datum": "2027-01-23",
+   "ort": "Jasná",
+   "land": "SVK",
+   "disziplin": "Riesenslalom"
+  },
+  {
+   "id": "131866",
+   "datum": "2027-01-24",
+   "ort": "Jasná",
+   "land": "SVK",
+   "disziplin": "Slalom"
+  },
+  {
+   "id": "131670",
+   "datum": "2027-01-29",
+   "ort": "Kranjska Gora",
+   "land": "SLO",
+   "disziplin": "Riesenslalom"
+  },
+  {
+   "id": "131671",
+   "datum": "2027-01-30",
+   "ort": "Kranjska Gora",
+   "land": "SLO",
+   "disziplin": "Slalom"
+  },
+  {
+   "id": "131672",
+   "datum": "2027-02-20",
+   "ort": "Lenzerheide",
+   "land": "SUI",
+   "disziplin": "Super-G"
+  },
+  {
+   "id": "131673",
+   "datum": "2027-02-21",
+   "ort": "Lenzerheide",
+   "land": "SUI",
+   "disziplin": "Super-G"
+  },
+  {
+   "id": "131676",
+   "datum": "2027-02-27",
+   "ort": "Garmisch-Partenkirchen",
+   "land": "GER",
+   "disziplin": "Abfahrt"
+  },
+  {
+   "id": "131677",
+   "datum": "2027-02-28",
+   "ort": "Garmisch-Partenkirchen",
+   "land": "GER",
+   "disziplin": "Abfahrt"
+  },
+  {
+   "id": "131678",
+   "datum": "2027-03-06",
+   "ort": "Soldeu",
+   "land": "AND",
+   "disziplin": "Riesenslalom"
+  },
+  {
+   "id": "131679",
+   "datum": "2027-03-07",
+   "ort": "Soldeu",
+   "land": "AND",
+   "disziplin": "Slalom"
+  },
+  {
+   "id": "131683",
+   "datum": "2027-03-12",
+   "ort": "Kvitfjell",
+   "land": "NOR",
+   "disziplin": "Abfahrt"
+  },
+  {
+   "id": "131684",
+   "datum": "2027-03-13",
+   "ort": "Kvitfjell",
+   "land": "NOR",
+   "disziplin": "Super-G"
+  },
+  {
+   "id": "131689",
+   "datum": "2027-03-20",
+   "ort": "Sun Valley",
+   "land": "USA",
+   "disziplin": "Abfahrt"
+  },
+  {
+   "id": "131691",
+   "datum": "2027-03-21",
+   "ort": "Sun Valley",
+   "land": "USA",
+   "disziplin": "Super-G"
+  },
+  {
+   "id": "131693",
+   "datum": "2027-03-23",
+   "ort": "Sun Valley",
+   "land": "USA",
+   "disziplin": "Riesenslalom"
+  },
+  {
+   "id": "131695",
+   "datum": "2027-03-25",
+   "ort": "Sun Valley",
+   "land": "USA",
+   "disziplin": "Slalom"
+  }
+ ],
+ "wertung": {
+  "stand": "2026-12-22",
+  "liste": [
+   [
+    "Lara Colturi",
+    "ALB",
+    466
+   ],
+   [
+    "Emma Aicher",
+    "GER",
+    340
+   ],
+   [
+    "Camille Rast",
+    "SUI",
+    334
+   ],
+   [
+    "Cornelia Hütter",
+    "AUT",
+    280
+   ],
+   [
+    "Sofia Goggia",
+    "ITA",
+    279
+   ]
+  ]
+ },
+ "news": [
+  {
+   "titel": "Straßer, Dürr, Aicher: Slalom-Asse vor Weihnachten im Aufwind",
+   "quelle": "BR24 Sport",
+   "url": "https://www.br.de/nachrichten/sport/ski-alpin-deutsches-slalomteam-rund-um-linus-strasser-und-emma-aicher-sorgt-fuer-lichtblick,VedqwNI",
+   "datum": "2026-12-24T10:52:28.000Z"
+  },
+  {
+   "titel": "Emma Aichers furiose Aufholjagd endet fast auf dem Treppchen",
+   "quelle": "Sportschau Wintersport",
+   "url": "https://www.sportschau.de/regional/br/br-bei-colturi-sieg-aicher-verpasst-podest-in-courchevel-knapp-102.html",
+   "datum": "2026-12-23T08:03:59.000Z"
+  },
+  {
+   "titel": "Bei Colturi-Sieg: Aicher verpasst Podest in Courchevel knapp",
+   "quelle": "BR24 Sport",
+   "url": "https://www.br.de/nachrichten/sport/ski-alpin-weltcup-live-nachtslalom-in-courchevel-im-livestream-und-im-free-tv,VdrqiR5",
+   "datum": "2026-12-22T21:40:58.000Z"
+  },
+  {
+   "titel": "Ski alpin: Aicher fehlen drei Hundertstel zum Podest",
+   "quelle": "Sportschau Wintersport",
+   "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+   "datum": "2026-12-22T20:44:51.000Z"
+  },
+  {
+   "titel": "Alte Muster, große Leidenschaft: DSV bleibt bei Aicher gelassen",
+   "quelle": "BR24 Sport",
+   "url": "https://www.br.de/nachrichten/sport/ski-alpin-dsv-bleibt-bei-nach-mauen-ergebnissen-und-ausfaellen-emma-aicher-gelassen,VeQOJpU",
+   "datum": "2026-12-22T10:11:07.000Z"
+  },
+  {
+   "titel": "Svenska Emma Aicher utsedd till årets idrottare i Tyskland",
+   "quelle": "SVT Alpint",
+   "url": "https://www.svt.se/sport/alpint/svenska-emma-aicher-utsedd-till-arets-idrottare-i-tyskland",
+   "datum": "2026-12-21T07:39:33.000Z"
+  },
+  {
+   "titel": "Emma Aicher als Sportlerin des Jahres ausgezeichnet",
+   "quelle": "BR24 Sport",
+   "url": "https://www.br.de/nachrichten/sport/sportler-des-jahres-emma-aicher-bei-journalistenwahl-ausgezeichnet,VeLSDS8",
+   "datum": "2026-12-20T19:59:56.000Z"
+  }
+ ]
+}

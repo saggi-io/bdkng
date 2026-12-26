@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GEMMA EMMA! – Emma Aicher Fancommunity (inoffiziell)</title>
+<meta name="description" content="Countdown, Rennkalender, Ergebnisse und News zu Emma Aicher. Inoffizielle, private Fancommunity.">
+<link rel="canonical" href="https://emma.bdkng.de/">
+<meta property="og:title" content="GEMMA EMMA! – Emma Aicher Fancommunity">
+<meta property="og:description" content="Countdown, Rennkalender, Ergebnisse und News. Inoffizielle Fancommunity.">
+<meta property="og:image" content="https://emma.bdkng.de/logo.png">
+<meta property="og:url" content="https://emma.bdkng.de/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B4DA2">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="stil.css?v=2">
+<script src="app.js?v=2" defer></script>
+</head>
+<body>
+<header class="held">
+ <div class="b kopf"><img src="wortmarke.svg" alt="GEMMA EMMA!" width="150" height="21">
+  <nav aria-label="Bereiche"><a href="#rennen">Rennen</a><a href="#ergebnisse">Ergebnisse</a><a href="#news">News</a></nav></div>
+ <div class="b innen">
+  <h1>GEMMA EMMA!</h1>
+  <p style="margin:0"><span class="balken">Emma Aicher Fancommunity</span><span class="stempel">INOFFIZIELL</span></p>
+ </div>
+ <svg class="hang" viewBox="0 0 1440 430" aria-hidden="true"><path d="M560 330 L770 40 L980 300 L1200 430 L560 430 Z" fill="#8FE0FF"/><path d="M770 40 L694 145 L738 166 L776 132 L818 176 L858 149 Z" fill="#fff"/><path d="M0 110 C420 170 860 330 1440 400 L1440 432 L0 432 Z" fill="#fff"/><g transform="translate(860 158) scale(1.05) rotate(14)">
+<path d="M-120 164 C-210 152 -270 118 -345 62 C-322 104 -340 112 -412 104 C-362 132 -380 146 -462 156 C-350 178 -230 180 -120 164 Z" fill="#FFFFFF"></path>
+<g fill="#FFFFFF"><circle cx="-392" cy="70" r="11"></circle><circle cx="-446" cy="122" r="8"></circle><circle cx="-300" cy="58" r="8"></circle></g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-190 130 L226 130 Q264 128 280 102" stroke="#071231" stroke-width="14"></path>
+<path d="M-226 154 L190 154 Q230 152 246 126" stroke="#E5243B" stroke-width="14"></path>
+<path d="M4 132 L74 74 L-62 40" stroke="#071231" stroke-width="50"></path>
+<path d="M-60 32 L88 -8" stroke="#071231" stroke-width="74"></path>
+<path d="M118 -62 C60 -92 20 -62 -52 -92 C-14 -46 50 -38 122 -40 Z" fill="#071231" stroke="#071231" stroke-width="6"></path>
+<path d="M214 34 L-150 66" stroke="#FFFFFF" stroke-width="9"></path>
+<path d="M92 6 L142 58 L216 32" stroke="#FFFFFF" stroke-width="28"></path></g>
+<circle cx="150" cy="-34" r="47" fill="#FFFFFF"></circle>
+<path d="M156 -54 L194 -46 Q201 -30 192 -16 L156 -22 Q146 -38 156 -54 Z" fill="#FFE500"></path></g></svg>
+</header>
+<main>
+<div class="zaehler"><div class="b">
+ <h2>It’s Emma Time!</h2>
+ <p class="wann" id="wann">Der Rennkalender wird geladen …</p>
+ <div class="uhr" id="uhr" hidden><div><b id="t">0</b><span>Tage</span></div><div><b id="h">0</b><span>Stunden</span></div><div><b id="m">0</b><span>Minuten</span></div><div><b id="s">0</b><span>Sekunden</span></div></div>
+ <p class="klein" id="hinweis"></p>
+ <noscript><p>Für Countdown und Rennkalender braucht die Seite JavaScript.</p></noscript>
+</div></div>
+<section id="rennen" class="eis"><div class="b">
+ <h2>Die nächsten Rennen</h2>
+ <ul class="liste" id="naechste"></ul>
+ <p class="klein">Weltcup der Frauen. Ob Emma startet, entscheidet sich jeweils kurz vorher.</p>
+</div></section>
+<section id="ergebnisse"><div class="b zwei">
+ <div><h2>Emmas Saison</h2><ul class="liste" id="saison"></ul></div>
+ <div><h2>Gesamtweltcup</h2><ol class="wertung" id="wertung"></ol><p class="klein" id="wstand"></p></div>
+</div></section>
+<section id="news" class="eis"><div class="b"><h2>News über Emma</h2><ul class="news" id="meldungen"></ul>
+ <p class="klein">Die Links führen direkt zu den Berichten der genannten Medien.</p></div></section>
+<section class="folgen"><div class="b"><h2>Fieber mit!</h2>
+ <a class="knopf" href="https://www.facebook.com/61597891839924" rel="noopener">Auf Facebook folgen</a></div></section>
+</main>
+<footer><div class="b">
+ <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="mailto:emma@bdkng.de">emma@bdkng.de</a></nav>
+ <p>GEMMA EMMA! ist eine private, unabhängige Fancommunity. Es besteht keine offizielle Verbindung zu Emma Aicher, ihrem Management oder dem Deutschen Skiverband.</p>
+ <p>Rennkalender: Data source: <a href="https://www.fis-ski.com/" rel="noopener">FIS – International Ski and Snowboard Federation</a>. Platzierungen und Punkte: Medienberichte und <a href="https://de.wikipedia.org/wiki/Alpiner_Skiweltcup_2026/27" rel="noopener">Wikipedia</a>. <span id="stand"></span></p>
+</div></footer>
+</body>
+</html>
