@@ -24,7 +24,7 @@ def measure(page,label):
       const spills=[...document.querySelectorAll('body *')].filter(el=>{
         const r=el.getBoundingClientRect();
         return r.width>0 && r.right>w+2 && !el.closest('.kopf-rub,.rub-nav,[hidden],.bs-examples') && getComputedStyle(el).position!=='fixed'
-      }).map(el=>el.tagName+'#'+el.id+'.'+el.className).slice(0,5);
+      }).map(el=>[el.tagName,el.className,el.parentElement.className,el.textContent.trim().slice(0,32),Math.round(el.getBoundingClientRect().right-w)]).slice(0,5);
       const tiny=[...document.querySelectorAll('select,input[type="search"],#aboUrl')].filter(el=>el.offsetWidth && parseFloat(getComputedStyle(el).fontSize)<16).map(el=>el.id||el.name);
       return [w,document.documentElement.scrollWidth,spills,tiny];
     }""")
@@ -34,13 +34,13 @@ def measure(page,label):
 with sync_playwright() as pw:
     browser=pw.webkit.launch()
     errors=[]
-    for w,h in [(320,568),(375,812),(390,844),(430,932),(768,1024),(820,1180),(1024,1366),(1180,820)]:
-        context=browser.new_context(viewport=dict(width=w,height=h),is_mobile=True,has_touch=True,device_scale_factor=2,locale='de-DE',timezone_id='Europe/Berlin',service_workers='block')
+    for w,h in [(320,568),(360,780),(375,812),(390,844),(393,852),(414,896),(430,932),(768,1024),(820,1180),(834,1194),(1024,1366),(1024,768),(1180,820),(1440,900)]:
+        context=browser.new_context(viewport=dict(width=w,height=h),is_mobile=w<1440,has_touch=w<1440,device_scale_factor=2,locale='de-DE',timezone_id='Europe/Berlin',service_workers='block')
         context.route("**/*",local)
         page=context.new_page()
         page.clock.set_fixed_time(datetime(2026,12,26,15,0,tzinfo=timezone.utc))
         page.set_default_timeout(5000)
-        for name in ['index','termine','sport','muell','aktuell']:
+        for name in ['index','termine','sport','muell','aktuell','kompakt','genuss','ehrenamt']:
             try:
                 page.goto('https://bdkng.de/'+name+'.html', wait_until='load')
                 if name=='termine': page.locator('.tk-spalten').first.wait_for()
@@ -52,14 +52,20 @@ with sync_playwright() as pw:
                     assert 'Fürstengrund' in page.locator('#jahrVorschau h3').inner_text()
                 if measure(page,name): errors.append((w,name))
                 if name in ['termine','sport','muell']:
-                    page.locator('a[href^="webcal:"]').first.tap()
+                    start=page.locator('a[href^="webcal:"]').first
+                    if w==1440: start.click()
+                    else: start.tap()
                     page.locator('#kalenderAbo').wait_for()
                     assert page.locator('#aboUrl').input_value().endswith('.ics')
+                    if name=='muell':
+                        assert page.locator('#aboUrl').input_value().endswith('/kalender/muell-fuerstengrund.ics')
+                    assert page.locator('#aboApp').get_attribute('href')==page.locator('#aboUrl').input_value().replace('https:', 'webcal:')
                     if measure(page,name+'-Abo'): errors.append((w,name+'-Abo'))
-                    page.locator('#aboClose').tap()
+                    page.locator('#aboClose').click()
+                    assert not page.locator('#kalenderAbo').is_visible()
                 if name=='index':
                     page.locator('#bdkng-search input[type=search]').fill('Tennis Bad König')
-                    page.locator('#bdkng-search .bs-btn').tap()
+                    page.locator('#bdkng-search .bs-btn').click()
                     page.locator('.bs-out').wait_for()
                     page.wait_for_function("() => !!document.querySelector('.bs-out .bs-tools')")
                     if measure(page,'Suche'):errors.append((w,'Suche'))
@@ -85,7 +91,7 @@ with sync_playwright() as pw:
                             page.locator('#bdkng-search input[type=search]').fill(q)
                             page.locator('#bdkng-search .bs-btn').tap()
                             answer=page.locator('.bs-out').inner_text()
-                            ok=expected in answer and ('Silvester' not in q or 'Straßner' not in answer)
+                            ok=expected in answer and ('Silvester' not in q or 'Straßner' not in answer) and ('Buden Zauber' not in q or ('09:05' not in answer and '17:00' not in answer))
                             print('SUCHE',w,q,ok,answer[:70] if not ok else '',flush=True)
                             if not ok or measure(page,'Antwort'):errors.append((w,q))
             except Exception as e:
