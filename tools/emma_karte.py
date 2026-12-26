@@ -6,7 +6,12 @@ W=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));E=W+'/tools/emma/'
 S='file://'+W+'/emma/schrift/'
 TAGE=['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag']
 MON=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember']
-FOTO={'Gosau':('hornspitz.jpg','Foto: Blick vom Hornspitz, Karl Posch, CC BY-SA 4.0','62% 100%')}
+ORTE=json.load(open(E+'orte.json'))
+def foto_zu(k):
+    # Nachtrennen: beleuchtete Piste vom Ort, sonst Symbolbild; sonst Tagfoto vom Ort
+    o=ORTE.get(k.get('foto') or k['ort'],{})
+    if k.get('nacht'): return o.get('nacht') or ORTE['_nacht']
+    return o.get('tag')
 e=lambda s:html.escape(str(s))
 def datum(d,jahr=False):
     d=datetime.date.fromisoformat(d);return f'{TAGE[d.weekday()]}, {d.day}. {MON[d.month-1]}'+(f' {d.year}' if jahr else '')
@@ -41,8 +46,8 @@ def kurs(eng=False):
     return f'<svg class="kurs" viewBox="0 0 300 376" preserveAspectRatio="xMidYMin meet"><path d="{d}" fill="none" stroke="#DCEBF5" stroke-width="30"/><path d="{d}" fill="none" stroke="#7FA9C6" stroke-width="4" transform="translate(-7 0)"/><path d="{d}" fill="none" stroke="#7FA9C6" stroke-width="4" transform="translate(7 0)"/>{tore}<path d="M70 370H230" stroke="#071231" stroke-width="8" stroke-dasharray="16 16"/></svg>'
 def bau(k):
     typ=k['typ'];h={'ergebnis':500,'news':500,'saison':400}.get(typ,730);n,nt={'ergebnis':('190px',84),'news':('190px',84),'saison':('150px',62)}.get(typ,('236px',104))
-    f=FOTO.get(k['ort'])
-    if f: foto=f'<div class="b" style="background-image:url(file://{E}{f[0]});background-position:{f[2]}"></div><div class="nachweis">{f[1]}</div>'
+    f=foto_zu(k)
+    if f: foto=f'<div class="b" style="background-image:url(file://{E}orte/{f["datei"]});background-position:{f.get("pos","50% 60%")}"></div><div class="nachweis">{"Symbolbild" if f.get("symbol") else "Foto"}: {e(f["von"])}, {e(f["lizenz"])}</div>'
     else: foto='<svg viewBox="0 0 1080 730" preserveAspectRatio="xMidYMax slice"><rect width="1080" height="730" fill="#0B4DA2"/><path d="M60 730L380 330 560 550 700 420 1010 730Z" fill="#8FE0FF"/><path d="M380 330L292 440 350 470 396 430 446 480 482 455Z M700 420L637 482 690 508 722 480 764 486Z" fill="#fff"/></svg>'
     rund=f'<div class="rund"><svg viewBox="0 0 400 400"><path d="M0 235L400 345V400H0Z" fill="#fff"/>{ski("translate(170 195) scale(.72) rotate(14)")}</svg></div>'
     kopf=f'<div class="foto">{foto}</div><div class="name">GEMMA<b>EMMA!</b></div><div class="tag">{e(datum(k["datum"]))}</div>{rund}'
@@ -56,7 +61,8 @@ def bau(k):
     else:
         t=k.get('zeiten') or []
         zt=''.join(f'<div>{i+1}. Durchgang<b>{e(x)}</b></div>' if len(t)>1 else f'<div>Start<b>{e(x)}</b></div>' for i,x in enumerate(t))
-        inhalt=f'<h1>{e(k["disziplin"])}<br><b>in {e(k["ort"])}</b></h1>'+(f'<div class="z">{zt}</div>' if zt else '')
+        lang=len(k['ort']);gr=104 if lang<=11 else 86 if lang<=13 else 68 if lang<=17 else 54
+        inhalt=f'<h1>{e(k["disziplin"])}<br><b style="font-size:{gr}px;white-space:nowrap">in {e(k["ort"])}</b></h1>'+(f'<div class="z">{zt}</div>' if zt else '')
     extra=''
     if typ=='start':
         kopf=f'<div class="foto">{foto}</div><div class="name">GEMMA<b>EMMA!</b></div><div class="tag">Wir sind da!</div>{rund}'
