@@ -69,21 +69,6 @@
     "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/"
   },
   {
-    "id": "2026-12-24-wetter",
-    "checked": "2026-12-24",
-    "zeit": "19:00",
-    "valid_until": "2026-12-27",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Freitag, 25.12.: bedeckt, 6 bis 11 °C (ca. 4 l/m²)  Samstag, 26.12.: Nebel, 8 bis 11 °C  Sonntag, 27.12.: leichter Regen, 6 bis 9 °C, Regenrisiko 93 % (ca. 3 l/m²)"
-    ],
-    "source": "Wetter Bad König – wetter-badkoenig.de",
-    "url": "https://bdkng.de"
-  },
-  {
     "id": "weihnachtsgruss-2026",
     "title": "Frohe Weihnachten, Bad König!",
     "categories": [
@@ -456,36 +441,6 @@
     "zeit": "13:00"
   },
   {
-    "id": "medien-2026-12-15-945012477",
-    "checked": "2026-12-15",
-    "valid_until": "2026-12-25",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "„Land & Leute“: Lichtkunst und Vorweihnachtliches im Odenwald",
-    "paragraphs": [
-      "„Land & Leute“: Höchster Kinder verbinden Licht mit Artistik oder löchern den Bürgermeister, Spendenübergabe in Bad König – und noch einiges mehr im Odenwaldkreis."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/lichtkunst-und-vorweihnachtliches-im-odenwald-7013435",
-    "zeit": "18:00"
-  },
-  {
-    "id": "medien-2026-12-15-132865083",
-    "checked": "2026-12-15",
-    "valid_until": "2026-12-25",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Spritpreisdeckel: Tankstellenbetreiber aus Bad König warnt vor Folgen",
-    "paragraphs": [
-      "Die Bundesregierung hat für das kommende Jahr einen Benzinpreisdeckel beschlossen. Warum freie Tankstellen im Odenwaldkreis heftig dagegen protestieren."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/wenn-tanken-zum-verlustgeschaeft-wird-7337306",
-    "zeit": "14:00"
-  },
-  {
     "id": "stadtverkehr-543235581",
     "checked": "2026-12-14",
     "valid_until": "2026-12-28",
@@ -500,22 +455,6 @@
     "source": "Bad Königer Stadtnachrichten / meinOrt",
     "url": "https://meinort.de/neues?ort=2307#v543235581",
     "zeit": "09:20"
-  },
-  {
-    "id": "stadtverkehr-390793629",
-    "checked": "2026-12-11",
-    "valid_until": "2026-12-25",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Haltverbot Am Rosengarten wegen Autokran",
-    "paragraphs": [
-      "Am 18.12.2026 (ca. 7.00–18.00 Uhr) gilt im gesamten Verlauf der Straße Am Rosengarten Haltverbot wegen der Anfahrt eines Autokranes zur Baumaterial-Anlieferung. Anlieger wurden schriftlich informiert.",
-      "Stand: 11.12.2026. Aus den Bad Königer Stadtnachrichten bzw. meinOrt zusammengefasst."
-    ],
-    "source": "Bad Königer Stadtnachrichten / meinOrt",
-    "url": "https://meinort.de/neues?ort=2307#v390793629",
-    "zeit": "10:00"
   },
   {
     "id": "wacht-rhein-festtagsbuffets-2026",
