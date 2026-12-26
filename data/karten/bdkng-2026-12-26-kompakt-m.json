@@ -1,0 +1,19 @@
+{
+ "rubrik": "aktuell",
+ "titel": "Heute früh in Bad König: 2 Neuigkeiten",
+ "ueber": "Sa. 26.12. · 07:30 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Wetter heute: bedeckt, 8 bis 11 °C",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Heute",
+   "r": "termine",
+   "k": "Termine"
+  }
+ ],
+ "quelle": "BDKNG"
+}
