@@ -1,4 +1,5 @@
 """Responsive BDKNG-Seiten mit WebKit testen. Nur lokale Dateien, keine Live-Aufrufe."""
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse, unquote
 from playwright.sync_api import sync_playwright
@@ -22,7 +23,7 @@ def measure(page,label):
       const w=document.documentElement.clientWidth;
       const spills=[...document.querySelectorAll('body *')].filter(el=>{
         const r=el.getBoundingClientRect();
-        return r.width>0 && r.right>w+2 && !el.closest('nav,[hidden],.bs-examples') && getComputedStyle(el).position!=='fixed'
+        return r.width>0 && r.right>w+2 && !el.closest('.kopf-rub,.rub-nav,[hidden],.bs-examples') && getComputedStyle(el).position!=='fixed'
       }).map(el=>el.tagName+'#'+el.id+'.'+el.className).slice(0,5);
       const tiny=[...document.querySelectorAll('select,input[type="search"],#aboUrl')].filter(el=>el.offsetWidth && parseFloat(getComputedStyle(el).fontSize)<16).map(el=>el.id||el.name);
       return [w,document.documentElement.scrollWidth,spills,tiny];
@@ -37,6 +38,7 @@ with sync_playwright() as pw:
         context=browser.new_context(viewport=dict(width=w,height=h),is_mobile=True,has_touch=True,device_scale_factor=2,locale='de-DE',timezone_id='Europe/Berlin',service_workers='block')
         context.route("**/*",local)
         page=context.new_page()
+        page.clock.set_fixed_time(datetime(2026,12,26,15,0,tzinfo=timezone.utc))
         page.set_default_timeout(5000)
         for name in ['index','termine','sport','muell','aktuell']:
             try:
@@ -61,6 +63,31 @@ with sync_playwright() as pw:
                     page.locator('.bs-out').wait_for()
                     page.wait_for_function("() => !!document.querySelector('.bs-out .bs-tools')")
                     if measure(page,'Suche'):errors.append((w,'Suche'))
+                    if w in (390,820):
+                        cases=[
+                            ('Wann ist der Buden Zauber?', '17:30 Uhr'),
+                            ('Welche Jugend spielt am 28.12.?','B-Jugend'),
+                            ('Hüttenzauber TSG Handball','14:30'),
+                            ('Was ist am 30.01.2027 los?', 'Kinderfastnacht'),
+                            ('Fastnachtsparty Tickets','gastro@tsg-bad-koenig.de'),
+                            ('Vereinsabend TSG','12.03.2027'),
+                            ('Wann ist KiLA?', '20.02.2027'),
+                            ('Hallenturnier Beerfelden','12:54'),
+                            ('Öffnungszeiten an Silvester','PENNY'),
+                            ('Rathaus zwischen den Jahren geöffnet?', 'Notdienst'),
+                            ('Müllkalender für Bad König Zell 2027','Zell'),
+                            ('Wie kann ich den Müllkalender abonnieren?', 'Link'),
+                            ('Wann spielt die HSG Odenwald Handball?', 'Bachgau'),
+                            ('Tischtennis Bad König', 'TTC Kimbach'),
+                            ('Tennis Bad König', 'Wixhausen'),
+                        ]
+                        for q,expected in cases:
+                            page.locator('#bdkng-search input[type=search]').fill(q)
+                            page.locator('#bdkng-search .bs-btn').tap()
+                            answer=page.locator('.bs-out').inner_text()
+                            ok=expected in answer and ('Silvester' not in q or 'Straßner' not in answer)
+                            print('SUCHE',w,q,ok,answer[:70] if not ok else '',flush=True)
+                            if not ok or measure(page,'Antwort'):errors.append((w,q))
             except Exception as e:
                 print('TESTFEHLER',w,name,str(e)[:160],flush=True)
                 errors.append((w,name))

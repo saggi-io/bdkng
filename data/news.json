@@ -62,22 +62,34 @@
   {
     "id": "silvester-oeffnungszeiten-2026",
     "checked": "2026-12-26",
-    "zeit": "16:45",
+    "zeit": "17:18",
     "valid_until": "2026-12-31",
     "categories": [
       "aktuell"
     ],
     "title": "Silvester in Bad König – wann schließen die Geschäfte am 31. Dezember?",
     "paragraphs": [
-      "Am Donnerstag, 31. Dezember, öffnet REWE in der Berliner Straße 3a von 7 bis 14 Uhr. EDEKA Löwe in der Frankfurter Straße 74–76 und ROSSMANN in der Frankfurter Straße 70 öffnen jeweils von 8 bis 14 Uhr.",
-      "Die Backecke Straßner öffnet von 7 bis 12 Uhr. Weitere Hinweise zu Cafés und Gaststätten findet ihr unter Genuss.",
-      "Rathaus und Odenwald-Therme bleiben an Silvester geschlossen. Die Therme öffnet an Neujahr von 13 bis 22 Uhr.",
-      "Stand 26. Dezember. Die Übersicht enthält die bestätigten Sonderöffnungszeiten."
+      "Am Donnerstag, 31. Dezember, schließen die Märkte in Bad König früher. Wer bis mittags einkauft, hat noch etwas Zeit bis zum Ladenschluss.",
+      "REWE · Berliner Straße 3a · 7–14 Uhr",
+      "ALDI SÜD · Frankfurter Straße 72 · 8–14 Uhr. Laut ALDI SÜD öffnen die Filialen an Silvester regulär und schließen in Hessen um 14 Uhr.",
+      "EDEKA Löwe · Frankfurter Straße 74–76 · 8–14 Uhr",
+      "ROSSMANN · Frankfurter Straße 70 · 8–14 Uhr",
+      "PENNY · Magdeburger Straße 8 · Regulärer Beginn am Donnerstag um 7:30 Uhr. An Silvester ist in Hessen spätestens um 14 Uhr Schluss. Die Sonderzeiten für Bad König sind noch nicht bestätigt. Bitte auf den Aushang am Markt achten.",
+      "Das Rathaus und die Odenwald-Therme bleiben an Silvester geschlossen. An Neujahr öffnet die Therme von 13 bis 22 Uhr.",
+      "Stand 26. Dezember 2026."
     ],
     "source": "REWE Bad König",
     "url": "https://www.rewe.de/marktseite/bad-koenig/240788/rewe-markt-berliner-strasse-3a/",
     "kompakt_skip": true,
     "weitere": [
+      {
+        "source": "ALDI SÜD Bad König",
+        "url": "https://www.aldi-sued.de/filialen/l/bad-koenig/frankfurter-strasse-72/b704"
+      },
+      {
+        "source": "ALDI SÜD · Silvester in Hessen",
+        "url": "https://www.aldi-sued.de/newsroom/alle-pressemitteilungen/unternehmen/2026/aldi-sued-oeffnungszeiten-weihnachten"
+      },
       {
         "source": "EDEKA Löwe",
         "url": "https://www.edeka.de/maerkte/045182/"
@@ -87,8 +99,12 @@
         "url": "https://www.rossmann.de/de/filialen/hessen/bad-koenig/frankfurter-str--70.html"
       },
       {
-        "source": "Backecke Straßner · Genuss",
-        "url": "https://bdkng.de/genuss.html#strassner-weihnachten-2026"
+        "source": "PENNY Bad König",
+        "url": "https://www.penny.de/markt/bad-koenig/830741/penny-bad-koenig-magdeburger-str-8"
+      },
+      {
+        "source": "Land Hessen · Ladenschluss",
+        "url": "https://verwaltungsportal.hessen.de/leistung?leistung_id=L100001_8965640"
       },
       {
         "source": "Stadt Bad König",

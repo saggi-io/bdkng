@@ -34,7 +34,8 @@
   function ortsteil(q, muell) {
     var map = { 'kernstadt': 'Kernstadt', 'bad könig': 'Kernstadt', 'bad koenig': 'Kernstadt', 'etzen': 'Etzen-Gesäß', 'gesäß': 'Etzen-Gesäß', 'fürstengrund': 'Fürstengrund', 'fuerstengrund': 'Fürstengrund', 'gumpersberg': 'Gumpersberg', 'kimbach': 'Kimbach', 'momart': 'Momart', 'nieder-kinzig': 'Nieder-Kinzig', 'nieder kinzig': 'Nieder-Kinzig', 'niederkinzig': 'Nieder-Kinzig', 'ober-kinzig': 'Ober-Kinzig', 'ober kinzig': 'Ober-Kinzig', 'oberkinzig': 'Ober-Kinzig', 'zell': 'Zell' };
     var l = q.toLowerCase();
-    for (var k in map) if (l.indexOf(k) >= 0 && muell.ortsteile[map[k]]) return map[k];
+    for (var k in map) if (map[k]!=='Kernstadt' && l.indexOf(k) >= 0 && muell.ortsteile[map[k]]) return map[k];
+    if(/kernstadt|bad k(ö|oe)nig/.test(l))return 'Kernstadt';
     return null;
   }
   function naechster(ot, art, m) { var t = heute(), l = (m.ortsteile[ot][art] || []).filter(function (d) { return d >= t; }); return l; }
@@ -64,12 +65,68 @@
     leer.forEach(function (n) { h += '<li>' + esc(n) + ': kein weiterer Termin im Kalender.</li>'; });
     return h + '</ul><p class="bs-note">' + esc(m.hinweis) + '</p>' + quelleMuell(m);
   }
+
+  function kalenderDatum(l) {
+    var dm=l.match(/\b(\d{1,2})\.(\d{1,2})(?:\.(\d{4})\b|\.(\d{2})\b|\.?(?!\d))/);
+    if(!dm)return '';
+    var t=heute(),md=String(dm[2]).padStart(2,'0')+'-'+String(dm[1]).padStart(2,'0');
+    var jahr=dm[3]||(dm[4]?'20'+dm[4]:String(Number(t.slice(0,4))+(md<t.slice(5)?1:0)));
+    return jahr+'-'+md;
+  }
+  function lokalAntwort(q) {
+    var l=q.toLowerCase(), t=heute(), d=kalenderDatum(l);
+    if(!d)d=/übermorgen|uebermorgen/.test(l)?plus(t,2):/morgen/.test(l)?plus(t,1):/heute/.test(l)?t:'';
+    var alle=data.kal||[],rubrik='/termine.html#kalender';
+    function liste(arr,heading,href) {
+      if(!arr.length)return null;
+      return '<p><strong>'+esc(heading)+'</strong></p><ul>'+arr.map(function(e){
+        var detail=[e.hinweis||e.info,e.reservierung&&'Ticketreservierung '+e.reservierung].filter(Boolean).join(' · ');
+        return '<li>'+esc(deDatum(e.datum))+' · <strong>'+esc(e.titel)+'</strong> · '+(e.uhrzeit?esc(e.uhrzeit)+(e.ende?'–'+esc(e.ende):'')+' Uhr':'Uhrzeit noch offen')+(e.ort?' · '+esc(e.ort):'')+(detail&&!/^Bis \d|^\d\d:\d\d–/.test(detail)?'<br>'+esc(detail):'')+'</li>';
+      }).join('')+'</ul><p><a href="'+esc(href||rubrik)+'">Weitere Informationen</a></p>';
+    }
+    if(/buden[\s-]*zauber|trinkfreunde holzwurm|1\.?\s*fc mokkes|schuhfreunde heinrich|sportfreunde pferdestall|sg birkenhöhe/.test(l)) {
+      var b=alle.find(function(e){return /Kinnicher Budenzauber 2026/i.test(e.titel)});
+      if(!b)return null;
+      var artikel=(data.news||[]).find(function(n){return n.id==='hand-2026-12-22-690274492'});
+      return '<p><strong>Kinnicher Budenzauber 2026</strong><br>'+esc(deDatum(b.datum))+' um <strong>'+esc(b.uhrzeit)+' Uhr</strong> · '+esc(b.ort)+' · Eintritt frei.</p>'+
+      (/teams|mannschaft|mitspiel|wer |auslosung/.test(l)&&artikel?'<p>'+artikel.paragraphs.filter(function(line){return /Birkenhöhe|Los am Turnierabend/.test(line)}).map(esc).join(' ')+'</p>':'')+
+      '<p><a href="/sport.html#hand-2026-12-22-690274492">Die fünf Teams und alle Infos</a></p>';
+    }
+    if(/h[üu]e?tten[\s-]*zauber/.test(l)){
+      return liste(alle.filter(function(x){return /hüttenzauber/i.test(x.titel)&&(/heubach/.test(l)?/Heubach/.test(x.ort):/piazza|handball|tsg|wandelhalle/.test(l)?/Piazza/.test(x.ort):true)}),'Hüttenzauber am 28. Dezember','/termine.html#kalender');
+    }
+    if(/silvester[\s-]*turnier|[a-g][ -]?jugend|welche jugend|jugendturnier/.test(l)){
+      var stufe=l.match(/\b([a-g])[ -]?jugend/);
+      var jug=alle.filter(function(x){return (x.jugend&&(!stufe||x.jugend===stufe[1].toUpperCase())||!stufe&&/silvester[\s-]*turnier/.test(l)&&!/jugend/.test(l)&&/Kinnicher Budenzauber/.test(x.titel))&&(!d||x.datum===d)});
+      return liste(jug,'TSG-Silvesterturnier · Sportzentrum Bad König','/sport.html#tsg-silvesterturnier-2026');
+    }
+    if(/hallen(?:spiele?|fußball|fussball|turnier)|seniorenturnier|beerfelden.*(?:sg |spiel)|sg .*beerfelden/.test(l)&&!/handball|tennis|kila|kreismeisterschaft/.test(l)){
+      var spiele=(data.spiele||[]).filter(function(x){return x.competition&&(!d||x.date===d)});
+      if(spiele.length)return '<p><strong>SG Bad König/Zell · '+esc(spiele[0].competition)+'</strong><br>'+esc(deDatum(spiele[0].date))+' · Anstoßzeiten vorläufig</p><ul>'+spiele.map(function(x){return '<li>'+esc(x.time)+' Uhr · '+esc(x.home)+' – '+esc(x.away)+'</li>'}).join('')+'</ul><a href="/sport.html#sg-hallenturnier-2027">Zum Hallenturnier</a>';
+    }
+    var thema=/kinderfastnacht|kinderfasching/.test(l)?/Kinderfastnacht/i:/fastnachtsparty|fastnacht.*(party|ticket|karte|eintritt)/.test(l)?/Fastnachtsparty/i:/kila\b|kreismeisterschaften halle/.test(l)?/mit KiLA/i:/vereinsabend|kinnicher (stubb|abend)/.test(l)?/Vereinsabend|Kinnicher Abend/i:/fastnacht|fasching/.test(l)?/fastnacht|fasching/i:null;
+    if(thema)return liste(alle.filter(function(e){return thema.test(e.titel)&&(!/tsg/i.test(l)||/TSG/.test(e.veranstalter||e.titel))&&(!d||e.datum===d)}),'Veranstaltungen in Bad König',rubrik);
+    if(/gottesdienst|wort-gottes-feier|hl\. messe|kirchentermine/.test(l)){
+      return liste(alle.filter(function(e){return e.art==='gottesdienst'&&e.datum>=t&&(!d||e.datum===d)&&(!/kathol/.test(l)||e.gemeinde==='kath')&&(!/evangel/.test(l)||e.gemeinde==='ev')}).slice(0,8),'Gottesdienste in Bad König',rubrik);
+    }
+    if(/kalender|termine|müll|muell|abfuhr|abfall|sport/.test(l)&&/\babo\b|abonnier|\.ics|outlook|google.kalender|kalender.app/i.test(l)){
+      var m=/müll|muell|abfall|abfuhr/.test(l), ot=m&&data.muell&&ortsteil(q,data.muell);
+      var url=m?'/muell.html'+(ot?'?ot='+encodeURIComponent(ot):'')+'#muellWoche':/sport|spiel/.test(l)?'/sport.html':'/termine.html#kalender';
+      return '<p>'+(m?'Wähle zuerst deinen Ortsteil. ':'')+'Über „Kalender abonnieren“ öffnest du die Kalender-App oder kopierst den Link für Outlook oder Google Kalender. Ein Download allein übernimmt keine späteren Änderungen.</p><a href="'+esc(url)+'">'+(m?'Müllkalender':/sport/.test(url)?'Sportkalender':'Veranstaltungskalender')+' öffnen</a>';
+    }
+    if(t<='2026-12-31'&&/silvester|31\.\s*12\.?|31\. dezember/.test(l)&&/öffn|oeffn|geöffnet|einkauf|offen|bis wann|auf\b|zu\b|rewe|edeka|rossmann|penny|aldi|märkte|supermarkt|geschäfte/.test(l)&&!/bäck|metzg|stra(ss|ß)ner|rathaus|arzt|praxis|therme/.test(l)){
+      var n=data.news.find(function(x){return x.id==='silvester-oeffnungszeiten-2026'});
+      if(n)return '<p><strong>'+esc(n.title)+'</strong></p><ul>'+n.paragraphs.filter(function(x){return /^(REWE|ALDI SÜD|EDEKA|ROSSMANN|PENNY)/.test(x)}).map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul><a href="/aktuell.html#silvester-oeffnungszeiten-2026">Zu den Öffnungszeiten und Quellen</a>';
+    }
+    if(d&&/termin|was (ist|geht|läuft|gibt)|veranstaltung/.test(l)&&!/arzt|rathaus|abfuhr|müll|muell|wetter|öffnungs/.test(l))return terminAntwort(q);
+    return null;
+  }
   function terminAntwort(q) {
     var l = q.toLowerCase(), t = heute(), tage = [];
     if (/übermorgen|uebermorgen/.test(l)) tage = [plus(t, 2)]; else if (/morgen/.test(l)) tage = [plus(t, 1)]; else if (/heute/.test(l)) tage = [t];
-    else if (/wochenende|\bwe\b/.test(l)) { var wd = new Date(t + 'T12:00:00Z').getUTCDay(); var sa = plus(t, (6 - wd + 7) % 7); tage = [plus(sa, -1), sa, plus(sa, 1)]; }
+    else if (/wochenende|\bwe\b/.test(l)) { var wd = new Date(t + 'T12:00:00Z').getUTCDay(); var sa = plus(t,wd===0?-1:(6-wd+7)%7); tage = [plus(sa, -1), sa, plus(sa, 1)]; }
     tage = tage.filter(function (d) { return d >= t; });
-    var dm = l.match(/(\d{1,2})\.(\d{1,2})\./); if (dm) { tage = [t.slice(0, 4) + '-' + ('0' + dm[2]).slice(-2) + '-' + ('0' + dm[1]).slice(-2)]; }
+    var datum=kalenderDatum(l);if(datum)tage=[datum];
     if (!tage.length) return /wochenende|\bwe\b|heute|morgen/.test(l) ? '<p>Dafür habe ich keine kommenden Termine gefunden.</p>' : null;
     var treffer = [];
     data.news.forEach(function (n) {
@@ -78,17 +135,19 @@
     });
     var fb = (data.spiele || []).filter(function (x) { return tage.indexOf(x.date) >= 0; });
     var hb = (data.handball || []).filter(function (x) { return tage.indexOf(x.date) >= 0; });
+    var court=(data.tennis||[]).map(function(x){return Object.assign({sport:'Tennis'},x)}).concat((data.tt||[]).map(function(x){return Object.assign({sport:'Tischtennis'},x)})).filter(function(x){return tage.indexOf(x.date)>=0&&!x.erg});
     var la = (data.la || []).filter(function (x) { return tage.indexOf(x.date) >= 0; });
     var ev = [], seen = {};
     (data.kal || []).forEach(function (k) { tage.forEach(function (d) { if (k.datum === d || (k.bis && k.datum <= d && k.bis >= d)) { var p = deDatum(d).replace(/\.\d{4}$/, '.') + (k.uhrzeit ? ', ' + k.uhrzeit + ' Uhr' : '') + ': ' + k.titel + (k.ort ? ' – ' + k.ort : ''); if (!seen[k.titel + d]) { seen[k.titel + d] = 1; ev.push({ p: p, n: null, k: k.titel.slice(0, 25) }); } } }); });
     treffer.forEach(function (x) { if (seen[x.p] || /Handball|Fußball/.test(x.p) || ev.some(function (e) { return e.k && x.p.indexOf(e.k) >= 0; })) return; seen[x.p] = 1; ev.push(x); });
-    if (!ev.length && !fb.length && !hb.length && !la.length) return '<p>' + (/heute/.test(l) ? 'Für heute habe ich keine Termine gefunden.' : 'Dafür habe ich keine Termine gefunden.') + ' Alle kommenden Termine findest du unter <a href="/termine.html">Termine &amp; Veranstaltungen</a>.</p>';
+    if (!ev.length && !fb.length && !hb.length && !court.length && !la.length) return '<p>' + (/heute/.test(l) ? 'Für heute habe ich keine Termine gefunden.' : 'Dafür habe ich keine Termine gefunden.') + ' Alle kommenden Termine findest du unter <a href="/termine.html">Termine &amp; Veranstaltungen</a>.</p>';
     var h = '<p><strong>📅 Veranstaltungen</strong></p>';
     h += ev.length ? '<ul>' + ev.map(function (x) { return '<li>' + esc(x.p) + '</li>'; }).join('') + '</ul><p class="bs-src">Quellen: <a href="https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/" target="_blank" rel="noopener">Veranstaltungskalender der Stadt Bad König</a>, <a href="/termine.html">BDKNG Termine</a> (Stadtnachrichten)</p>' : '<p>Keine Veranstaltungen eingetragen.</p>';
-    if (fb.length || hb.length || la.length) {
+    if (fb.length || hb.length || la.length || court.length) {
       h += '<p><strong>🏆 Sport</strong></p><ul>';
       fb.forEach(function (x) { h += '<li>' + esc(deDatum(x.date)) + ', ' + esc(x.time) + ' Uhr: ⚽ ' + esc(x.home) + ' – ' + esc(x.away) + '</li>'; });
       hb.forEach(function (x) { h += '<li>' + esc(deDatum(x.date)) + ', ' + esc(x.time) + ' Uhr: 🤾 ' + esc(x.home) + ' – ' + esc(x.away) + ' (' + esc(x.team) + ')</li>'; });
+      court.forEach(function(x){h+='<li>'+esc(deDatum(x.date))+' · '+esc(x.time)+' Uhr · '+esc(x.sport)+' · '+esc(x.home)+' – '+esc(x.away)+'</li>'});
       la.forEach(function (x) { h += '<li>' + esc(deDatum(x.date)) + (x.time ? ', ' + esc(x.time) + ' Uhr' : '') + ': 🏃 ' + esc(x.titel) + (x.ort ? ' (' + esc(x.ort) + ')' : '') + '</li>'; });
       h += '</ul><p class="bs-src">Quellen: FuPa, nuLiga, HLV Kreis Odenwald</p>';
     }
@@ -185,13 +244,12 @@
     q = q.trim(); if (!q) return;
     out.innerHTML = '<p class="bs-load">Ich suche …</p>'; out.hidden = false;
     laden().then(function () {
-      var h = null;
-      if (!/grünschnitt|gruenschnitt|bauhof/i.test(q) && /müll|muell|abfall|abfuhr|tonne|sack|säcke|saecke|papier|biotonne|bio-?tonne|restmüll|restmuell|rest-?müll|gelbe?r? sa|sperrmüll|schadstoff|sonderabfall/i.test(q)) h = muellAntwort(q);
+      var h = lokalAntwort(q);
+      if (!h && !/grünschnitt|gruenschnitt|bauhof/i.test(q) && /müll|muell|abfall|abfuhr|tonne|sack|säcke|saecke|papier|biotonne|bio-?tonne|restmüll|restmuell|rest-?müll|gelbe?r? sa|sperrmüll|schadstoff|sonderabfall/i.test(q)) h = muellAntwort(q);
       if (!h && /\btennis\b|\btc bad k[öo]nig/i.test(q) && !/tischtennis|ergebnisse|gewonnen|verloren/i.test(q)) {
         var te=(data.tennis||[]).filter(function(x){return x.date>=heute()});
         if(te.length)h='<p><strong>🎾 TC Bad König · Nächste Spiele</strong></p><ul>'+te.slice(0,8).map(function(x){return '<li>'+esc(deDatum(x.date))+', '+esc(x.time)+' Uhr · '+esc(x.team)+' · '+esc(x.home)+' – '+esc(x.away)+' · '+esc(x.ort||'')+'</li>'}).join('')+'</ul><p><a href="/sport.html#sp-tennis">Zum Tennis-Spielplan</a></p>';
       }
-      if (!h && heute()<='2026-12-31' && /silvester|31\.12\./i.test(q) && /öffn|geöffnet|einkauf|auf |rewe|edeka|rossmann/i.test(q))h='<p>Am 31.12. öffnet REWE von 7 bis 14 Uhr. EDEKA Löwe und ROSSMANN öffnen von 8 bis 14 Uhr, die Backecke Straßner von 7 bis 12 Uhr. Rathaus und Therme sind geschlossen.</p><a href="/aktuell.html#silvester-oeffnungszeiten-2026">Sonderöffnungszeiten an Silvester</a>';
       if (!h && heute()<='2027-01-03' && /rathaus|stadtverwaltung|standesamt|einwohnermelde|passamt/i.test(q) && /öffn|geöffnet|zeiten|geschlossen|auf\b|jahren|notdienst|wann|silvester/i.test(q))h='<p>Die Stadtverwaltung hat bis einschließlich 1. Januar geschlossen. Am 28., 29. und 30. Dezember bieten Standesamt sowie Einwohnermelde- und Passamt von 10 bis 12 Uhr Notdienst an. Regulär geöffnet ab 4. Januar.</p><a href="/aktuell.html#service-2026-12-24-rathaus-therme">Rathaus zwischen den Jahren</a>';
       if (!h) h = ttAntwort(q);
       if (!h) h = ergebnisAntwort(q);

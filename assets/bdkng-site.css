@@ -91,3 +91,21 @@ html.stil-c .kopf-info{background:linear-gradient(90deg,#e8590c,#c2255c)}
 .subhero-note .sn-mehr{display:inline-block;margin-top:4px;padding:2px 0;border:0;background:none;color:#1B4D2E;font-weight:800;font-size:.9em;cursor:pointer;text-decoration:underline}
 html.stil-c .subhero-note .sn-mehr{color:#c2255c}
 .subhero-note:not([data-klapp]){display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* Kleine iPhones, größere Systemschrift und schmale iPad-Fenster */
+.sp-list .sp-m,.tk-spalten .tk-z,.kal-dl p,.mw-list li,.bs-out,.news-entry h2{min-width:0;overflow-wrap:anywhere;word-break:normal}
+.sp-list .sp-d{min-width:0;flex-basis:6.25rem}
+#jahrVorschau summary,.sp-sek summary{display:list-item;min-height:36px;padding:6px 0;cursor:pointer}
+#kalenderAbo input,#abfallkalender select,#mwOt,#bdkng-search input[type=search]{font-size:max(16px,1em)}
+#kalenderAbo input,#abfallkalender select,#mwOt{max-width:100%}
+@media(max-width:374px){
+ header .wrap>nav:first-child{flex-wrap:wrap;gap:6px;padding-block:6px}
+ header .wrap>nav:first-child>.brand{flex:1 1 54px;min-width:52px}
+ html.stil-c header .brand-logo img,header nav .brand-logo img{max-width:70px;width:100%;height:auto;max-height:48px;object-fit:contain}
+ header .wrap>nav:first-child>.menunav,header .wrap>nav:first-child>.kaffeenav,header .wrap>nav:first-child>.stil-knopf{padding:7px}
+ .sp-list li{flex-wrap:wrap;gap:.2rem}
+ .sp-list .sp-d,.sp-list .sp-m{flex:1 1 100%}
+ .sp-list .sp-d br{display:none}
+ .sp-list .sp-d{display:flex;gap:.4em;flex-wrap:wrap}
+ .kal-dl{padding:14px}.kal-dl .btn{max-width:100%;margin-right:0;white-space:normal;overflow-wrap:anywhere}
+}
