@@ -1,0 +1,72 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Sa. 26.12. · 18:30 Uhr",
+ "quelle": "TSG Bad König, FUSSBALL.DE, Stadt Bad König, REWE Bad König",
+ "zeilen": [
+  {
+   "t": "Sechs Jugendturniere in drei Tagen – das TSG-Silvesterturnier in Bad König",
+   "r": "sport",
+   "k": "Sport"
+  },
+  {
+   "t": "Hallenfußball in Beerfelden – feuert die SG Bad König/Zell an!",
+   "r": "sport",
+   "k": "Sport"
+  },
+  {
+   "t": "Hüttenzauber der TSG-Handballer auf der Piazza",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Silvester in Bad König – wann schließen die Geschäfte am 31. Dezember?",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Müllkalender 2027 und 2026 für Bad König",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Rathaus zwischen den Jahren geschlossen – Notdienst vom 28. bis 30. Dezember",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  }
+ ],
+ "morgen_ueber": "So. 27.12.",
+ "morgen": [
+  [
+   "🌧️",
+   "Wetter",
+   "Regen, 4 bis 8 °C, 1,9 l/m²"
+  ],
+  [
+   "📅",
+   "Termine",
+   "09:30 Uhr: TSG-Silvesterturnier der G-Jugend · 10:30 Uhr: Georg-Vetter-Museum"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,71 € (Reichelsheim), Diesel ab 2,00 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
