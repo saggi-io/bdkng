@@ -18,6 +18,9 @@
  function wertung(ol,liste){liste.forEach(function(w,i){var li=el('li',w[0]==='Emma Aicher'?'emma':'');var p=1+liste.filter(function(x){return x[2]>w[2]}).length;li.value=p;li.append(el('i',null,p),el('span',null,w[0]),el('b',null,w[2]+(ol.id?T('punkte'):'')));ol.append(li)})}
  function leer(){[].forEach.call(arguments,function(i){$(i).textContent=''})}
  function weg(r){var s=(B.status||{})[r.id]||{};if(s.neu&&s.neu!==r.datum)return T('versch',{d:tag(s.neu,{day:'numeric',month:'long'})});if(s.art==='verschoben'&&!s.neu)return T('verschoben');return r.status==='abgesagt'||s.art==='abgesagt'?T('abgesagt'):''}
+// Offizielle Streamseiten der Sender: die Uebersicht zeigt am Renntag den laufenden Stream
+var STREAM={'ZDF':['ZDF','https://www.zdf.de/wintersport-livestreams-live-tv-100'],'ARD':['ARD Sportschau','https://www.sportschau.de/wintersport'],'BR':['BR','https://www.sportschau.de/wintersport'],'Eurosport':['Eurosport bei Joyn','https://www.joyn.de/live-tv/eurosport1'],'ORF 1':['ORF 1 (AT)','https://on.orf.at/livestreams'],'ORF Sport +':['ORF Sport + (AT)','https://on.orf.at/livestreams'],'SRF zwei':['SRF zwei (CH)','https://www.srf.ch/play/tv/sport-livestreams']};
+function streams(r){var p=$('streams');p.textContent='';Object.keys(STREAM).forEach(function(s){if(((B.tv||{})[r.id]||[]).indexOf(s)<0)return;var a=el('a','knopf','▶ '+STREAM[s][0]);a.href=STREAM[s][1];a.rel='noopener';a.target='_blank';p.append(a)});$('live').hidden=!p.children.length}
 function sender(r){var s=(B.tv||{})[r.id];return s&&s.length?' '+T('live')+s.join(', ')+'.':''}
 function bericht(){
  leer('bpunkte','blinks','ltab','high');var H=B.highlights||[];$('hlb').hidden=!H.length;H.forEach(function(x){if(!/^https:\/\//.test(x.url))return;var t=x[L]||x.de,li=el('li'),a=el('a',null,t[0]);a.href=x.url;a.rel='noopener';li.append(a,el('p',null,t[1]),el('small',null,x.quelle+' · '+tag(x.datum,{day:'numeric',month:'long'})));$('high').append(li)});var b=B.bericht,p=b&&(b.punkte[L]||b.punkte.de);$('bericht').hidden=!p;
@@ -41,12 +44,12 @@ function zeichnen(){
   D.news.forEach(function(n){if(!/^https:\/\//.test(n.url))return;var li=el('li'),a=el('a',null,n.titel);a.href=n.url;a.rel='noopener';li.append(a,el('small',null,n.quelle+' · '+new Date(n.datum).toLocaleDateString(ORTS[L],{day:'numeric',month:'long',timeZone:'Europe/Berlin'})));$('meldungen').append(li)});
   $('stand').textContent=T('akt')+new Date(D.stand).toLocaleString(ORTS[L],{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Berlin'})+T('uhr')+T('zeitz')+'.';
   var gez=null;
-  function wbox(n){if(gez===n.id)return;gez=n.id;var k=$('wetter'),w=wetter(n);k.textContent='';k.hidden=!w;if(!w)return;var b=el('span','bild',w.bild);b.setAttribute('aria-hidden','true');
+  function wbox(n){if(gez===n.id)return;gez=n.id;streams(n);var k=$('wetter'),w=wetter(n);k.textContent='';k.hidden=!w;if(!w)return;var b=el('span','bild',w.bild);b.setAttribute('aria-hidden','true');
    k.append(b,el('span',null,T('wtag')+': '),el('b',null,w.text+', '+w.w.min+' / '+w.w.max+' °C'));var t=[];if(w.w.schnee)t.push(T('schnee',{s:w.w.schnee}));if(w.w.nass!=null)t.push(T('nass',{n:w.w.nass}));if(w.w.wind>=30)t.push(T('boeen',{w:w.w.wind}));
    var s=el('small',null,t.join(' · '));if(BERGFEX[n.ort]){var a=el('a',null,T('bf'));a.href=BERGFEX[n.ort];a.rel='noopener';s.append(t.length?' · ':'',a)}k.append(s)}
   function tick(){
    var jetzt=Date.now(),n=komm.find(function(r){return r.zeiten?berlin(r.datum,r.zeiten[r.zeiten.length-1]).getTime()+54e5>jetzt:r.datum>=heute()});
-   if(!n){$('wann').textContent=T('ende');$('uhr').hidden=true;$('wetter').hidden=true;$('hinweis').textContent='';return}
+   if(!n){$('wann').textContent=T('ende');$('uhr').hidden=true;$('wetter').hidden=true;$('live').hidden=true;$('hinweis').textContent='';return}
    wbox(n);
    $('wann').textContent=T(n.disziplin)+T('in_')+n.ort+', '+tag(n.datum,{weekday:'long',day:'numeric',month:'long'})+(n.zeiten?', '+zeit(n.zeiten[0]):'');
    var z2=n.zeiten&&n.zeiten[1]?T('lauf2',{z:n.zeiten[1]}):'',r=Math.floor((berlin(n.datum,n.zeiten?n.zeiten[0]:'00:00')-jetzt)/1000);
