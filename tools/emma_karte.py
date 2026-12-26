@@ -27,6 +27,7 @@ CSS=f'''@font-face{{font-family:K;font-weight:400;src:url({S}kanit-400-normal.wo
 .kurs{{position:absolute;right:30px;top:calc(var(--h) + 62px);width:300px;height:calc(1330px - var(--h) - 62px - 170px)}}
 .z{{display:flex;gap:20px;margin-top:26px;width:660px}}.z div{{background:#071231;color:#fff;border-radius:16px;padding:14px 26px 18px;flex:1;font-size:29px}}.z b{{display:block;font:italic 900 76px/1 K;color:#FFE500;margin-top:4px}}
 .tv{{font:600 34px/1.2 K;color:#0B4DA2;margin-top:16px;width:660px}}
+.lz{{position:absolute;left:0;top:-6px;width:380px;height:412px;background:#fff;border:12px solid #071231;border-radius:46px 46px 26px 26px;text-align:center;transform:rotate(-4deg);box-shadow:0 14px 0 rgba(7,18,49,.16);overflow:hidden}}.lz i{{display:block;font:600 40px/1 K;background:#E5243B;color:#fff;padding:14px 0 16px}}.lz i:last-child{{position:absolute;left:0;right:0;bottom:0;background:#071231;letter-spacing:5px}}.lz b{{display:block;font:italic 900 270px/1 K;color:#071231;margin-top:-4px;letter-spacing:-10px;padding-right:18px}}.lr{{position:absolute;left:460px;right:0;top:30px}}.lr p:first-child{{font:italic 900 66px/1 K;color:#C81E33}}
 .f{{position:absolute;left:60px;right:52px;bottom:36px;display:flex;align-items:center;justify-content:space-between;color:#0B4DA2;font-size:46px}}
 .st{{color:#C81E33;border:5px solid #C81E33;border-radius:12px;text-align:center;font:italic 900 36px/1.1 K;padding:9px 20px 11px;transform:rotate(-4deg);background:#fff}}.st i{{display:block;font:400 24px/1.2 K}}
 .gross{{position:absolute;left:50%;top:calc(var(--h) + 190px);transform:translate(-50%,-50%) rotate(-8deg);background:#fff;color:#C81E33;border:16px solid #C81E33;border-radius:28px;font:italic 900 176px/.95 K;padding:22px 46px 30px;white-space:nowrap;text-align:center}}.gross i{{display:block;font:italic 900 68px/1.2 K;color:#071231}}
@@ -59,6 +60,9 @@ def bau(k):
         if k.get('ausfall'): z.append(('–','Emma Aicher','Ausfall'))
         zeilen=''.join(f'<tr class="{"e" if n=="Emma Aicher" else ""}"><td>{p if p=="–" else str(p)+"."}</td><td>{e(n)}</td><td>{e(l)}</td></tr>' for p,n,l in z)
         inhalt=f'<h1 class="s">{e(k["disziplin"])}<br><b>in {e(k["ort"])}</b></h1><table>{zeilen}</table><p class="q">{e(k.get("quelle",""))}</p>'
+    elif typ=='startnummer':
+        t=k.get('zeiten') or []
+        inhalt='<style>.kurs{display:none}</style>'+f'<div class="lz"><i>GER</i><b>{int(k["nr"])}</b><i>AICHER</i></div><div class="lr"><p>Emmas<br>Startnummer</p><h1 style="font-size:70px;margin-top:22px">{e(k["disziplin"])}<br><b style="font-size:{min(70,int(900/(len(k["ort"])+3)))}px;white-space:nowrap">in {e(k["ort"])}</b></h1>'+(f'<p class="tv" style="width:auto;font-size:40px">{e(t[0])} Uhr</p>' if t else '')+'</div>'
     else:
         t=k.get('zeiten') or []
         zt=''.join(f'<div>{i+1}. Durchgang<b>{e(x)}</b></div>' if len(t)>1 else f'<div>Start<b>{e(x)}</b></div>' for i,x in enumerate(t))
