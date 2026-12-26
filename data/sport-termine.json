@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T16:52",
+ "stand": "2026-12-26T17:40",
  "quelle": "FUSSBALL.DE, FuPa, nuLiga (HHV/HTV), click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -1392,7 +1392,17 @@
    "ort": "Sporthalle Kirchbrombach (Brombachtal)"
   }
  ],
- "handball_ergebnisse": [],
+ "handball_ergebnisse": [
+  {
+   "date": "2026-12-19",
+   "liga": "F-BOL",
+   "team": "Frauen",
+   "home": "HSG Aschaffenburg 08",
+   "away": "HSG Odenwald",
+   "hg": 28,
+   "ag": 33
+  }
+ ],
  "tischtennis": [
   {
    "date": "2027-01-19",
@@ -2232,16 +2242,6 @@
    "erg": ""
   }
  ],
- "leichtathletik": [
-  {
-   "date": "2027-01-16",
-   "time": "",
-   "titel": "Ehrungsabend für 2026",
-   "veranstalter": "",
-   "ort": "Wandelhalle Bad König",
-   "url": "https://odenwald.hlv.de/home/veranstaltungen/alle-veranstaltungen-1-4"
-  }
- ],
  "tennis": [
   {
    "date": "2027-01-23",
@@ -2287,6 +2287,16 @@
    "liga": "D30 - VL",
    "team": "Damen 30",
    "ort": "Urberach · Platz 2 & 3"
+  }
+ ],
+ "leichtathletik": [
+  {
+   "date": "2027-01-16",
+   "time": "",
+   "titel": "Ehrungsabend für 2026",
+   "veranstalter": "",
+   "ort": "Wandelhalle Bad König",
+   "url": "https://odenwald.hlv.de/home/veranstaltungen/alle-veranstaltungen-1-4"
   }
  ]
 }
