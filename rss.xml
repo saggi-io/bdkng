@@ -35,13 +35,6 @@
       <category>termine</category>
     </item>
     <item>
-      <title>WETTER · Die nächsten 3 Tage</title>
-      <link>https://bdkng.de/wetter.html#2026-12-24-wetter</link>
-      <guid isPermaLink="true">https://bdkng.de/wetter.html#2026-12-24-wetter</guid>
-      <pubDate>Thu, 24 Dec 2026 19:00:00 +0100</pubDate>
-      <category>wetter</category>
-    </item>
-    <item>
       <title>Frohe Weihnachten, Bad König!</title>
       <link>https://bdkng.de/aktuell.html#weihnachtsgruss-2026</link>
       <guid isPermaLink="true">https://bdkng.de/aktuell.html#weihnachtsgruss-2026</guid>
@@ -203,18 +196,18 @@
       <category>verkehr</category>
     </item>
     <item>
-      <title>„Land &amp; Leute“: Lichtkunst und Vorweihnachtliches im Odenwald</title>
-      <link>https://bdkng.de/aktuell.html#medien-2026-12-15-945012477</link>
-      <guid isPermaLink="true">https://bdkng.de/aktuell.html#medien-2026-12-15-945012477</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 +0100</pubDate>
-      <category>aktuell</category>
+      <title>Haltverbot in der Straße Am Rosengarten wegen Autokran</title>
+      <link>https://bdkng.de/verkehr.html#stadtverkehr-543235581</link>
+      <guid isPermaLink="true">https://bdkng.de/verkehr.html#stadtverkehr-543235581</guid>
+      <pubDate>Mon, 14 Dec 2026 09:20:00 +0100</pubDate>
+      <category>verkehr</category>
     </item>
     <item>
-      <title>Spritpreisdeckel: Tankstellenbetreiber aus Bad König warnt vor Folgen</title>
-      <link>https://bdkng.de/aktuell.html#medien-2026-12-15-132865083</link>
-      <guid isPermaLink="true">https://bdkng.de/aktuell.html#medien-2026-12-15-132865083</guid>
-      <pubDate>Tue, 15 Dec 2026 14:00:00 +0100</pubDate>
-      <category>aktuell</category>
+      <title>Weihnachts- und Silvesterbuffet in der Wacht am Rhein</title>
+      <link>https://bdkng.de/termine.html#wacht-rhein-festtagsbuffets-2026</link>
+      <guid isPermaLink="true">https://bdkng.de/termine.html#wacht-rhein-festtagsbuffets-2026</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0100</pubDate>
+      <category>termine</category>
     </item>
   </channel>
 </rss>
