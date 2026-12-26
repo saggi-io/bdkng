@@ -29,13 +29,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:799f36f6fdd69f101d27@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260106
 DTEND;VALUE=DATE:20260107
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -45,13 +48,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fe10e6e5cdba145792bc@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260112
 DTEND;VALUE=DATE:20260113
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -61,13 +67,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d1e73f97339d102e53ad@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260113
 DTEND;VALUE=DATE:20260114
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -77,13 +86,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0b294d6ada42081f2452@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260114
 DTEND;VALUE=DATE:20260115
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -93,13 +105,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ec821102709eaf8e4f4d@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260127
 DTEND;VALUE=DATE:20260128
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -109,13 +124,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1d471098bbea99e43e7c@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260128
 DTEND;VALUE=DATE:20260129
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -125,13 +143,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:89fa8574339d42485303@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260203
 DTEND;VALUE=DATE:20260204
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -141,13 +162,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aa7d595dda70074cbd19@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260209
 DTEND;VALUE=DATE:20260210
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -157,13 +181,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1a6c5c8d8e5372efcdde@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260210
 DTEND;VALUE=DATE:20260211
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -173,13 +200,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:da03d9a13524b526e250@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260211
 DTEND;VALUE=DATE:20260212
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -189,13 +219,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2042e1a4c05f52ccfa12@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260224
 DTEND;VALUE=DATE:20260225
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -205,13 +238,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:435a84b420d02a4e2c58@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260225
 DTEND;VALUE=DATE:20260226
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -221,13 +257,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:351e5140f1bb6f0e766f@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260303
 DTEND;VALUE=DATE:20260304
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -237,13 +276,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:da4f56d041189983e043@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260309
 DTEND;VALUE=DATE:20260310
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -253,13 +295,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:095d551a47e54db23967@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260310
 DTEND;VALUE=DATE:20260311
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -269,13 +314,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f6b3aee5f07f86d54a3f@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260311
 DTEND;VALUE=DATE:20260312
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -285,13 +333,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d5b64a21f8f278b5c5a5@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260324
 DTEND;VALUE=DATE:20260325
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -301,13 +352,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1d5b38f99c47a7dc3fa@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260325
 DTEND;VALUE=DATE:20260326
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -317,13 +371,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8c411ff81650f74ba15d@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260330
 DTEND;VALUE=DATE:20260331
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -333,13 +390,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8206083310730e87bb85@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260407
 DTEND;VALUE=DATE:20260408
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -349,13 +409,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:826f5648e83cd371b735@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260408
 DTEND;VALUE=DATE:20260409
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -365,13 +428,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:00f272b130d683e480b0@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260409
 DTEND;VALUE=DATE:20260410
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -381,7 +447,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1fe11fcaf69c28b62077@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:Müll Kernstadt: ⚠️ Sonderabfall-Kleinmengensammlung (Bauhof\, 
@@ -389,7 +455,10 @@ SUMMARY:Müll Kernstadt: ⚠️ Sonderabfall-Kleinmengensammlung (Bauhof\,
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Sonderabfall-Kleinmengensammlung (Bauhof\, Schwimmbadstraße\, 9–1
  3 Uhr) Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfa
- llkalender.services/
+ llkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=B
+ ad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -400,13 +469,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e467c941d8782aba5c58@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -416,13 +488,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2c1d7fee471beed9eea5@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -432,13 +507,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4e5a40270890ac137349@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260427
 DTEND;VALUE=DATE:20260428
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -448,13 +526,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ed0361d53ce3db9f216a@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -464,13 +545,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:99e1cf7e81938832824e@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260505
 DTEND;VALUE=DATE:20260506
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -480,13 +564,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:00e6cdad5899ab03e862@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260506
 DTEND;VALUE=DATE:20260507
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -496,13 +583,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6cb4fbfd6d75ea0ec744@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260519
 DTEND;VALUE=DATE:20260520
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -512,13 +602,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:775465b35ae39a09db6a@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -528,13 +621,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:408491e0f8e3800248ea@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -544,13 +640,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e66a2eb74aec7d58b3c9@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -560,13 +659,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:22bd00497a6bb91d1e44@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260602
 DTEND;VALUE=DATE:20260603
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -576,13 +678,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ddc5c7a4845d26a029ba@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260603
 DTEND;VALUE=DATE:20260604
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -592,13 +697,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ce410e240cdeff66556a@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260616
 DTEND;VALUE=DATE:20260617
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -608,13 +716,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:774054e3fda43f89b82b@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260617
 DTEND;VALUE=DATE:20260618
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -624,13 +735,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f79e3b1a1b462ad7f482@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260623
 DTEND;VALUE=DATE:20260624
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -640,13 +754,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5b941164284400a68031@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260629
 DTEND;VALUE=DATE:20260630
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -656,13 +773,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:63cf61e73477f7f2f8d3@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260630
 DTEND;VALUE=DATE:20260701
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -672,13 +792,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:674912ecd8f821e14d54@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -688,13 +811,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5e075b8fad4f4e0a6264@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260713
 DTEND;VALUE=DATE:20260714
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -704,13 +830,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:56333edd21e40c0a10dc@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260714
 DTEND;VALUE=DATE:20260715
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -720,13 +849,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:639fc7be1154c43653f2@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -736,13 +868,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a311528549fb111f603f@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260727
 DTEND;VALUE=DATE:20260728
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -752,13 +887,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a9295e336f0a531c4028@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260728
 DTEND;VALUE=DATE:20260729
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -768,13 +906,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:822f698a2c69062688b3@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260729
 DTEND;VALUE=DATE:20260730
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -784,13 +925,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0a4e27edf4008cee6e0c@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260811
 DTEND;VALUE=DATE:20260812
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -800,13 +944,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:532714281fd8bdc7e1ee@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260812
 DTEND;VALUE=DATE:20260813
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -816,13 +963,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f64fb520243c997a6c01@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260818
 DTEND;VALUE=DATE:20260819
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -832,13 +982,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e9192f593f3b4234ddb5@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -848,13 +1001,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:58d6b30a2707addb43da@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -864,13 +1020,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:93131e414b1ba84d0442@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -880,13 +1039,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f9a6d225af35d6f89019@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -896,13 +1058,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e7043cbd6c30a2f1da68@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -912,13 +1077,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:89425bb78a386509e6d5@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -928,13 +1096,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:202e54d440878b0a90ee@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260921
 DTEND;VALUE=DATE:20260922
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -944,13 +1115,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:02e4702c6ddd6eb73483@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -960,13 +1134,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:da3854a610e1ac073d9b@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -976,7 +1153,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b74b0989244f7880ca64@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:Müll Kernstadt: ⚠️ Sonderabfall-Kleinmengensammlung (Bauhof\, 
@@ -984,7 +1161,10 @@ SUMMARY:Müll Kernstadt: ⚠️ Sonderabfall-Kleinmengensammlung (Bauhof\,
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Sonderabfall-Kleinmengensammlung (Bauhof\, Schwimmbadstraße\, 9–1
  3 Uhr) Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfa
- llkalender.services/
+ llkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=B
+ ad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -995,13 +1175,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aaee8889f2eb59e81dbc@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1011,13 +1194,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e56fa1fcc562b93501b4@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1027,13 +1213,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6e8e21cefde0243fd206@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1043,13 +1232,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:43fe655a681be0d36157@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1059,13 +1251,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:721aa29610ef29a66e9b@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1075,13 +1270,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9830a53d1777eac42b5d@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1091,13 +1289,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0357c68c5d60b45ad8bf@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1107,13 +1308,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:04286e46346a64feea44@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1123,13 +1327,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:559c005964f37921a2ad@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1139,13 +1346,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cd9239c5d0ea9e3e0397@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1155,13 +1365,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d02c83b58b745b9fdb99@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1171,13 +1384,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7189b19f3f74e6db1d63@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1187,13 +1403,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f5dabda8404ab1d6b4a0@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1203,13 +1422,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:44683baca9f2f48e53d9@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1219,13 +1441,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bc4cb7ae724be8964af6@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1235,13 +1460,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2e20410d24896017a05e@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1251,13 +1479,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ebb039e93838356d3ed6@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1267,13 +1498,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:419977a6a099713afcf5@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1283,13 +1517,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d4f9dfc1b9bfb341c040@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1299,13 +1536,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5713a2187ee6a8253ae1@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2026
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2026
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1315,13 +1555,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5284b925c9b551334d1e@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1331,13 +1574,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e6ae1e59d821776ef307@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1347,13 +1593,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f45888a6a80105ab5d13@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1363,13 +1612,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:899e840e3d14629d3932@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1379,13 +1631,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:45edc18648b69aba46fb@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1395,13 +1650,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c9db9d5b56a048630079@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1411,13 +1669,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b0d7da6292ef9d6c447b@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1427,13 +1688,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:08bad406727b9bae20ec@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1443,13 +1707,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:678aa6f2ce1db55ac448@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1459,13 +1726,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e927b31eb58d6345952f@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1475,13 +1745,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2684848fe935a3cbf2d3@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1491,13 +1764,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5f35d1a55c53f2490ae8@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1507,13 +1783,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2c4931c59d397f757743@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1523,13 +1802,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:586041ca9029c6823448@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1539,13 +1821,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:349cd77efa19425a0562@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1555,13 +1840,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1a39cb0a24e5a6ac64cc@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1571,13 +1859,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:06b44518702c1b792e0d@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1587,13 +1878,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6af400666e45ad0efc1e@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1603,13 +1897,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:56d0fa1c87d6567911b9@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1619,13 +1916,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0793a7ac57941318807f@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1635,13 +1935,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d32391eb842b1d1de322@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1651,13 +1954,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:91efe91387d929d87600@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1667,7 +1973,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5abe4b468bd8d85882b4@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Müll Kernstadt: ⚠️ Sonderabfall-Kleinmengensammlung (Bauhof\, 
@@ -1675,7 +1981,10 @@ SUMMARY:Müll Kernstadt: ⚠️ Sonderabfall-Kleinmengensammlung (Bauhof\,
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Sonderabfall-Kleinmengensammlung (Bauhof\, Schwimmbadstraße\, 9–1
  3 Uhr) Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfa
- llkalender.services/
+ llkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=B
+ ad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1686,13 +1995,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1d43974b275f1117411c@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1702,13 +2014,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:160f1cc36e3ed33678ba@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1718,13 +2033,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4337ffafae4538310dd2@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1734,13 +2052,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3d08eca0d12d9d34d4c3@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1750,13 +2071,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9009cfd95cc4d939eff6@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1766,13 +2090,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:997d9fd777e67628ef73@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1782,13 +2109,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fddfa7ddb083952c25fe@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1798,13 +2128,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0230e57f60690d4e4600@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1814,13 +2147,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:efb41e8abeb56235d57a@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1830,13 +2166,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:643bda13a783da86b76b@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1846,13 +2185,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:942936ebd534ea011023@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1862,13 +2204,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8495c811650c2f9135bf@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1878,13 +2223,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c5c8f88e6f259846f454@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1894,13 +2242,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9a3267b3c9fa38db7df9@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1910,13 +2261,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0096ac4599049abb9232@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1926,13 +2280,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1962fdb145608c0c231a@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1942,13 +2299,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1f44209e9d2f031699ed@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1958,13 +2318,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6378564e3d90ad62e8eb@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1974,13 +2337,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:deca373dd58cd3d0f9ee@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270713
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1990,13 +2356,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c3c76a102e4a023f239b@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2006,13 +2375,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:642db93d5a8d1461c726@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2022,13 +2394,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a2b8990b17588d9930dd@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270727
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2038,13 +2413,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2376d19fba7072ebccaf@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2054,13 +2432,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:38d5e60b0a3b120152f6@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2070,13 +2451,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b307fbc3d7b5ace583d7@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270811
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2086,13 +2470,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f73f622747560f9c262a@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270812
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2102,13 +2489,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b652baacf822e17999b9@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2118,13 +2508,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3ec1305a2210158665c3@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270824
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2134,13 +2527,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c6c888f80e31f49f5379@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2150,13 +2546,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b91827d49e5558bc5435@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2166,13 +2565,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ba53a2953af30e4a2c16@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2182,13 +2584,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cf5b16030285c758f1b7@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2198,13 +2603,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7a328dbf86bef1ed045f@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2214,13 +2622,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0fb61f1430c50e720449@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270920
 DTEND;VALUE=DATE:20270921
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2230,13 +2641,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3aa11c50d37a4746c577@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270922
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2246,13 +2660,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e3ea84e89354d0b6e798@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2262,7 +2679,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4efb2e953e396d0f7460@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:Müll Kernstadt: ⚠️ Sonderabfall-Kleinmengensammlung (Bauhof\, 
@@ -2270,7 +2687,10 @@ SUMMARY:Müll Kernstadt: ⚠️ Sonderabfall-Kleinmengensammlung (Bauhof\,
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Sonderabfall-Kleinmengensammlung (Bauhof\, Schwimmbadstraße\, 9–1
  3 Uhr) Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfa
- llkalender.services/
+ llkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=B
+ ad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2281,13 +2701,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:99540911e1b518e091f8@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271006
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2297,13 +2720,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2f14177f971d9079f89f@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2313,13 +2739,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bf25629d43db0a085c79@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271013
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2329,13 +2758,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:90031ca6f07e99b19403@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271019
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2345,13 +2777,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fcaca09eefc233bc3a58@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271020
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2361,13 +2796,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:01b60da89eb1f8f9b368@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271021
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2377,13 +2815,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cf96707ee70822605733@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2393,13 +2834,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3b96f30664a76474dd80@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2409,13 +2853,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6375dbe4237e8a9c7775@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271109
 DTEND;VALUE=DATE:20271110
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2425,13 +2872,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:00364bc158db2f5ff43d@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271115
 DTEND;VALUE=DATE:20271116
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2441,13 +2891,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d8a1f119bc7a0e8c2786@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271117
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2457,13 +2910,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:92c4fcae78018def0566@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2473,13 +2929,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6278cf44e4c0e4179ea3@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2489,13 +2948,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:750c87ea35a628a66d8d@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2505,13 +2967,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b44fbfe3b76feca0b0f7@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:Müll Kernstadt: ⚫ Restmüll
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2521,13 +2986,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:91821a09ad37add9c9e9@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271213
 DTEND;VALUE=DATE:20271214
 SUMMARY:Müll Kernstadt: 🔵 Papier
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2537,13 +3005,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f13be7a8d15aed555039@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271214
 DTEND;VALUE=DATE:20271215
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2553,13 +3024,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:caabe4e5129ede11cd62@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271215
 DTEND;VALUE=DATE:20271216
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2569,13 +3043,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6f1957f3608fe1a55e43@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271228
 DTEND;VALUE=DATE:20271229
 SUMMARY:Müll Kernstadt: 🟤 Biotonne
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2585,13 +3062,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2cef7c0c038ddb66379b@bdkng.de
-DTSTAMP:20261225T171820Z
+DTSTAMP:20261226T080029Z
 DTSTART;VALUE=DATE:20271229
 DTEND;VALUE=DATE:20271230
 SUMMARY:Müll Kernstadt: 🟡 Gelbe Säcke
 DESCRIPTION:Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitst
  ehen. Quelle: RESO Odenwald – Abfallkalender https://reso-odenwald.abfal
- lkalender.services/
+ lkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Ba
+ d%20K%C3%B6nig&ot=Kernstadt&jahr=2027
+URL:https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfa
+ d=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Kernstadt&jahr=2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
