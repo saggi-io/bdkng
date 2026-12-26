@@ -60,6 +60,10 @@ with sync_playwright() as pw:
                     if name=='muell':
                         assert page.locator('#aboUrl').input_value().endswith('/kalender/muell-fuerstengrund.ics')
                     assert page.locator('#aboApp').get_attribute('href')==page.locator('#aboUrl').input_value().replace('https:', 'webcal:')
+                    if w==1440 and name=='muell':
+                        page.locator('#aboCopy').click()
+                        page.wait_for_function("() => !!document.getElementById('aboStatus').textContent")
+                        assert page.locator('#aboUrl').evaluate('el => el.selectionStart===0 && el.selectionEnd===el.value.length') or 'kopiert' in page.locator('#aboStatus').inner_text()
                     if measure(page,name+'-Abo'): errors.append((w,name+'-Abo'))
                     page.locator('#aboClose').click()
                     assert not page.locator('#kalenderAbo').is_visible()
@@ -83,6 +87,11 @@ with sync_playwright() as pw:
                             ('Rathaus zwischen den Jahren geöffnet?', 'Notdienst'),
                             ('Müllkalender für Bad König Zell 2027','Zell'),
                             ('Wie kann ich den Müllkalender abonnieren?', 'Link'),
+                            ('Wann wird die Biotonne in Zell 2027 geleert?', '12.01.2027'),
+                            ('Gelber Sack Kernstadt Januar 2027', '13.01.2027'),
+                            ('Biotonne Zell am 29.12.2026', 'Biotonne'),
+                            ('Wer spielt beim Budenzauber?', 'Pferdestall'),
+                            ('Welche Jugend spielt am 29.12.?', 'D-Jugend'),
                             ('Wann spielt die HSG Odenwald Handball?', 'Bachgau'),
                             ('Tischtennis Bad König', 'TTC Kimbach'),
                             ('Tennis Bad König', 'Wixhausen'),
@@ -92,6 +101,7 @@ with sync_playwright() as pw:
                             page.locator('#bdkng-search .bs-btn').tap()
                             answer=page.locator('.bs-out').inner_text()
                             ok=expected in answer and ('Silvester' not in q or 'Straßner' not in answer) and ('Buden Zauber' not in q or ('09:05' not in answer and '17:00' not in answer))
+                            if 'Biotonne' in q and '2027' in q: ok=ok and '29.12.2026' not in answer
                             print('SUCHE',w,q,ok,answer[:70] if not ok else '',flush=True)
                             if not ok or measure(page,'Antwort'):errors.append((w,q))
             except Exception as e:

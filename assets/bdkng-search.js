@@ -49,7 +49,26 @@
       return '<p>Für welchen Ortsteil?</p><div class="bs-chips">' + b + '</div>';
     }
     var jahr=(q.match(/\b20\d\d\b/)||[])[0];
-    if(jahr&&m.jahreskalender&&m.jahreskalender[jahr]&&!arten.length)return '<p><a href="/muell.html?jahr='+jahr+'&amp;ot='+encodeURIComponent(ot)+'#abfallkalender">Müllkalender '+jahr+' · '+esc(ot)+'</a></p><a href="'+esc(m.jahreskalender[jahr].replace('ot=Alle','ot='+encodeURIComponent(ot)))+'">RESO-Original öffnen</a>';
+    var exaktesDatum=kalenderDatum(q);
+    if(!jahr&&exaktesDatum)jahr=exaktesDatum.slice(0,4);
+    if(!jahr&&/nächste[nsrm]* jahr|naechste[nsrm]* jahr/i.test(q))jahr=String(+heute().slice(0,4)+1);
+    if(jahr){
+      if(!m.jahreskalender||!m.jahreskalender[jahr])return '<p>Für '+esc(jahr)+' liegt noch kein Müllkalender vor.</p><a href="/muell.html#abfallkalender">Verfügbare Kalender ansehen</a>';
+      var link='<p><a href="/muell.html?jahr='+jahr+'&amp;ot='+encodeURIComponent(ot)+'#abfallkalender">Müllkalender '+jahr+' · '+esc(ot)+'</a></p><a href="'+esc(m.jahreskalender[jahr].replace('ot=Alle','ot='+encodeURIComponent(ot)))+'">RESO-Original öffnen</a>';
+      if(!arten.length&&!exaktesDatum)return link;
+      var werte={}, namen=arten.length?arten:ARTEN;
+      var monat=q.toLowerCase().match(/\b(januar|februar|märz|maerz|april|mai|juni|juli|august|september|oktober|november|dezember)\b/);
+      var nr=monat?String('januar februar märz april mai juni juli august september oktober november dezember'.split(' ').indexOf(monat[1].replace('maerz','märz'))+1).padStart(2,'0'):'';
+      namen.forEach(function(a){(m.ortsteile[ot][a.key]||[]).forEach(function(tag){
+        if(tag.slice(0,4)!==jahr||(exaktesDatum&&tag!==exaktesDatum)||(nr&&tag.slice(5,7)!==nr))return;
+        if(/nächst|naechst/i.test(q)&&tag<heute())return;
+        (werte[tag]||(werte[tag]=[])).push(a.name);
+      })});
+      var daten=Object.keys(werte).sort(), titel='<p><strong>Abfuhr in '+esc(ot)+' · '+esc(exaktesDatum?deDatum(exaktesDatum):jahr)+'</strong></p>';
+      if(!daten.length)return titel+'<p>Für diese Auswahl ist keine Abholung eingetragen.</p>'+link;
+      var zeilen=daten.map(function(tag){return '<li><strong>'+esc(deDatum(tag))+'</strong> · '+esc(werte[tag].join(', '))+'</li>'});
+      return titel+'<ul>'+zeilen.slice(0,4).join('')+'</ul>'+(zeilen.length>4?'<details><summary>Weitere Termine ('+(zeilen.length-4)+')</summary><ul>'+zeilen.slice(4).join('')+'</ul></details>':'')+'<p>'+esc(m.hinweis)+'</p>'+link;
+    }
     var alle = !arten.length; if (alle) arten = ARTEN.slice(0, 4);
     // Alle kommenden Abholungen nach Datum aufsteigend (gleiche Tage zusammengefasst)
     var grenze = plus(heute(), alle ? 28 : 120), tage = {}, leer = [];
