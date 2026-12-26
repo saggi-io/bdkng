@@ -1,0 +1,32 @@
+{
+ "teil": 5,
+ "von": 5,
+ "titel": "Silber, Siege und eine Wahl",
+ "titelbild": "Cortina d'Ampezzo",
+ "folien": [
+  {
+   "bild": "Cortina d'Ampezzo",
+   "gross": "0,04",
+   "text": "Olympia 2026, Abfahrt in Cortina: Silber! Zu Gold fehlen vier Hundertstel."
+  },
+  {
+   "bild": "Cortina d'Ampezzo",
+   "gross": "0,05",
+   "text": "Zwei Tage später Silber in der Team-Kombination mit Kira Weidle-Winkelmann. Diesmal fehlen fünf Hundertstel."
+  },
+  {
+   "bild": "Levi",
+   "gross": "Nr. 6",
+   "text": "14. November 2026: Emma gewinnt in Levi ihren ersten Weltcup-Slalom. Sieg Nummer sechs."
+  },
+  {
+   "bild": "~Sölden",
+   "gross": "Sportlerin|des Jahres",
+   "text": "20. Dezember 2026: Emma ist Deutschlands Sportlerin des Jahres. Und niemand sonst fährt im Weltcup alle vier Disziplinen."
+  }
+ ],
+ "ende": [
+  "Fortsetzung?",
+  "Die fährt Emma gerade selbst."
+ ]
+}

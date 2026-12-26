@@ -185,5 +185,65 @@
    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "pos": "50% 70%"
   }
+ },
+ "Sundsvall": {
+  "tag": {
+   "datei": "sundsvall.jpg",
+   "von": "Sthlm81",
+   "lizenz": "CC BY-SA 4.0",
+   "titel": "Foggy day at Norra Berget in Sundsvall.jpg",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pos": "50% 60%"
+  }
+ },
+ "Engelberg": {
+  "tag": {
+   "datei": "engelberg.jpg",
+   "von": "Natan Flayer",
+   "lizenz": "CC BY-SA 3.0",
+   "titel": "Engelberg-Titlis cableway wallpaper.JPG",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pos": "50% 60%"
+  }
+ },
+ "Åre": {
+  "tag": {
+   "datei": "are.jpg",
+   "von": "Anders Carlsson",
+   "lizenz": "CC BY 2.0",
+   "titel": "Snowy Åreskutan Ski lift.jpg",
+   "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+   "pos": "50% 50%"
+  }
+ },
+ "Kvitfjell": {
+  "tag": {
+   "datei": "kvitfjell.jpg",
+   "von": "Jan-Tore Egge",
+   "lizenz": "CC BY-SA 4.0",
+   "titel": "Kvitfjell skitrekk.jpg",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pos": "40% 60%"
+  }
+ },
+ "Berchtesgaden": {
+  "tag": {
+   "datei": "berchtesgaden.jpg",
+   "von": "Kritzolina",
+   "lizenz": "CC BY-SA 4.0",
+   "titel": "Blick auf den Watzmann von Stanggass aus 02.jpg",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pos": "60% 60%"
+  }
+ },
+ "Yanqing": {
+  "tag": {
+   "datei": "yanqing.jpg",
+   "von": "Kate McLoughlin",
+   "lizenz": "CC BY-SA 3.0",
+   "titel": "Yanqing (Alpine) Venue view over courses edit.jpg",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pos": "30% 60%"
+  }
  }
 }

@@ -1,0 +1,32 @@
+{
+ "teil": 1,
+ "von": 5,
+ "titel": "Alles beginnt in Schweden",
+ "titelbild": "Sundsvall",
+ "folien": [
+  {
+   "bild": "Sundsvall",
+   "gross": "2003",
+   "text": "Am 13. November kommt Emma in Sundsvall zur Welt. Eine Hafenstadt an der Ostküste Schwedens."
+  },
+  {
+   "bild": "Sundsvall",
+   "gross": "Kinder-|garten",
+   "text": "In diesem Alter steht sie im Slalomklub Sundsvall schon auf Skiern."
+  },
+  {
+   "bild": "Engelberg",
+   "gross": "Erste|Klasse",
+   "text": "Umzug nach Engelberg in die Schweiz. Dort fährt sie ihre ersten Wettkämpfe."
+  },
+  {
+   "bild": "Åre",
+   "gross": "15",
+   "text": "Zurück in Schweden geht sie aufs Skigymnasium bei Åre. Und gewinnt den U16-Slalom beim FIS Children Cup, zeitgleich mit Ulrikke Haugen."
+  }
+ ],
+ "ende": [
+  "Fortsetzung folgt!",
+  "Mit 16 wird alles anders."
+ ]
+}

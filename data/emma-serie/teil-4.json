@@ -1,0 +1,32 @@
+{
+ "teil": 4,
+ "von": 5,
+ "titel": "Drei Hundertstel",
+ "titelbild": "Kvitfjell",
+ "folien": [
+  {
+   "bild": "Kvitfjell",
+   "gross": "0,03",
+   "text": "1. März 2025, Abfahrt in Kvitfjell: Emmas erster Weltcupsieg. Drei Hundertstel vor Lauren Macuga."
+  },
+  {
+   "bild": "~Soldeu",
+   "gross": "0,06",
+   "text": "Zwölf Tage später gewinnt sie den Super-G in La Thuile. Sechs Hundertstel vor Sofia Goggia."
+  },
+  {
+   "bild": "St. Moritz",
+   "gross": "Vonn|geschlagen",
+   "text": "Dezember 2025: Emma gewinnt die Abfahrt in St. Moritz vor Lindsey Vonn, der Siegerin vom Vortag."
+  },
+  {
+   "bild": "Soldeu",
+   "gross": "0,88",
+   "text": "Februar 2026, Super-G in Soldeu. Diesmal wird es deutlich: 88 Hundertstel Vorsprung!"
+  }
+ ],
+ "ende": [
+  "Fortsetzung folgt!",
+  "Olympia und ganz viel Silber."
+ ]
+}

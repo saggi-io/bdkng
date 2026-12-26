@@ -1,0 +1,32 @@
+{
+ "teil": 3,
+ "von": 5,
+ "titel": "Startnummer 60",
+ "titelbild": "Levi",
+ "folien": [
+  {
+   "bild": "~Gurgl",
+   "gross": "18",
+   "text": "An ihrem 18. Geburtstag gibt sie in Lech ihr Weltcup-Debüt. Platz 19!"
+  },
+  {
+   "bild": "Levi",
+   "gross": "60",
+   "text": "Kurz darauf startet sie in Levi mit Nummer 60. Klingt hoffnungslos? Emma wird 14.!"
+  },
+  {
+   "bild": "Yanqing",
+   "gross": "Silber",
+   "text": "Olympia 2022 in Peking: Silber mit der Mannschaft, mit gerade mal 18 Jahren."
+  },
+  {
+   "bild": "~Lenzerheide",
+   "gross": "3 x|Silber",
+   "text": "Kurz danach: drei Silbermedaillen bei der Junioren-WM in Panorama, Kanada."
+  }
+ ],
+ "ende": [
+  "Fortsetzung folgt!",
+  "Jetzt zählt jede Hundertstel."
+ ]
+}

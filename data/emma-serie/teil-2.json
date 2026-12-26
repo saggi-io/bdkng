@@ -1,0 +1,32 @@
+{
+ "teil": 2,
+ "von": 5,
+ "titel": "Neustart mit 16",
+ "titelbild": "Berchtesgaden",
+ "folien": [
+  {
+   "bild": "Berchtesgaden",
+   "gross": "Alles|neu",
+   "text": "2020 wechselt Emma ans Skiinternat Berchtesgaden. Neues Land, neue Schule, neues Team."
+  },
+  {
+   "bild": "Berchtesgaden",
+   "gross": "Für|Deutschland",
+   "text": "Seit der Saison 2020/21 startet sie für Deutschland."
+  },
+  {
+   "bild": "Cortina d'Ampezzo",
+   "gross": "WM ohne|Weltcup",
+   "text": "Februar 2021: Sie wird für die WM nachnominiert. Dabei hat sie noch kein einziges Weltcuprennen bestritten!"
+  },
+  {
+   "bild": "Cortina d'Ampezzo",
+   "gross": "0 von 4",
+   "text": "Im Teamwettbewerb verliert sie alle vier Duelle. Und fährt trotzdem mit WM-Bronze nach Hause. Teamwork!"
+  }
+ ],
+ "ende": [
+  "Fortsetzung folgt!",
+  "Startnummer 60 legt los."
+ ]
+}
