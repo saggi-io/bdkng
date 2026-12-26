@@ -82,3 +82,5 @@ button.knopf{border:0;font-family:inherit;cursor:pointer}.knopf[hidden]{display:
 #bericht .news{margin-top:.8rem}.weg{color:#C81E33;font-weight:600}
 .tab{border-collapse:collapse;width:100%;max-width:38rem;margin:1.5rem 0 .8rem;font-size:1.12rem}.tab td{padding:.7rem .8rem;border-top:2px solid rgba(7,18,49,.14)}.tab td:first-child{width:3.4rem;font-weight:600}.tab td:last-child{text-align:right;color:var(--grau)}.tab .emma td{background:var(--gelb,#FFE500);color:var(--nacht);font-weight:600}
 #letztes{margin-bottom:3rem}
+
+#hlb{margin-bottom:3rem}.news p{margin:.2rem 0}
