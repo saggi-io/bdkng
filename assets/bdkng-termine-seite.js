@@ -29,10 +29,17 @@
     kal.forEach(function (t) {
       var fl = t.quelle === 'freilicht' || /Freilichtb(ü|ue)hne/i.test(t.ort || '');
       var m = (t.info || '').match(/https:\/\/\S+/);
-      A.push({ datum: t.datum, bis: t.bis || '', uhrzeit: t.uhrzeit || '', titel: t.titel, ort: t.ort || '', art: fl ? 'freilicht' : (/Gottesdienst|Messe|Andacht|Kirche/i.test(t.titel) ? 'kirche' : 'veranstaltung'), link: t.link || (m ? m[0] : (fl ? '#freilicht' : STADT)), quelle: fl ? 'Freilichtbühne' : 'Stadt Bad König', hinweis: t.hinweis || '', reservierung: t.reservierung || '' });
+      A.push({ datum: t.datum, bis: t.bis || '', uhrzeit: t.uhrzeit || '', titel: t.titel, ort: t.ort || '', art: t.art==='sport' ? 'sport' : fl ? 'freilicht' : (/Gottesdienst|Messe|Andacht|Kirche/i.test(t.titel) ? 'kirche' : 'veranstaltung'), link: t.link || (m ? m[0] : (fl ? '#freilicht' : STADT)), quelle: fl ? 'Freilichtbühne' : 'Stadt Bad König', hinweis: t.hinweis || '', reservierung: t.reservierung || '' });
     });
     ki.forEach(function (t) { A.push({ datum: t.datum, uhrzeit: t.uhrzeit || '', titel: t.titel + (t.gemeinde === 'ev' ? ' (ev.)' : t.gemeinde === 'kath' ? ' (kath.)' : ''), ort: t.ort || '', info: t.info || '', art: 'kirche', link: (r[1] && r[1].url) || '', quelle: 'Stadtnachrichten' }); });
-    ((r[3] && r[3].termine) || []).forEach(function (t) { A.push({ datum: t.datum, bis: t.bis || '', uhrzeit: t.uhrzeit || '', titel: t.titel, ort: t.ort || '', info: t.info || '', hinweis: t.hinweis || '', art: 'veranstaltung', link: t.link || '/termine.html', quelle: t.quelle || 'BDKNG' }); });
+    ((r[3] && r[3].termine) || []).forEach(function (t) { A.push({ datum: t.datum, bis: t.bis || '', uhrzeit: t.uhrzeit || '', titel: t.titel, ort: t.ort || '', info: t.info || '', hinweis: t.hinweis || '', art: t.art==='sport' ? 'sport' : 'veranstaltung', link: t.link || '/termine.html', quelle: t.quelle || 'BDKNG' }); });
+    var sport=r[2]||{};
+    [['handball','Handball','sp-handball',/Odenwald/],['tischtennis','Tischtennis','sp-tt',/Bad König|Kimbach|Fürstengrund/],['tennis','Tennis','sp-tennis',/Bad König/]].forEach(function(cfg){
+      (sport[cfg[0]]||[]).forEach(function(s){
+        if(!cfg[3].test(s.home)||s.erg)return;
+        A.push({datum:s.date,uhrzeit:s.time,titel:cfg[1]+' · '+s.home+' – '+s.away,ort:s.ort||'',art:'sport',link:'/sport.html#'+cfg[2],quelle:cfg[0]==='tischtennis'?'click-TT':'nuLiga',hinweis:s.liga||''});
+      });
+    });
     sp.forEach(function (s) { if (s.competition) { A.push({ datum: s.date, uhrzeit: s.time, titel: s.home + ' – ' + s.away, hinweis: s.competition + (s.provisional ? ' · vorläufig' : ''), art: 'sport', link: s.url, quelle: s.source }); return; } if (!/Bad K(ö|oe)nig|Kinzigtal/i.test(s.home)) return; A.push({ datum: s.date, uhrzeit: s.time || '', titel: s.home + ' – ' + s.away, ort: /Kinzigtal/i.test(s.home) ? 'Sportplatz Kinzigtal' : 'Sportplatz Bad König/Zell', art: 'sport', link: '/sport.html', quelle: 'FuPa' }); });
     [heute.getFullYear(), heute.getFullYear() + 1].forEach(function (j) { feiertage(j).forEach(function (f) { A.push(f); }); });
     // Gedenk-Tag aus dem Kirchenkalender doppelt? Dann Feiertag-Zeile behalten, Gottesdienste trotzdem zeigen
@@ -86,13 +93,15 @@
     // 3) Kalender: laufender Monat und drei Folgemonate, Spalten je Monat
     var kal = document.getElementById('kalender') || document.createElement('section');
     kal.id = 'kalender'; kal.className = 'subpanel tk-kal';
-    var spalten = [0, 1, 2, 3].map(function (i) {
+    function monat(i) {
       var m0 = new Date(heute.getFullYear(), heute.getMonth() + i, 1), key = m0.getFullYear() + '-' + p2(m0.getMonth() + 1);
       var L = A.filter(function (t) { return t.datum.slice(0, 7) === key || ((t.bis || '').slice(0, 7) === key && t.datum.slice(0, 7) < key); });
       return '<div class="tk-monat"><h3>' + MON[m0.getMonth()] + ' ' + m0.getFullYear() + '</h3>' + (L.length ? '<ul class="tk-liste">' + L.map(function (t) { return zeile(t, true); }).join('') + '</ul>' : '<p class="form-note">Noch keine Termine bekannt.</p>') + '</div>';
-    }).join('');
+    }
+    var spalten=[0,1,2,3].map(monat).join('');
+    var folge=[4,5,6,7,8,9,10,11,12].map(monat).join('');
     var filter = [['alle', 'Alle'], ['veranstaltung', '🎉 Veranstaltungen'], ['kirche', '⛪ Kirche & Gedenken'], ['sport', '⚽ Heimspiele & Turniere'], ['freilicht', '🎭 Freilichtbühne'], ['feiertag', '🗓️ Feiertage']].map(function (f, i) { return '<button type="button" class="tk-f' + (i ? '' : ' an') + '" data-f="' + f[0] + '">' + f[1] + '</button>'; }).join('');
-    kal.innerHTML = '<h2>📆 Kalender – laufender Monat und drei Folgemonate</h2><p class="form-note">Alle Termine, die wir kennen: Stadtkalender, Freilichtbühne, Gottesdienste und Gedenkfeiern aus den Stadtnachrichten, Heimspiele, Turniere und Feiertage. Ein Klick auf den Titel führt zur Quelle.</p><div class="tk-filter">' + filter + '</div><div class="tk-spalten">' + spalten + '</div>' +
+    kal.innerHTML = '<h2>📆 Kalender – laufender Monat und drei Folgemonate</h2><p class="form-note">Alle Termine, die wir kennen: Stadtkalender, Freilichtbühne, Gottesdienste und Gedenkfeiern aus den Stadtnachrichten, Heimspiele, Turniere und Feiertage. Ein Klick auf den Titel führt zur Quelle.</p><div class="tk-filter">' + filter + '</div><div class="tk-spalten">' + spalten + '</div><details><summary style="cursor:pointer;padding:1em 0">Weitere Monate bis '+MON[heute.getMonth()]+' '+(heute.getFullYear()+1)+'</summary><div class="tk-spalten">'+folge+'</div></details>' +
       '<div class="tk-knoepfe"><a class="btn" href="https://meinort.de/bad-koenig/neues/" target="_blank" rel="noopener">📰 Stadtnachrichten (meinOrt) ↗</a><a class="btn" href="' + STADT + '" target="_blank" rel="noopener">📅 Veranstaltungskalender der Stadt ↗</a><a class="btn" href="webcal://bdkng.de/kalender/termine.ics">📥 Kalender abonnieren</a></div>' +
       '<p class="form-note">Kalender abonnieren klappt direkt auf iPhone, iPad und Mac. Android/Google Kalender: <a href="/kalender/termine.ics" download>diesen Link</a> kopieren und im Google Kalender am PC unter „Weitere Kalender → Per URL“ einfügen. Alle Angaben ohne Gewähr – Absagen und Änderungen bitte beim Veranstalter prüfen.</p>';
     dw.insertAdjacentElement('afterend', kal);

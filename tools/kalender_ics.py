@@ -2,7 +2,7 @@
 
 Erzeugt:
   kalender/termine.ics          – Veranstaltungskalender der Stadt Bad König (data/termine-kalender.json)
-  kalender/sport.ics            – Fußball SG Bad König/Zell + Handball (data/sport-termine.json)
+  kalender/sport.ics            – Fußball, Handball, Tischtennis, Tennis (data/sport-termine.json)
   kalender/muell-<ortsteil>.ics – Abfuhrtermine je Ortsteil mit Erinnerung am Vorabend (data/muell.json)
 """
 from pathlib import Path
@@ -90,7 +90,9 @@ try:
 except Exception:
     eig = []
 for t in k.get('termine', []) + eig:
-    if t.get('bis') or not t.get('uhrzeit'):
+    if 'Ende offen' in t.get('hinweis',''):
+        zeit = zeitlich(t['datum'], t['uhrzeit'])[:1]
+    elif t.get('bis') or not t.get('uhrzeit'):
         zeit = ganztags(t['datum'], t.get('bis') or None)
     else:
         zeit = zeitlich(t['datum'], t['uhrzeit'])
@@ -146,11 +148,31 @@ for x in s.get('spiele', []):
 for x in s.get('handball', []):
     if x.get('date', '') < heute or not x.get('time'):
         continue
-    ev.append({'uid': uid('hb', x['date'], x['home'], x['away']), 'zeilen': zeitlich(x['date'], x['time']) + [
-        'SUMMARY:' + esc('🤾 ' + x['home'] + ' – ' + x['away']),
+    ev.append({'uid': uid('hb', x['date'], x['home'], x['away'], x.get('team',''), x.get('liga','')), 'zeilen': zeitlich(x['date'], x['time']) + [
+        *(['LOCATION:' + esc(x['ort'])] if x.get('ort') else []),
+        'SUMMARY:' + esc('🤾 ' + x.get('team','') + ' · ' + x['home'] + ' – ' + x['away']),
         'DESCRIPTION:' + esc('Handball (' + str(x.get('team', '')) + '). Quelle: nuLiga – Änderungen möglich.'),
         'URL:https://bdkng.de/sport.html']})
-if schreiben('sport.ics', kalender('BDKNG Sport Bad König', 'Spiele der SG Bad König/Zell (Fußball) und der HSG Odenwald (Handball). Privates Angebot von bdkng.de, ohne Gewähr.', ev)):
+for art, label, prefix in [('tischtennis','🏓 Tischtennis','sp-tt'), ('tennis','🎾 Tennis','sp-tennis')]:
+    for x in s.get(art, []):
+        if x.get('date','') < heute or not x.get('time') or x.get('erg'):
+            continue
+        z = zeitlich(x['date'], x['time'])[:1]
+        z += ['SUMMARY:' + esc(label + ' · ' + x['home'] + ' – ' + x['away']),
+              'DESCRIPTION:' + esc(x.get('liga','') + ' · ' + ('HTV' if art=='tennis' else 'click-TT')),
+              'URL:https://bdkng.de/sport.html#' + prefix]
+        if x.get('ort'):
+            z.append('LOCATION:' + esc(x['ort']))
+        ev.append({'uid':uid(art,x['date'],x['home'],x['away']), 'zeilen':z})
+for t in k.get('termine', []) + eig:
+    if t.get('art')!='sport' or t['datum']<heute or not t.get('uhrzeit'):
+        continue
+    z = zeitlich(t['datum'],t['uhrzeit'])[:1]
+    if t.get('ende'):
+        z += ['DTEND;TZID=Europe/Berlin:' + dt_lokal(t['datum'], t['ende'])]
+    z += ['SUMMARY:' + esc(t['titel']), 'LOCATION:' + esc(t['ort']), 'URL:' + t['link']]
+    ev.append({'uid':uid('termin', t['datum'], t['uhrzeit'], t['titel']), 'zeilen':z})
+if schreiben('sport.ics', kalender('BDKNG Sport Bad König', 'Fußball, Handball, Tischtennis und Tennis aus Bad König. Privates Angebot von bdkng.de, ohne Gewähr.', ev)):
     geaendert.append('sport.ics')
 
 # --- Müll je Ortsteil ---

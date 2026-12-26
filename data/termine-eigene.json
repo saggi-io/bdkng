@@ -5,13 +5,16 @@
   {
    "datum": "2026-12-27",
    "bis": "",
-   "uhrzeit": "17:00",
+   "uhrzeit": "17:30",
    "titel": "Kinnicher Budenzauber 2026 – Fußballturnier (Eintritt frei)",
    "ort": "Ballsporthalle Bad König",
    "veranstalter": "TSG Bad König – Fußball",
    "info": "Fünf traditionelle Teams, Auslosung der Mannschaften am Turnierabend. Zuschauer willkommen.",
    "quelle": "TSG Bad König – Fußball (Facebook)",
-   "link": "https://bdkng.de/sport.html#hand-2026-12-22-690274492"
+   "link": "https://bdkng.de/sport.html#hand-2026-12-22-690274492",
+   "art": "sport",
+   "ende": "",
+   "hinweis": "Eintritt frei · Ende offen"
   },
   {
    "datum": "2026-12-28",
@@ -19,7 +22,8 @@
    "uhrzeit": "11:00",
    "titel": "Hüttenzauber (Mittagstisch ab 11:00, DJ ab 18:00 Uhr)",
    "ort": "Sportlerheim des SV 1920 Heubach, Heubach",
-   "quelle": "Facebook-Story mit Plakat zum Hüttenzauber (Facebook)"
+   "quelle": "Facebook-Story mit Plakat zum Hüttenzauber (Facebook)",
+   "link": "https://bdkng.de/termine.html#hk-2026-12-22-923690636"
   },
   {
    "datum": "2026-12-29",

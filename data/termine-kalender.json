@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-15T05:30",
+ "stand": "2026-12-26T16:48",
  "von": "2026-12-15",
- "bis": "2027-04-14",
+ "bis": "2027-12-31",
  "quelle": "Stadt Bad König, Veranstaltungskalender; Freilichtbühne Bad König (freilichtbuehne-bad-koenig.de)",
  "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/",
  "termine": [
@@ -97,12 +97,17 @@
   },
   {
    "datum": "2026-12-27",
-   "bis": "2026-12-29",
-   "uhrzeit": "",
-   "titel": "Silvesterturnier der TSG Bad König, Abt. Fußball / Förderverein",
+   "bis": "",
+   "uhrzeit": "09:30",
+   "titel": "TSG-Silvesterturnier der G-Jugend",
    "ort": "Sportzentrum Bad König, Schwimmbadstraße 38",
    "veranstalter": "TSG Bad König, Abt. Fußball / Förderverein",
-   "info": "65 Mannschaften7 Turniere3 TurniertageFür das leibliche Wohl wird gesorgt sein. TurnierplanDatum Turnier / Altersklasse gemeldete Mannschaften Turnierbeginn Turnierende Sonntag, 27.12.2026G-Jugend10 9:30 Uhr 12:10 Uhr E-Jugend 10 13:00 Uhr 16:25 Uhr Senioren6 17:30 Uhr Open End Montag, 28.12.2026C-J"
+   "info": "Jugendfußball in der Halle. Für Verpflegung ist gesorgt.",
+   "ende": "12:10",
+   "hinweis": "Bis 12:10 Uhr",
+   "art": "sport",
+   "link": "https://bdkng.de/sport.html#tsg-silvesterturnier-2026",
+   "jugend": "G"
   },
   {
    "datum": "2026-12-27",
@@ -114,13 +119,107 @@
    "info": "Frau Traudel Uhrig führt Sie gerne durch die Ausstellung"
   },
   {
+   "datum": "2026-12-27",
+   "bis": "",
+   "uhrzeit": "13:00",
+   "titel": "TSG-Silvesterturnier der E-Jugend",
+   "ort": "Sportzentrum Bad König, Schwimmbadstraße 38",
+   "veranstalter": "TSG Bad König, Abt. Fußball / Förderverein",
+   "info": "Jugendfußball in der Halle. Für Verpflegung ist gesorgt.",
+   "ende": "16:25",
+   "hinweis": "Bis 16:25 Uhr",
+   "art": "sport",
+   "link": "https://bdkng.de/sport.html#tsg-silvesterturnier-2026",
+   "jugend": "E"
+  },
+  {
+   "datum": "2026-12-28",
+   "bis": "",
+   "uhrzeit": "09:30",
+   "titel": "TSG-Silvesterturnier der C-Jugend",
+   "ort": "Sportzentrum Bad König, Schwimmbadstraße 38",
+   "veranstalter": "TSG Bad König, Abt. Fußball / Förderverein",
+   "info": "Jugendfußball in der Halle. Für Verpflegung ist gesorgt.",
+   "ende": "12:34",
+   "hinweis": "Bis 12:34 Uhr",
+   "art": "sport",
+   "link": "https://bdkng.de/sport.html#tsg-silvesterturnier-2026",
+   "jugend": "C"
+  },
+  {
+   "datum": "2026-12-28",
+   "bis": "",
+   "uhrzeit": "13:30",
+   "titel": "TSG-Silvesterturnier der B-Jugend",
+   "ort": "Sportzentrum Bad König, Schwimmbadstraße 38",
+   "veranstalter": "TSG Bad König, Abt. Fußball / Förderverein",
+   "info": "Jugendfußball in der Halle. Für Verpflegung ist gesorgt.",
+   "ende": "17:10",
+   "hinweis": "Bis 17:10 Uhr",
+   "art": "sport",
+   "link": "https://bdkng.de/sport.html#tsg-silvesterturnier-2026",
+   "jugend": "B"
+  },
+  {
    "datum": "2026-12-28",
    "bis": "",
    "uhrzeit": "14:30",
-   "titel": "Hüttenzauber",
+   "titel": "Hüttenzauber der TSG-Handballer",
    "ort": "Piazza vor der Wandelhalle",
    "veranstalter": "TSG Bad König, Abt. Handball",
-   "info": ""
+   "info": "",
+   "link": "https://bdkng.de/termine.html#tsg-handball-huettenzauber-2026",
+   "ende": "15:30"
+  },
+  {
+   "datum": "2026-12-29",
+   "bis": "",
+   "uhrzeit": "09:30",
+   "titel": "TSG-Silvesterturnier der F-Jugend",
+   "ort": "Sportzentrum Bad König, Schwimmbadstraße 38",
+   "veranstalter": "TSG Bad König, Abt. Fußball / Förderverein",
+   "info": "Jugendfußball in der Halle. Für Verpflegung ist gesorgt.",
+   "ende": "12:47",
+   "hinweis": "Bis 12:47 Uhr",
+   "art": "sport",
+   "link": "https://bdkng.de/sport.html#tsg-silvesterturnier-2026",
+   "jugend": "F"
+  },
+  {
+   "datum": "2026-12-29",
+   "bis": "",
+   "uhrzeit": "14:00",
+   "titel": "TSG-Silvesterturnier der D-Jugend",
+   "ort": "Sportzentrum Bad König, Schwimmbadstraße 38",
+   "veranstalter": "TSG Bad König, Abt. Fußball / Förderverein",
+   "info": "Jugendfußball in der Halle. Für Verpflegung ist gesorgt.",
+   "ende": "17:40",
+   "hinweis": "Bis 17:40 Uhr",
+   "art": "sport",
+   "link": "https://bdkng.de/sport.html#tsg-silvesterturnier-2026",
+   "jugend": "D"
+  },
+  {
+   "datum": "2027-01-09",
+   "bis": "",
+   "uhrzeit": "09:00",
+   "ende": "13:00",
+   "titel": "Weihnachtsbaum-Sammelaktion der Mini- und Jugendfeuerwehr Zell",
+   "ort": "Zell",
+   "veranstalter": "",
+   "info": "Bäume gut sichtbar und ohne Schmuck bereitstellen.",
+   "hinweis": "Bäume gut sichtbar und ohne Schmuck bereitstellen."
+  },
+  {
+   "datum": "2027-01-09",
+   "bis": "",
+   "uhrzeit": "11:00",
+   "ende": "15:00",
+   "titel": "Weihnachtsbaum-Sammelaktion der Jugendfeuerwehr Fürstengrund",
+   "ort": "Fürstengrund",
+   "veranstalter": "Jugendfeuerwehr Fürstengrund",
+   "info": "Bäume gut sichtbar und ohne Schmuck bereitstellen.",
+   "hinweis": "Bäume gut sichtbar und ohne Schmuck bereitstellen."
   },
   {
    "datum": "2027-01-10",
@@ -129,7 +228,8 @@
    "titel": "Neujahrsempfang des OGV Bad König",
    "ort": "In der Kulturgarage Bad König",
    "veranstalter": "",
-   "info": "weitere Informationen folgen"
+   "info": "weitere Informationen folgen",
+   "ende": "15:00"
   },
   {
    "datum": "2027-01-14",
@@ -138,7 +238,19 @@
    "titel": "Außerordentliche Mitgliederversammlung der TSG Bad König 1863 e.V.",
    "ort": "Sportzentrum Bad König, Schwimmbadstraße 38",
    "veranstalter": "",
-   "info": ""
+   "info": "",
+   "ende": "20:30"
+  },
+  {
+   "datum": "2027-01-16",
+   "bis": "",
+   "uhrzeit": "19:11",
+   "ende": "23:00",
+   "titel": "Bunter Faschingsabend mit Tanz",
+   "ort": "Dorfgemeinschaftshaus Fürstengrund",
+   "veranstalter": "RV-TTC Fürstengrund",
+   "info": "Einlass 19:11 Uhr, Beginn 20:11 Uhr. Karten nur an der Abendkasse.",
+   "hinweis": "Einlass 19:11 Uhr, Beginn 20:11 Uhr. Karten nur an der Abendkasse."
   },
   {
    "datum": "2027-01-23",
@@ -147,7 +259,8 @@
    "titel": "Susanne Hasenstab und Emil Emaille präsentieren: \"Ochsenmaulsalat\" - Kabarettistische Lesung",
    "ort": "Rentmeisterei, Schlossplatz 2",
    "veranstalter": "Literaturhandlung Paperback",
-   "info": "In ihrem neuen Programm „Ochsenmaulsalat“ präsentiert die Aschaffenburger Autorin, Kolumnistin und Bühnenkünstlerin Susanne Hasenstab wieder einmal die haarsträubende Komik, die unserem alltäglichen Gebabbel innewohnt. Zusammen mit ihrem langjährigen Bühnenpartner Emil Emaille erkundet sie kommunika"
+   "info": "In ihrem neuen Programm „Ochsenmaulsalat“ präsentiert die Aschaffenburger Autorin, Kolumnistin und Bühnenkünstlerin Susanne Hasenstab wieder einmal die haarsträubende Komik, die unserem alltäglichen Gebabbel innewohnt. Zusammen mit ihrem langjährigen Bühnenpartner Emil Emaille erkundet sie kommunika",
+   "ende": "21:30"
   },
   {
    "datum": "2027-01-24",
@@ -156,7 +269,8 @@
    "titel": "Neujahrsempfang der Stadt Bad König",
    "ort": "Wandelhalle, Elisabethenstraße 7",
    "veranstalter": "",
-   "info": "nähere Infos folgen!"
+   "info": "nähere Infos folgen!",
+   "ende": "17:00"
   },
   {
    "datum": "2027-01-26",
@@ -165,7 +279,8 @@
    "titel": "Vortrag: \"Landnutzung in Zeiten des Klimawandels\"",
    "ort": "Großer Saal der Rentmeisterei, Schlossplatz",
    "veranstalter": "Naturfreunde Bad König",
-   "info": "Dr. Felix Prinz zu Löwenstein vom Hofgut - Habitzheim Eine Veranstaltung der Naturfreunde Bad König Eintritt ist frei!"
+   "info": "Dr. Felix Prinz zu Löwenstein vom Hofgut - Habitzheim Eine Veranstaltung der Naturfreunde Bad König Eintritt ist frei!",
+   "ende": "21:00"
   },
   {
    "datum": "2027-01-30",
@@ -206,7 +321,8 @@
    "titel": "Mark Zak präsentiert die Stand-Up-Show: \"Back to UDSSR - Warum ich nicht in den Krieg zog.\"",
    "ort": "Rentmeisterei, Schlossplatz 2",
    "veranstalter": "Literaturhandlung Paperback",
-   "info": "Mark Zak kommt wieder nach Bad König. Der Schauspieler, Hörbuchsprecher und Autor Mark Zak ist bei den AUTOREN IN DER RENTMEISTEREI in Bad König kein Unbekannter. Schon zweimal war der Darsteller, der schon mit Steven Spielberg, John Malkovich, Angelina Jolie und Johny Depp gedreht hat, in Deutschla"
+   "info": "Mark Zak kommt wieder nach Bad König. Der Schauspieler, Hörbuchsprecher und Autor Mark Zak ist bei den AUTOREN IN DER RENTMEISTEREI in Bad König kein Unbekannter. Schon zweimal war der Darsteller, der schon mit Steven Spielberg, John Malkovich, Angelina Jolie und Johny Depp gedreht hat, in Deutschla",
+   "ende": "21:00"
   },
   {
    "datum": "2027-03-12",
@@ -224,7 +340,8 @@
    "titel": "Peter Brandt liest aus: \"Sich ändern, um sich treu zu bleiben. Erinnerungen und Begegnungen.\"",
    "ort": "Rentmeisterei, Schlossplatz 2",
    "veranstalter": "Literaturhandlung Paperback",
-   "info": "Wenn sich die politische Geschichte der Bundesrepublik seit den 1960er-Jahren in einer Biografie wiederfindet, dann in der des Intellektuellen, Historikers und bekennenden Sozialisten Peter Brandt – des 1948 geborenen ältesten Sohns von Willy Brandt. Früh ging er eigene Wege, war Teil der Protestbew"
+   "info": "Wenn sich die politische Geschichte der Bundesrepublik seit den 1960er-Jahren in einer Biografie wiederfindet, dann in der des Intellektuellen, Historikers und bekennenden Sozialisten Peter Brandt – des 1948 geborenen ältesten Sohns von Willy Brandt. Früh ging er eigene Wege, war Teil der Protestbew",
+   "ende": "21:00"
   },
   {
    "datum": "2027-04-03",
@@ -233,7 +350,30 @@
    "titel": "Gunnar Leue: \"Der Doppelagent\". Wie Peter Schimmelpfennig die Puhdys in den Westen und James Brown nach Ostberlin brachte.",
    "ort": "Rentmeisterei, Schlossplatz 2",
    "veranstalter": "Literaturhandlung Paperback",
-   "info": "Wie schafften es DDR-Bands wie die Puhdys, City oder Karat, in der damaligen BRD live aufzutreten und hunderttausende Platten zu verkaufen? Hinter diesen Erfolgen steht vor allem ein Mann: Peter Schimmelpfennig. Der leidenschaftliche Musikfan, Manager und Verleger, der den Ostrock in den Westen brac"
+   "info": "Wie schafften es DDR-Bands wie die Puhdys, City oder Karat, in der damaligen BRD live aufzutreten und hunderttausende Platten zu verkaufen? Hinter diesen Erfolgen steht vor allem ein Mann: Peter Schimmelpfennig. Der leidenschaftliche Musikfan, Manager und Verleger, der den Ostrock in den Westen brac",
+   "ende": "21:00"
+  },
+  {
+   "datum": "2027-04-23",
+   "bis": "",
+   "uhrzeit": "19:30",
+   "ende": "21:00",
+   "titel": "WELTTAG DES BUCHES. Michael Quast präsentiert Maximilian Leopold Langenschwarz.",
+   "ort": "Rentmeisterei",
+   "veranstalter": "Literaturhandlung Paperback",
+   "info": "",
+   "hinweis": ""
+  },
+  {
+   "datum": "2027-05-22",
+   "bis": "",
+   "uhrzeit": "19:30",
+   "ende": "21:00",
+   "titel": "Martin Buchholz: \"Röslein, Röslein, Röslein - tot. Bruns und Schultz, der erste Fall.\"",
+   "ort": "Rentmeisterei",
+   "veranstalter": "Literaturhandlung Paperback",
+   "info": "",
+   "hinweis": ""
   },
   {
    "datum": "2027-06-11",
@@ -266,6 +406,28 @@
    "quelle": "freilicht"
   },
   {
+   "datum": "2027-08-07",
+   "bis": "",
+   "uhrzeit": "15:00",
+   "ende": "22:00",
+   "titel": "Grillfest der TSG Bad König",
+   "ort": "",
+   "veranstalter": "TSG Bad König 1863 e.V.",
+   "info": "Weitere Infos folgen im Frühjahr.",
+   "hinweis": "Weitere Infos folgen im Frühjahr."
+  },
+  {
+   "datum": "2027-08-14",
+   "bis": "",
+   "uhrzeit": "16:00",
+   "ende": "23:00",
+   "titel": "Wäldchesfest Ober-Kinzig",
+   "ort": "Ober-Kinzig",
+   "veranstalter": "Dorfverschönerungsverein Ober-Kinzig/Gumpersberg",
+   "info": "",
+   "hinweis": ""
+  },
+  {
    "datum": "2027-08-28",
    "bis": "",
    "uhrzeit": "20:00",
@@ -284,6 +446,39 @@
    "veranstalter": "Förderkreis Freilichtbühne Bad König e.V.",
    "info": "Einlass 19:00 Uhr. Tickets und Infos: https://freilichtbuehne-bad-koenig.de/2026/10/06/anders/",
    "quelle": "freilicht"
+  },
+  {
+   "datum": "2027-09-04",
+   "bis": "",
+   "uhrzeit": "19:30",
+   "ende": "21:00",
+   "titel": "Peter Kunz präsentiert: \"GUDE, IHR LABBE!\" - Humor ist Chefsache - Ein Leben zwischen Bühne und Büro",
+   "ort": "Rentmeisterei",
+   "veranstalter": "Literaturhandlung Paperback",
+   "info": "",
+   "hinweis": ""
+  },
+  {
+   "datum": "2027-10-09",
+   "bis": "",
+   "uhrzeit": "19:30",
+   "ende": "21:00",
+   "titel": "15. Spaziergang über die Buchmesse mit Rainer Moritz",
+   "ort": "Rentmeisterei",
+   "veranstalter": "Literaturhandlung Paperback",
+   "info": "",
+   "hinweis": ""
+  },
+  {
+   "datum": "2027-11-06",
+   "bis": "",
+   "uhrzeit": "19:30",
+   "ende": "21:00",
+   "titel": "Andreas Ross und Harald Pons präsentieren die musikalische Leseshow: \"Verrückte Welten\". Benefizveranstaltung für ECHOhilft!",
+   "ort": "Rentmeisterei",
+   "veranstalter": "Literaturhandlung Paperback",
+   "info": "",
+   "hinweis": ""
   }
  ],
  "redaktionell_geprueft": "2026-12-26"

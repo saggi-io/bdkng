@@ -1,5 +1,106 @@
 [
   {
+    "id": "tsg-silvesterturnier-2026",
+    "checked": "2026-12-26",
+    "zeit": "16:49",
+    "valid_until": "2026-12-29",
+    "categories": [
+      "sport"
+    ],
+    "title": "Sechs Jugendturniere in drei Tagen – das TSG-Silvesterturnier in Bad König",
+    "paragraphs": [
+      "Vom 27. bis 29. Dezember rollt der Ball in der Halle am Sportzentrum Bad König, Schwimmbadstraße 38. Kommt vorbei und feuert die Mannschaften an! Für Essen und Getränke ist gesorgt.",
+      "Sonntag, 27. Dezember • G-Jugend 9:30–12:10 Uhr und E-Jugend 13–16:25 Uhr. Um 17:30 Uhr beginnt der Kinnicher Budenzauber.",
+      "Montag, 28. Dezember • C-Jugend 9:30–12:34 Uhr und B-Jugend 13:30–17:10 Uhr.",
+      "Dienstag, 29. Dezember • F-Jugend 9:30–12:47 Uhr und D-Jugend 14–17:40 Uhr."
+    ],
+    "source": "TSG Bad König · Turnierplan bei der Stadt Bad König",
+    "url": "https://www.badkoenig.de/kalender/veranstaltungskalender/2026/2026-12-27-silvesterturnier-der-tsg-bad-koenig-abt.-fussball-foerderverein/",
+    "kompakt_skip": true,
+    "image": "https://bdkng.de/assets/social/tsg-silvesterturnier-2026.webp",
+    "weitere": [
+      {
+        "source": "Die fünf Teams beim Budenzauber",
+        "url": "https://bdkng.de/sport.html#hand-2026-12-22-690274492"
+      }
+    ]
+  },
+  {
+    "id": "tsg-handball-huettenzauber-2026",
+    "checked": "2026-12-26",
+    "zeit": "16:47",
+    "valid_until": "2026-12-28",
+    "categories": [
+      "termine"
+    ],
+    "title": "Hüttenzauber der TSG-Handballer auf der Piazza",
+    "paragraphs": [
+      "Am Montag, 28. Dezember, lädt die Handballabteilung der TSG Bad König ab 14:30 Uhr zum Hüttenzauber auf die Piazza vor der Wandelhalle ein. Schaut vorbei und trefft euch zwischen den Jahren in Bad König!"
+    ],
+    "source": "Stadt Bad König · Veranstaltungskalender",
+    "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/",
+    "kompakt_skip": true
+  },
+  {
+    "id": "sg-hallenturnier-2027",
+    "checked": "2026-12-26",
+    "zeit": "16:46",
+    "valid_until": "2027-01-10",
+    "categories": [
+      "sport"
+    ],
+    "title": "Hallenfußball in Beerfelden – feuert die SG Bad König/Zell an!",
+    "paragraphs": [
+      "Am Sonntag, 10. Januar 2027, spielt die SG Bad König/Zell beim Seniorenturnier des SV Beerfelden. Die vier Partien gehören zum Hallenturnier.",
+      "12:54 Uhr gegen SV Gammelsbach · 14:25 Uhr gegen Türkspor Beerfelden · 15:30 Uhr gegen SV Beerfelden · 16:22 Uhr gegen SG Sandbach.",
+      "Die Anstoßzeiten sind vorläufig. Schaut vor der Abfahrt noch einmal in den Spielplan."
+    ],
+    "source": "FUSSBALL.DE · Spielplan der SG Bad König/Zell",
+    "url": "https://www.fussball.de/mannschaft/sg-bad-koenig-zell-tsg-bad-koenig-hessen/-/saison/2627/team-id/01VUVOP614000000VS548985VV08G435",
+    "kompakt_skip": true
+  },
+  {
+    "id": "silvester-oeffnungszeiten-2026",
+    "checked": "2026-12-26",
+    "zeit": "16:45",
+    "valid_until": "2026-12-31",
+    "categories": [
+      "aktuell"
+    ],
+    "title": "Silvester in Bad König – wann schließen die Geschäfte am 31. Dezember?",
+    "paragraphs": [
+      "Am Donnerstag, 31. Dezember, öffnet REWE in der Berliner Straße 3a von 7 bis 14 Uhr. EDEKA Löwe in der Frankfurter Straße 74–76 und ROSSMANN in der Frankfurter Straße 70 öffnen jeweils von 8 bis 14 Uhr.",
+      "Die Backecke Straßner öffnet von 7 bis 12 Uhr. Weitere Hinweise zu Cafés und Gaststätten findet ihr unter Genuss.",
+      "Rathaus und Odenwald-Therme bleiben an Silvester geschlossen. Die Therme öffnet an Neujahr von 13 bis 22 Uhr.",
+      "Stand 26. Dezember. Die Übersicht enthält die bestätigten Sonderöffnungszeiten."
+    ],
+    "source": "REWE Bad König",
+    "url": "https://www.rewe.de/marktseite/bad-koenig/240788/rewe-markt-berliner-strasse-3a/",
+    "kompakt_skip": true,
+    "weitere": [
+      {
+        "source": "EDEKA Löwe",
+        "url": "https://www.edeka.de/maerkte/045182/"
+      },
+      {
+        "source": "ROSSMANN Bad König",
+        "url": "https://www.rossmann.de/de/filialen/hessen/bad-koenig/frankfurter-str--70.html"
+      },
+      {
+        "source": "Backecke Straßner · Genuss",
+        "url": "https://bdkng.de/genuss.html#strassner-weihnachten-2026"
+      },
+      {
+        "source": "Stadt Bad König",
+        "url": "https://meinort.de/bad-koenig/neues/stadtverwaltung-in-der-zeit-vom-24-dezember-2026-bis-einschliesslich-01-januar-2173-2027-1-0-47470263"
+      },
+      {
+        "source": "Odenwald-Therme",
+        "url": "https://www.odenwald-therme.de/"
+      }
+    ]
+  },
+  {
     "id": "abfallkalender-2027",
     "checked": "2026-12-26",
     "zeit": "08:59",
@@ -84,9 +185,9 @@
     "title": "TERMINE & VERANSTALTUNGEN · Das Wochenende",
     "paragraphs": [
       "• Samstag, 26.12., 18:00 Uhr: Offenes Singen der NaturFreunde Bad König – Alte Schule Bad König, Schulstraße 7 (NaturFreunde Bad König)",
-      "• Sonntag, 27.12.: Silvesterturnier der TSG Bad König, Abt. Fußball / Förderverein – Sportzentrum Bad König, Schwimmbadstraße 38 (TSG Bad König, Abt. Fußball / Förderverein)",
+      "• Sonntag, 27.12.: TSG-Silvesterturnier im Sportzentrum Bad König – G-Jugend ab 9:30 Uhr, E-Jugend ab 13 Uhr",
       "• Sonntag, 27.12., 10:30 Uhr: Georg-Vetter-Museum – Georg-Vetter-Museum, Alexanderstraße 2",
-      "• Sonntag, 27.12., 17:00 Uhr: Kinnicher Budenzauber 2026 – Fußballturnier (Eintritt frei) – Ballsporthalle Bad König",
+      "• Sonntag, 27.12., 17:30 Uhr: Kinnicher Budenzauber 2026 – Fußballturnier (Eintritt frei) – Ballsporthalle Bad König",
       "Änderungen bitte beim Veranstalter prüfen. Quellen: Stadt Bad König, Veranstaltungskalender https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/ Stand: 25.12.2026. Automatisch zusammengestellt."
     ],
     "source": "Stadt Bad König, Veranstaltungskalender",
@@ -163,20 +264,27 @@
   },
   {
     "id": "service-2026-12-24-rathaus-therme",
-    "checked": "2026-12-24",
-    "valid_until": "2027-01-01",
+    "checked": "2026-12-26",
+    "valid_until": "2027-01-04",
     "categories": [
       "aktuell"
     ],
-    "title": "Rathaus und Odenwald-Therme: Öffnungszeiten über Weihnachten",
+    "title": "Rathaus zwischen den Jahren geschlossen – Notdienst vom 28. bis 30. Dezember",
     "paragraphs": [
-      "Die Stadtverwaltung bleibt vom 24.12.2026 bis einschließlich 01.01.2027 geschlossen. Standesamt, Einwohnermelde- und Passamt bieten am 28., 29. und 30.12. jeweils von 10 bis 12 Uhr einen Notdienst an. Regulär geöffnet ist wieder ab Montag, 04.01.2027.",
-      "Die Odenwald-Therme ist an Heiligabend sowie an Silvester geschlossen. An den Weihnachtsfeiertagen gilt laut veröffentlichter Öffnungszeiten der übliche Betrieb von 9–22 Uhr; am Neujahrstag 13–22 Uhr.",
-      "Quelle Therme: https://www.odenwald-therme.de/"
+      "Die Stadtverwaltung Bad König bleibt vom 24. Dezember bis einschließlich 1. Januar geschlossen. Ab Montag, 4. Januar 2027, gelten wieder die regulären Öffnungszeiten.",
+      "Am 28., 29. und 30. Dezember gibt es jeweils von 10 bis 12 Uhr einen Notdienst im Standesamt sowie im Einwohnermelde- und Passamt. An Silvester ist das Rathaus geschlossen.",
+      "Die Odenwald-Therme bleibt an Silvester geschlossen. An Neujahr ist sie von 13 bis 22 Uhr geöffnet."
     ],
-    "source": "Stadt Bad König und Odenwald-Therme",
-    "url": "https://www.badkoenig.de/",
-    "kompakt_skip": true
+    "source": "Stadt Bad König · Stadtnachrichten",
+    "url": "https://meinort.de/bad-koenig/neues/stadtverwaltung-in-der-zeit-vom-24-dezember-2026-bis-einschliesslich-01-januar-2173-2027-1-0-47470263",
+    "kompakt_skip": true,
+    "zeit": "16:46",
+    "weitere": [
+      {
+        "source": "Odenwald-Therme",
+        "url": "https://www.odenwald-therme.de/"
+      }
+    ]
   },
   {
     "id": "q-2026-12-22-867297729",
@@ -232,13 +340,14 @@
     ],
     "title": "Kinnicher Budenzauber 2026: Die fünf Teams stehen!",
     "paragraphs": [
-      "⚽ Am Sonntag, 27. Dezember, ab 17 Uhr lädt die TSG Bad König zum Kinnicher Budenzauber in die Ballsporthalle ein. Der Eintritt ist frei!",
+      "⚽ Am Sonntag, 27. Dezember, ab 17:30 Uhr lädt die TSG Bad König zum Kinnicher Budenzauber in die Ballsporthalle ein. Der Eintritt ist frei!",
       "Fünf Teams erinnern an alte Kinnicher Fußballzeiten: SG Birkenhöhe, Trinkfreunde Holzwurm, Schuhfreunde Heinrich Kunkelmann, 1. FC Mokkes und Sportfreunde Pferdestall. Welche aktiven und ehemaligen Seniorenspieler in welcher Mannschaft antreten, entscheidet das Los am Turnierabend.",
       "Freut euch auf Fußball, Wiedersehen und einen geselligen Abend – auch Zuschauer sind herzlich willkommen."
     ],
     "source": "TSG Bad König – Fußball (Facebook)",
     "url": "https://www.facebook.com/share/p/1A2N77Wpmp/?mibextid=wwXIfr",
-    "zeit": "08:22"
+    "zeit": "08:22",
+    "kompakt_skip": true
   },
   {
     "id": "hk-2026-12-22-923690636",

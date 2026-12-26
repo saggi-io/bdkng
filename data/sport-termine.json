@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-26T16:31",
- "quelle": "FUSSBALL.DE, FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
+ "stand": "2026-12-26T16:52",
+ "quelle": "FUSSBALL.DE, FuPa, nuLiga (HHV/HTV), click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
    "date": "2027-01-10",
@@ -904,9 +904,1334 @@
    "ag": 0
   }
  ],
- "handball": [],
+ "handball": [
+  {
+   "date": "2027-01-14",
+   "time": "19:30",
+   "liga": "VE Männer",
+   "team": "Männer",
+   "home": "HSG Odenwald",
+   "away": "HSG Bachgau 1",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "19:00",
+   "liga": "VE Männer",
+   "team": "Männer",
+   "home": "HSG Odenwald",
+   "away": "HSG Stockstadt/Mainaschaff 1",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "15:00",
+   "liga": "F-BOL",
+   "team": "Frauen",
+   "home": "HSG Bachgau II",
+   "away": "HSG Odenwald",
+   "ort": "Welzbach-Halle Großostheim"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "17:15",
+   "liga": "M-BOL",
+   "team": "Männer",
+   "home": "TV Groß-Umstadt II",
+   "away": "HSG Odenwald",
+   "ort": "Heinrich-Klein-Halle"
+  },
+  {
+   "date": "2027-01-24",
+   "time": "12:00",
+   "liga": "M-BK-2",
+   "team": "Männer",
+   "home": "TV Groß-Umstadt IV",
+   "away": "HSG Odenwald III",
+   "ort": "Heinrich-Klein-Halle"
+  },
+  {
+   "date": "2027-01-24",
+   "time": "14:00",
+   "liga": "F-BL",
+   "team": "Frauen",
+   "home": "TV Groß-Umstadt II",
+   "away": "HSG Odenwald II",
+   "ort": "Heinrich-Klein-Halle"
+  },
+  {
+   "date": "2027-01-24",
+   "time": "18:00",
+   "liga": "M-BL",
+   "team": "Männer",
+   "home": "TV Erlenbach",
+   "away": "HSG Odenwald II",
+   "ort": ""
+  },
+  {
+   "date": "2027-01-30",
+   "time": "15:30",
+   "liga": "M-BK-2",
+   "team": "Männer",
+   "home": "HSG Odenwald III",
+   "away": "MSG Groß-Zimmern/Dieburg II",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "17:30",
+   "liga": "M-BL",
+   "team": "Männer",
+   "home": "HSG Odenwald II",
+   "away": "HSG Aschaffenburg 08",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "19:30",
+   "liga": "M-BOL",
+   "team": "Männer",
+   "home": "HSG Odenwald",
+   "away": "MSG Groß-Zimmern/Dieburg",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  },
+  {
+   "date": "2027-02-20",
+   "time": "18:00",
+   "liga": "F-BOL",
+   "team": "Frauen",
+   "home": "HSG Hörstein/Michelbach",
+   "away": "HSG Odenwald",
+   "ort": "Räuschberghalle Hörstein"
+  },
+  {
+   "date": "2027-02-20",
+   "time": "20:00",
+   "liga": "M-BL",
+   "team": "Männer",
+   "home": "HSG Hörstein/Michelbach",
+   "away": "HSG Odenwald II",
+   "ort": "Räuschberghalle Hörstein"
+  },
+  {
+   "date": "2027-02-21",
+   "time": "16:00",
+   "liga": "F-BL",
+   "team": "Frauen",
+   "home": "HSG Hörstein/Michelbach II",
+   "away": "HSG Odenwald II",
+   "ort": "Kahltalhalle Michelbach"
+  },
+  {
+   "date": "2027-02-21",
+   "time": "17:30",
+   "liga": "M-BK-2",
+   "team": "Männer",
+   "home": "TV Kirchzell II",
+   "away": "HSG Odenwald III",
+   "ort": "Turnhalle Kirchzell"
+  },
+  {
+   "date": "2027-02-27",
+   "time": "15:30",
+   "liga": "M-BK-2",
+   "team": "Männer",
+   "home": "HSG Odenwald III",
+   "away": "TV Kleinwallstadt II",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  },
+  {
+   "date": "2027-02-27",
+   "time": "17:30",
+   "liga": "M-BL",
+   "team": "Männer",
+   "home": "HSG Odenwald II",
+   "away": "TV Großwallstadt III",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  },
+  {
+   "date": "2027-02-27",
+   "time": "19:30",
+   "liga": "M-BOL",
+   "team": "Männer",
+   "home": "HSG Odenwald",
+   "away": "TV Kleinwallstadt",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  },
+  {
+   "date": "2027-02-28",
+   "time": "15:00",
+   "liga": "F-BL",
+   "team": "Frauen",
+   "home": "HSG Odenwald II",
+   "away": "HSG Aschafftal",
+   "ort": "Sporthalle Bad König"
+  },
+  {
+   "date": "2027-02-28",
+   "time": "17:00",
+   "liga": "F-BOL",
+   "team": "Frauen",
+   "home": "HSG Odenwald",
+   "away": "FSG Wallstadt",
+   "ort": "Sporthalle Bad König"
+  },
+  {
+   "date": "2027-03-06",
+   "time": "15:30",
+   "liga": "M-BL",
+   "team": "Männer",
+   "home": "SG RW Babenhausen II",
+   "away": "HSG Odenwald II",
+   "ort": "Willy-Willand-Schulsporthalle"
+  },
+  {
+   "date": "2027-03-06",
+   "time": "16:30",
+   "liga": "M-BK-2",
+   "team": "Männer",
+   "home": "SG RW Babenhausen III",
+   "away": "HSG Odenwald III",
+   "ort": "Willy-Willand-Schulsporthalle"
+  },
+  {
+   "date": "2027-03-06",
+   "time": "18:30",
+   "liga": "M-BOL",
+   "team": "Männer",
+   "home": "SG RW Babenhausen",
+   "away": "HSG Odenwald",
+   "ort": "Willy-Willand-Schulsporthalle"
+  },
+  {
+   "date": "2027-03-07",
+   "time": "14:45",
+   "liga": "F-BOL",
+   "team": "Frauen",
+   "home": "FSG Bürgstadt/Kirchzell II",
+   "away": "HSG Odenwald",
+   "ort": "Dreifachsporthalle Miltenberg Nord"
+  },
+  {
+   "date": "2027-03-07",
+   "time": "18:00",
+   "liga": "F-BL",
+   "team": "Frauen",
+   "home": "TV Schaafheim",
+   "away": "HSG Odenwald II",
+   "ort": "Gemeindesporthalle Schaafheim"
+  },
+  {
+   "date": "2027-03-13",
+   "time": "17:30",
+   "liga": "M-BL",
+   "team": "Männer",
+   "home": "HSG Odenwald II",
+   "away": "MSG EMU",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  },
+  {
+   "date": "2027-03-13",
+   "time": "19:30",
+   "liga": "M-BOL",
+   "team": "Männer",
+   "home": "HSG Odenwald",
+   "away": "HSG Erbach/D.-Erbach",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  },
+  {
+   "date": "2027-03-20",
+   "time": "19:30",
+   "liga": "M-BOL",
+   "team": "Männer",
+   "home": "HSG Odenwald",
+   "away": "HSG Bachgau II",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  },
+  {
+   "date": "2027-03-21",
+   "time": "15:00",
+   "liga": "F-BL",
+   "team": "Frauen",
+   "home": "HSG Odenwald II",
+   "away": "FSG Dieburg/Gr.-Zimmern II",
+   "ort": "Sporthalle Bad König"
+  },
+  {
+   "date": "2027-03-21",
+   "time": "17:00",
+   "liga": "F-BOL",
+   "team": "Frauen",
+   "home": "HSG Odenwald",
+   "away": "FSG Dieburg/Gr.-Zimmern",
+   "ort": "Sporthalle Bad König"
+  },
+  {
+   "date": "2027-04-03",
+   "time": "14:00",
+   "liga": "F-BL",
+   "team": "Frauen",
+   "home": "HSG Rodenstein II",
+   "away": "HSG Odenwald II",
+   "ort": "Georg-August-Zinn-Schule (GAZ) Reichelsheim"
+  },
+  {
+   "date": "2027-04-03",
+   "time": "16:00",
+   "liga": "F-BOL",
+   "team": "Frauen",
+   "home": "HSG Rodenstein",
+   "away": "HSG Odenwald",
+   "ort": "Georg-August-Zinn-Schule (GAZ) Reichelsheim"
+  },
+  {
+   "date": "2027-04-03",
+   "time": "18:00",
+   "liga": "M-BOL",
+   "team": "Männer",
+   "home": "HSG Rodenstein",
+   "away": "HSG Odenwald",
+   "ort": "Georg-August-Zinn-Schule (GAZ) Reichelsheim"
+  },
+  {
+   "date": "2027-04-03",
+   "time": "20:00",
+   "liga": "M-BK-2",
+   "team": "Männer",
+   "home": "HSG Rodenstein III",
+   "away": "HSG Odenwald III",
+   "ort": "Georg-August-Zinn-Schule (GAZ) Reichelsheim"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "15:00",
+   "liga": "M-BL",
+   "team": "Männer",
+   "home": "HSG Kahl/Kleinostheim II",
+   "away": "HSG Odenwald II",
+   "ort": "Maingauhalle Kleinostheim"
+  },
+  {
+   "date": "2027-04-10",
+   "time": "17:30",
+   "liga": "M-BK-2",
+   "team": "Männer",
+   "home": "HSG Odenwald III",
+   "away": "HSG Bachgau IV",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  },
+  {
+   "date": "2027-04-10",
+   "time": "19:30",
+   "liga": "M-BL",
+   "team": "Männer",
+   "home": "HSG Odenwald II",
+   "away": "TV Niedernberg",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  },
+  {
+   "date": "2027-04-11",
+   "time": "15:00",
+   "liga": "F-BL",
+   "team": "Frauen",
+   "home": "HSG Odenwald II",
+   "away": "HSG Bachgau III",
+   "ort": "Sporthalle Bad König"
+  },
+  {
+   "date": "2027-04-11",
+   "time": "17:00",
+   "liga": "F-BOL",
+   "team": "Frauen",
+   "home": "HSG Odenwald",
+   "away": "HSG Bachgau II",
+   "ort": "Sporthalle Bad König"
+  },
+  {
+   "date": "2027-04-17",
+   "time": "15:00",
+   "liga": "F-BOL",
+   "team": "Frauen",
+   "home": "TuSpo Obernburg",
+   "away": "HSG Odenwald",
+   "ort": "Valentin-Ballmann-Halle Obernburg"
+  },
+  {
+   "date": "2027-04-17",
+   "time": "17:00",
+   "liga": "F-BL",
+   "team": "Frauen",
+   "home": "TuSpo Obernburg II",
+   "away": "HSG Odenwald II",
+   "ort": "Valentin-Ballmann-Halle Obernburg"
+  },
+  {
+   "date": "2027-04-17",
+   "time": "18:30",
+   "liga": "M-BL",
+   "team": "Männer",
+   "home": "TV Bürgstadt",
+   "away": "HSG Odenwald II",
+   "ort": "Dreifachsporthalle Miltenberg Nord"
+  },
+  {
+   "date": "2027-04-17",
+   "time": "19:30",
+   "liga": "M-BOL",
+   "team": "Männer",
+   "home": "HSG Odenwald",
+   "away": "TV Beerfelden",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "14:30",
+   "liga": "F-BL",
+   "team": "Frauen",
+   "home": "HSG Sulzbach/Leidersbach II",
+   "away": "HSG Odenwald II",
+   "ort": "Main-Spessart-Halle Sulzbach"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "16:30",
+   "liga": "M-BOL",
+   "team": "Männer",
+   "home": "HSG Sulzbach/Leidersbach",
+   "away": "HSG Odenwald",
+   "ort": "Main-Spessart-Halle Sulzbach"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "17:30",
+   "liga": "M-BK-2",
+   "team": "Männer",
+   "home": "HSG Odenwald III",
+   "away": "HSG Stockstadt/Mainaschaff II",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "18:30",
+   "liga": "F-BOL",
+   "team": "Frauen",
+   "home": "HSG Sulzbach/Leidersbach",
+   "away": "HSG Odenwald",
+   "ort": "Main-Spessart-Halle Sulzbach"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "19:30",
+   "liga": "M-BL",
+   "team": "Männer",
+   "home": "HSG Odenwald II",
+   "away": "HSG Stockstadt/Mainaschaff",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  },
+  {
+   "date": "2027-05-02",
+   "time": "12:00",
+   "liga": "F-BL",
+   "team": "Frauen",
+   "home": "HSG Kahl/Kleinostheim II",
+   "away": "HSG Odenwald II",
+   "ort": "Maingauhalle Kleinostheim"
+  },
+  {
+   "date": "2027-05-02",
+   "time": "16:00",
+   "liga": "M-BL",
+   "team": "Männer",
+   "home": "HSG Aschafftal II",
+   "away": "HSG Odenwald II",
+   "ort": "Kultur- und Sportpark Hösbach"
+  },
+  {
+   "date": "2027-05-02",
+   "time": "16:00",
+   "liga": "F-BOL",
+   "team": "Frauen",
+   "home": "HSG Kahl/Kleinostheim",
+   "away": "HSG Odenwald",
+   "ort": "Maingauhalle Kleinostheim"
+  },
+  {
+   "date": "2027-05-02",
+   "time": "18:00",
+   "liga": "M-BOL",
+   "team": "Männer",
+   "home": "HSG Aschafftal",
+   "away": "HSG Odenwald",
+   "ort": "Kultur- und Sportpark Hösbach"
+  },
+  {
+   "date": "2027-05-08",
+   "time": "15:00",
+   "liga": "F-BL",
+   "team": "Frauen",
+   "home": "HSG Odenwald II",
+   "away": "HSG Haibach/Glattbach II",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  },
+  {
+   "date": "2027-05-08",
+   "time": "17:00",
+   "liga": "F-BOL",
+   "team": "Frauen",
+   "home": "HSG Odenwald",
+   "away": "HSG Aschaffenburg 08",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  },
+  {
+   "date": "2027-05-08",
+   "time": "19:30",
+   "liga": "M-BOL",
+   "team": "Männer",
+   "home": "HSG Odenwald",
+   "away": "HSG Haibach/Glattbach",
+   "ort": "Sporthalle Kirchbrombach (Brombachtal)"
+  }
+ ],
  "handball_ergebnisse": [],
- "tischtennis": [],
+ "tischtennis": [
+  {
+   "date": "2027-01-19",
+   "time": "20:30",
+   "liga": "EKL",
+   "verein": "TSG Bad König",
+   "home": "TSG Bad König 1863",
+   "away": "TTC Kimbach",
+   "erg": ""
+  },
+  {
+   "date": "2027-01-20",
+   "time": "20:30",
+   "liga": "E1KK",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "RV-TTC Fürstengrund II",
+   "away": "TTC Hetzbach II",
+   "erg": ""
+  },
+  {
+   "date": "2027-01-21",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach V",
+   "away": "KSG Hetschbach II",
+   "erg": ""
+  },
+  {
+   "date": "2027-01-21",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "RV-TTC Fürstengrund III",
+   "away": "SG Sandbach VI",
+   "erg": ""
+  },
+  {
+   "date": "2027-01-22",
+   "time": "20:00",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach III",
+   "away": "TV 1858 Beerfelden III",
+   "erg": ""
+  },
+  {
+   "date": "2027-01-23",
+   "time": "18:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach VI",
+   "away": "TTC Kimbach IV",
+   "erg": ""
+  },
+  {
+   "date": "2027-01-26",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach V",
+   "away": "TTC Langen-Brombach VI",
+   "erg": ""
+  },
+  {
+   "date": "2027-01-27",
+   "time": "20:00",
+   "liga": "E1KK",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "TV 1924 Gammelsbach",
+   "away": "RV-TTC Fürstengrund II",
+   "erg": ""
+  },
+  {
+   "date": "2027-01-28",
+   "time": "20:00",
+   "liga": "EKL",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach",
+   "away": "TTC Mümling-Grumbach",
+   "erg": ""
+  },
+  {
+   "date": "2027-01-28",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "KSG Hetschbach II",
+   "away": "RV-TTC Fürstengrund III",
+   "erg": ""
+  },
+  {
+   "date": "2027-01-29",
+   "time": "20:00",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach II",
+   "away": "TV 1908 Wersau IV",
+   "erg": ""
+  },
+  {
+   "date": "2027-01-29",
+   "time": "20:30",
+   "liga": "EKL",
+   "verein": "TSG Bad König",
+   "home": "TV 1908 Wersau II",
+   "away": "TSG Bad König 1863",
+   "erg": ""
+  },
+  {
+   "date": "2027-01-29",
+   "time": "20:30",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "SV 1969 Airlenbach IV",
+   "away": "TTC Kimbach VI",
+   "erg": ""
+  },
+  {
+   "date": "2027-01-29",
+   "time": "20:30",
+   "liga": "EKL",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "TSV 1875 Höchst III",
+   "away": "RV-TTC Fürstengrund",
+   "erg": ""
+  },
+  {
+   "date": "2027-01-30",
+   "time": "17:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach IV",
+   "away": "TSV 1963 Sensbachtal",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-02",
+   "time": "20:30",
+   "liga": "EKL",
+   "verein": "TSG Bad König",
+   "home": "TSG Bad König 1863",
+   "away": "TSV 1875 Höchst III",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-03",
+   "time": "20:30",
+   "liga": "E1KK",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "RV-TTC Fürstengrund II",
+   "away": "TSV Günterfürst 1909 II",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-04",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TV 07 Stockheim VI",
+   "away": "TTC Kimbach IV",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-04",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "RV-TTC Fürstengrund III",
+   "away": "TTC Langen-Brombach VI",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-05",
+   "time": "20:00",
+   "liga": "EKL",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "RV-TTC Fürstengrund",
+   "away": "TV 1908 Wersau III",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-09",
+   "time": "20:30",
+   "liga": "E1KK",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "SV 1969 Airlenbach II",
+   "away": "RV-TTC Fürstengrund II",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-11",
+   "time": "20:00",
+   "liga": "EKL",
+   "verein": "TTC Kimbach",
+   "home": "TTC Mümling-Grumbach II",
+   "away": "TTC Kimbach",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-11",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach IV",
+   "away": "KSV Reichelsheim 1892 III",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-12",
+   "time": "20:00",
+   "liga": "EKL",
+   "verein": "TSG Bad König",
+   "home": "TV 07 Stockheim IV",
+   "away": "TSG Bad König 1863",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-12",
+   "time": "20:00",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach II",
+   "away": "KSG Hetschbach",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-12",
+   "time": "20:00",
+   "liga": "EKL",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "TV 1858 Beerfelden II",
+   "away": "RV-TTC Fürstengrund",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-12",
+   "time": "20:15",
+   "liga": "E3KK",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "SG Sandbach V",
+   "away": "RV-TTC Fürstengrund III",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-12",
+   "time": "20:30",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Mümling-Grumbach IV",
+   "away": "TTC Kimbach V",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-12",
+   "time": "20:30",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "TSV 1860 Erbach II",
+   "away": "TTC Kimbach III",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-13",
+   "time": "17:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach VI",
+   "away": "TSV 1963 Sensbachtal",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-16",
+   "time": "20:30",
+   "liga": "EKL",
+   "verein": "TSG Bad König",
+   "home": "TSG Bad König 1863",
+   "away": "TTC Mümling-Grumbach",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-17",
+   "time": "20:00",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "KSV Reichelsheim 1892",
+   "away": "TTC Kimbach II",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-18",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach IV",
+   "away": "TV 1858 Beerfelden IV",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-18",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "RV-TTC Fürstengrund III",
+   "away": "KSV Reichelsheim 1892 IV",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-18",
+   "time": "20:30",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TSV 1875 Höchst VI",
+   "away": "TTC Kimbach V",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-19",
+   "time": "20:00",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "SV Ober-Kainsbach III",
+   "away": "TTC Kimbach III",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-19",
+   "time": "20:00",
+   "liga": "EKL",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "TV 07 Stockheim IV",
+   "away": "RV-TTC Fürstengrund",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-20",
+   "time": "19:00",
+   "liga": "EKL",
+   "verein": "TTC Kimbach",
+   "home": "TV 07 Stockheim III",
+   "away": "TTC Kimbach",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-23",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TV 1858 Beerfelden IV",
+   "away": "TTC Kimbach VI",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-23",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach V",
+   "away": "SV Ober-Kainsbach IV",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-25",
+   "time": "20:00",
+   "liga": "EKL",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach",
+   "away": "TV 1908 Wersau II",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-26",
+   "time": "20:00",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach II",
+   "away": "TTC Mümling-Grumbach III",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-26",
+   "time": "20:00",
+   "liga": "EKL",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "RV-TTC Fürstengrund",
+   "away": "TTC Mümling-Grumbach",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-26",
+   "time": "20:30",
+   "liga": "EKL",
+   "verein": "TSG Bad König",
+   "home": "TTC Langen-Brombach III",
+   "away": "TSG Bad König 1863",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-26",
+   "time": "20:30",
+   "liga": "E3KK",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "TTC Mümling-Grumbach IV",
+   "away": "RV-TTC Fürstengrund III",
+   "erg": ""
+  },
+  {
+   "date": "2027-02-26",
+   "time": "20:30",
+   "liga": "E1KK",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "TTC Langen-Brombach IV",
+   "away": "RV-TTC Fürstengrund II",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-02",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach VI",
+   "away": "SV 1972 Ober-Hainbrunn II",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-02",
+   "time": "20:30",
+   "liga": "EKL",
+   "verein": "TSG Bad König",
+   "home": "TSG Bad König 1863",
+   "away": "TV 1858 Beerfelden II",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-02",
+   "time": "20:30",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "SG Sandbach IV",
+   "away": "TTC Kimbach II",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-03",
+   "time": "20:30",
+   "liga": "E1KK",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "RV-TTC Fürstengrund II",
+   "away": "SV Ober-Kainsbach II",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-04",
+   "time": "20:00",
+   "liga": "EKL",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach",
+   "away": "RV-TTC Fürstengrund",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-04",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "RV-TTC Fürstengrund III",
+   "away": "TTC Kimbach V",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-05",
+   "time": "20:00",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "KSV Reichelsheim 1892 II",
+   "away": "TTC Kimbach III",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-05",
+   "time": "20:00",
+   "liga": "EKL",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "RV-TTC Fürstengrund",
+   "away": "TTC Mümling-Grumbach II",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-06",
+   "time": "18:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "SV 1908 Falken-Gesäß III",
+   "away": "TTC Kimbach IV",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-09",
+   "time": "20:15",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "SG Sandbach V",
+   "away": "TTC Kimbach V",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-11",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TV 07 Stockheim VI",
+   "away": "TTC Kimbach VI",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-12",
+   "time": "20:00",
+   "liga": "EKL",
+   "verein": "TTC Kimbach",
+   "home": "TV 1858 Beerfelden II",
+   "away": "TTC Kimbach",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-12",
+   "time": "20:00",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach III",
+   "away": "SV 1908 Falken-Gesäß II",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-12",
+   "time": "20:00",
+   "liga": "EKL",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "RV-TTC Fürstengrund",
+   "away": "TV 1908 Wersau II",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-12",
+   "time": "20:30",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "TV 1908 Wersau V",
+   "away": "TTC Kimbach II",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-13",
+   "time": "19:00",
+   "liga": "EKL",
+   "verein": "TSG Bad König",
+   "home": "TV 07 Stockheim III",
+   "away": "TSG Bad König 1863",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-15",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "KSV Reichelsheim 1892 III",
+   "away": "TTC Kimbach VI",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-16",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach V",
+   "away": "KSV Reichelsheim 1892 IV",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-18",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach IV",
+   "away": "SV 1969 Airlenbach IV",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-18",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "RV-TTC Fürstengrund III",
+   "away": "SV Ober-Kainsbach IV",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-19",
+   "time": "20:00",
+   "liga": "EKL",
+   "verein": "TSG Bad König",
+   "home": "RV-TTC Fürstengrund",
+   "away": "TSG Bad König 1863",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-19",
+   "time": "20:00",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach II",
+   "away": "TSV 1875 Höchst V",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-19",
+   "time": "20:00",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "TSV Günterfürst 1909 IV",
+   "away": "TTC Kimbach III",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-20",
+   "time": "17:00",
+   "liga": "EKL",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach",
+   "away": "TV 07 Stockheim IV",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-20",
+   "time": "18:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "SG Sandbach VI",
+   "away": "TTC Kimbach V",
+   "erg": ""
+  },
+  {
+   "date": "2027-03-20",
+   "time": "20:30",
+   "liga": "E1KK",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "SV 1969 Airlenbach III",
+   "away": "RV-TTC Fürstengrund II",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-06",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach VI",
+   "away": "SV 1908 Falken-Gesäß III",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-06",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "TTC Vielbrunn II",
+   "away": "RV-TTC Fürstengrund III",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-06",
+   "time": "20:30",
+   "liga": "EKL",
+   "verein": "TSG Bad König",
+   "home": "TSG Bad König 1863",
+   "away": "TV 1908 Wersau III",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-08",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach IV",
+   "away": "TTC Langen-Brombach V",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-09",
+   "time": "20:00",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach II",
+   "away": "TSV 1875 Höchst IV",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-09",
+   "time": "20:00",
+   "liga": "E1KK",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "SV 1908 Falken-Gesäß",
+   "away": "RV-TTC Fürstengrund II",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-09",
+   "time": "20:00",
+   "liga": "EKL",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "RV-TTC Fürstengrund",
+   "away": "TV 07 Stockheim III",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-09",
+   "time": "20:30",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "TSV Günterfürst 1909 III",
+   "away": "TTC Kimbach III",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-10",
+   "time": "17:00",
+   "liga": "EKL",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach",
+   "away": "TTC Langen-Brombach III",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-13",
+   "time": "20:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach V",
+   "away": "TTC Vielbrunn II",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-14",
+   "time": "20:30",
+   "liga": "E1KK",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "RV-TTC Fürstengrund II",
+   "away": "TSV 1860 Erbach",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-15",
+   "time": "20:00",
+   "liga": "EKL",
+   "verein": "TSG Bad König",
+   "home": "TTC Mümling-Grumbach II",
+   "away": "TSG Bad König 1863",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-15",
+   "time": "20:00",
+   "liga": "EKL",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach",
+   "away": "TSV 1875 Höchst III",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-15",
+   "time": "20:30",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "SV 1972 Ober-Hainbrunn II",
+   "away": "TTC Kimbach IV",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-15",
+   "time": "20:30",
+   "liga": "E3KK",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "TSV 1875 Höchst VI",
+   "away": "RV-TTC Fürstengrund III",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-16",
+   "time": "20:00",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach III",
+   "away": "TV 07 Stockheim V",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-16",
+   "time": "20:30",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "SG Sandbach III",
+   "away": "TTC Kimbach II",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-16",
+   "time": "20:30",
+   "liga": "EKL",
+   "verein": "TTC Kimbach",
+   "home": "TV 1908 Wersau III",
+   "away": "TTC Kimbach",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-16",
+   "time": "20:30",
+   "liga": "EKL",
+   "verein": "RV-TTC Fürstengrund",
+   "home": "TTC Langen-Brombach III",
+   "away": "RV-TTC Fürstengrund",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-17",
+   "time": "17:00",
+   "liga": "E2KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Kimbach III",
+   "away": "TV 1924 Gammelsbach II",
+   "erg": ""
+  },
+  {
+   "date": "2027-04-17",
+   "time": "19:00",
+   "liga": "E3KK",
+   "verein": "TTC Kimbach",
+   "home": "TTC Langen-Brombach V",
+   "away": "TTC Kimbach VI",
+   "erg": ""
+  }
+ ],
  "leichtathletik": [
   {
    "date": "2027-01-16",
@@ -915,6 +2240,53 @@
    "veranstalter": "",
    "ort": "Wandelhalle Bad König",
    "url": "https://odenwald.hlv.de/home/veranstaltungen/alle-veranstaltungen-1-4"
+  }
+ ],
+ "tennis": [
+  {
+   "date": "2027-01-23",
+   "time": "18:00",
+   "home": "RW Wixhausen",
+   "away": "TC Bad König",
+   "liga": "H00 - KA",
+   "team": "Herren",
+   "ort": "TSG 1846 Darmstadt · Platz 3 (Doppel)"
+  },
+  {
+   "date": "2027-02-06",
+   "time": "18:00",
+   "home": "SG Gronau",
+   "away": "TC Bad König",
+   "liga": "H00 - KA",
+   "team": "Herren",
+   "ort": "TSG 1846 Darmstadt · Platz 3 (Doppel)"
+  },
+  {
+   "date": "2027-02-20",
+   "time": "19:00",
+   "home": "SVS Griesheim",
+   "away": "TC Bad König",
+   "liga": "D30 - VL",
+   "team": "Damen 30",
+   "ort": "Pfungstadt · Platz 1 & 2"
+  },
+  {
+   "date": "2027-02-27",
+   "time": "18:00",
+   "home": "TC Bad König",
+   "away": "TC Heppenheim II",
+   "liga": "H00 - KA",
+   "team": "Herren",
+   "ort": "TSG 1846 Darmstadt · Platz 1 & 2"
+  },
+  {
+   "date": "2027-02-28",
+   "time": "15:00",
+   "home": "TC Ober-Roden",
+   "away": "TC Bad König",
+   "liga": "D30 - VL",
+   "team": "Damen 30",
+   "ort": "Urberach · Platz 2 & 3"
   }
  ]
 }
