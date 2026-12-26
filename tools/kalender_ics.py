@@ -6,6 +6,7 @@ Erzeugt:
   kalender/muell-<ortsteil>.ics – Abfuhrtermine je Ortsteil mit Erinnerung am Vorabend (data/muell.json)
 """
 from pathlib import Path
+from urllib.parse import quote
 from datetime import datetime, date, timedelta, timezone
 import json, re, hashlib
 
@@ -150,10 +151,12 @@ for ot, arten in m['ortsteile'].items():
             tage.setdefault(d, []).append(art)
     ev = []
     for d in sorted(tage):
+        reso = m.get('jahreskalender', {}).get(d[:4], m['url']).replace('ot=Alle', 'ot=' + quote(ot, safe=''))
         namen = [IC.get(a, '') + ' ' + m['arten'].get(a, a) for a in tage[d]]
         ev.append({'uid': uid('muell', ot, d), 'zeilen': ganztags(d) + [
             'SUMMARY:' + esc('Müll ' + ot + ': ' + ', '.join(n.strip() for n in namen)),
-            'DESCRIPTION:' + esc(m.get('hinweis', '') + (' ' + m['arten']['SA'] if 'SA' in tage[d] else '') + ' Quelle: ' + m['quelle'] + ' ' + m['url']),
+            'DESCRIPTION:' + esc(m.get('hinweis', '') + (' ' + m['arten']['SA'] if 'SA' in tage[d] else '') + ' Quelle: ' + m['quelle'] + ' ' + reso),
+            'URL:' + reso,
             'TRANSP:TRANSPARENT',
             'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + esc('Morgen Müll: ' + ', '.join(n.strip() for n in namen)), 'TRIGGER:-PT6H', 'END:VALARM']})
     datei = 'muell-' + slug(ot) + '.ics'

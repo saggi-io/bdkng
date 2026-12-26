@@ -1,5 +1,31 @@
 [
   {
+    "id": "abfallkalender-2027",
+    "checked": "2026-12-26",
+    "zeit": "08:59",
+    "valid_until": "2027-01-10",
+    "categories": [
+      "aktuell"
+    ],
+    "title": "Müllkalender 2027 und 2026 für Bad König",
+    "paragraphs": [
+      "Auf bdkng.de/muell.html könnt ihr euren Ortsteil auswählen und beide RESO-Kalender öffnen. Wer die Termine abonniert, bekommt am Vorabend um 18 Uhr eine Erinnerung.",
+      "Für die Kernstadt und alle acht Ortsteile gibt es auch eine gemeinsame Jahresübersicht zum Ausdrucken."
+    ],
+    "source": "RESO – Müllkalender 2027",
+    "url": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2027",
+    "weitere": [
+      {
+        "source": "RESO – Müllkalender 2026",
+        "url": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2026"
+      },
+      {
+        "source": "Ortsteil wählen und Termine abonnieren",
+        "url": "https://bdkng.de/muell.html#muellWoche"
+      }
+    ]
+  },
+  {
     "id": "2026-12-25-wetter",
     "checked": "2026-12-25",
     "zeit": "19:00",

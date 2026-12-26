@@ -1,7 +1,7 @@
 {
  "quelle": "RESO Odenwald – Abfallkalender",
  "url": "https://reso-odenwald.abfallkalender.services/",
- "stand": "2026-11-07",
+ "stand": "2026-12-26",
  "hinweis": "Behälter und Säcke müssen am Abfuhrtag ab 06:00 Uhr bereitstehen.",
  "arten": {
   "Rest": "Restmüll",
@@ -1559,5 +1559,9 @@
     "2027-09-24"
    ]
   }
+ },
+ "jahreskalender": {
+  "2026": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2026",
+  "2027": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2027"
  }
 }
