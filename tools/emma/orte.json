@@ -165,5 +165,25 @@
    "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
    "pos": "50% 55%"
   }
+ },
+ "Gurgl": {
+  "tag": {
+   "datei": "gurgl.jpg",
+   "von": "Suppengrün",
+   "lizenz": "gemeinfrei",
+   "titel": "Obergurgl.JPG",
+   "lizenzUrl": "",
+   "pos": "50% 60%"
+  }
+ },
+ "St. Moritz": {
+  "tag": {
+   "datei": "st-moritz.jpg",
+   "von": "Barbara Flueckiger",
+   "lizenz": "CC BY-SA 4.0",
+   "titel": "Panorama Winter Muottas Muragl.jpg",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pos": "50% 70%"
+  }
  }
 }
