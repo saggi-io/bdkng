@@ -1,26 +1,26 @@
 {
  "hinweis": "Beiträge für Facebook und Instagram. Gepostet wird nur, was frei=true hat. automatik_frei gilt für Ergebnisse, Absagen und Verschiebungen.",
- "automatik_frei": false,
+ "automatik_frei": true,
  "posts": [
   {
    "id": "2026-12-27-start",
    "zeit": "2026-12-27T18:00:00+01:00",
    "rennen": "",
-   "frei": false,
+   "frei": true,
    "text": "let’s have some fuuuuuuun! 🎿\n\nWir sind GEMMA EMMA!, die neue Fancommunity für Emma Aicher. Von Fans für Fans, privat und inoffiziell.\n\nDas bekommst du hier:\n⛷️ Rennen mit Startzeiten\n🏁 Ergebnisse und Wertungen\n📰 News und Berichte rund ums Rennen\n\nAlles auf einen Blick, mit Countdown und Wetter am Rennort: emma.bdkng.de\n\nMorgen geht’s gleich los: Riesenslalom in Gosau, 10:00 Uhr. Folge uns und bring deine Freunde mit!\n\nSeit wann bist du Emma-Fan? Schreib’s in die Kommentare!\n\nFoto: Blick vom Hornspitz nach Gosau von Karl Posch, CC BY-SA 4.0 (Wikimedia Commons), bearbeitet\n\n#gemmaemma #emmaaicher #skiweltcup #gosau"
   },
   {
    "id": "2026-12-28-riesenslalom",
    "zeit": "2026-12-28T08:00:00+01:00",
    "rennen": "131608",
-   "frei": false,
+   "frei": true,
    "text": "Heute ist Renntag! 🎿\n\nRiesenslalom in Gosau: 1. Durchgang 10:00 Uhr, 2. Durchgang 13:00 Uhr. let’s have some fuuuuuuun!\n\nWo landet Emma heute? Schreib deinen Tipp in die Kommentare!\n\nAlles zum Rennen: emma.bdkng.de\n\nFoto: Blick vom Hornspitz nach Gosau von Karl Posch, CC BY-SA 4.0 (Wikimedia Commons), bearbeitet\n\n#gemmaemma #emmaaicher #skiweltcup #gosau"
   },
   {
    "id": "2026-12-29-slalom",
    "zeit": "2026-12-29T08:00:00+01:00",
    "rennen": "131609",
-   "frei": false,
+   "frei": true,
    "text": "Gosau, Tag 2: Heute ist Slalom! 🎿\n\n1. Durchgang 10:00 Uhr, 2. Durchgang 13:00 Uhr. let’s have some fuuuuuuun!\n\nWer drückt mit die Daumen? Alles zum Rennen: emma.bdkng.de\n\nFoto: Blick vom Hornspitz nach Gosau von Karl Posch, CC BY-SA 4.0 (Wikimedia Commons), bearbeitet\n\n#gemmaemma #emmaaicher #skiweltcup #gosau"
   }
  ]
