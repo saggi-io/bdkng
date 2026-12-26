@@ -7,6 +7,41 @@
     <language>de-de</language>
     <atom:link href="https://bdkng.de/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Sechs Jugendturniere in drei Tagen – das TSG-Silvesterturnier in Bad König</title>
+      <link>https://bdkng.de/sport.html#tsg-silvesterturnier-2026</link>
+      <guid isPermaLink="true">https://bdkng.de/sport.html#tsg-silvesterturnier-2026</guid>
+      <pubDate>Sat, 26 Dec 2026 16:49:00 +0100</pubDate>
+      <category>sport</category>
+    </item>
+    <item>
+      <title>Hüttenzauber der TSG-Handballer auf der Piazza</title>
+      <link>https://bdkng.de/termine.html#tsg-handball-huettenzauber-2026</link>
+      <guid isPermaLink="true">https://bdkng.de/termine.html#tsg-handball-huettenzauber-2026</guid>
+      <pubDate>Sat, 26 Dec 2026 16:47:00 +0100</pubDate>
+      <category>termine</category>
+    </item>
+    <item>
+      <title>Hallenfußball in Beerfelden – feuert die SG Bad König/Zell an!</title>
+      <link>https://bdkng.de/sport.html#sg-hallenturnier-2027</link>
+      <guid isPermaLink="true">https://bdkng.de/sport.html#sg-hallenturnier-2027</guid>
+      <pubDate>Sat, 26 Dec 2026 16:46:00 +0100</pubDate>
+      <category>sport</category>
+    </item>
+    <item>
+      <title>Rathaus zwischen den Jahren geschlossen – Notdienst vom 28. bis 30. Dezember</title>
+      <link>https://bdkng.de/aktuell.html#service-2026-12-24-rathaus-therme</link>
+      <guid isPermaLink="true">https://bdkng.de/aktuell.html#service-2026-12-24-rathaus-therme</guid>
+      <pubDate>Sat, 26 Dec 2026 16:46:00 +0100</pubDate>
+      <category>aktuell</category>
+    </item>
+    <item>
+      <title>Silvester in Bad König – wann schließen die Geschäfte am 31. Dezember?</title>
+      <link>https://bdkng.de/aktuell.html#silvester-oeffnungszeiten-2026</link>
+      <guid isPermaLink="true">https://bdkng.de/aktuell.html#silvester-oeffnungszeiten-2026</guid>
+      <pubDate>Sat, 26 Dec 2026 16:45:00 +0100</pubDate>
+      <category>aktuell</category>
+    </item>
+    <item>
       <title>Müllkalender 2027 und 2026 für Bad König</title>
       <link>https://bdkng.de/aktuell.html#abfallkalender-2027</link>
       <guid isPermaLink="true">https://bdkng.de/aktuell.html#abfallkalender-2027</guid>
@@ -46,13 +81,6 @@
       <link>https://bdkng.de/aktuell.html#weihnachtsgruss-2026</link>
       <guid isPermaLink="true">https://bdkng.de/aktuell.html#weihnachtsgruss-2026</guid>
       <pubDate>Thu, 24 Dec 2026 10:58:00 +0100</pubDate>
-      <category>aktuell</category>
-    </item>
-    <item>
-      <title>Rathaus und Odenwald-Therme: Öffnungszeiten über Weihnachten</title>
-      <link>https://bdkng.de/aktuell.html#service-2026-12-24-rathaus-therme</link>
-      <guid isPermaLink="true">https://bdkng.de/aktuell.html#service-2026-12-24-rathaus-therme</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0100</pubDate>
       <category>aktuell</category>
     </item>
     <item>
@@ -187,34 +215,6 @@
       <guid isPermaLink="true">https://bdkng.de/aktuell.html#q-2026-12-18-mo725803354</guid>
       <pubDate>Fri, 18 Dec 2026 07:00:00 +0100</pubDate>
       <category>aktuell</category>
-    </item>
-    <item>
-      <title>Gegen Branchentrend: Ober-Kinziger Malerbetrieb Ballheimer wächst weiter</title>
-      <link>https://bdkng.de/aktuell.html#medien-2026-12-17-135693338</link>
-      <guid isPermaLink="true">https://bdkng.de/aktuell.html#medien-2026-12-17-135693338</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0100</pubDate>
-      <category>aktuell</category>
-    </item>
-    <item>
-      <title>Wie die evangelische Kirchengemeinde Zell den Brückenarbeitern dankt</title>
-      <link>https://bdkng.de/verkehr.html#medien-2026-12-17-165007835</link>
-      <guid isPermaLink="true">https://bdkng.de/verkehr.html#medien-2026-12-17-165007835</guid>
-      <pubDate>Thu, 17 Dec 2026 13:00:00 +0100</pubDate>
-      <category>verkehr</category>
-    </item>
-    <item>
-      <title>Haltverbot in der Straße Am Rosengarten wegen Autokran</title>
-      <link>https://bdkng.de/verkehr.html#stadtverkehr-543235581</link>
-      <guid isPermaLink="true">https://bdkng.de/verkehr.html#stadtverkehr-543235581</guid>
-      <pubDate>Mon, 14 Dec 2026 09:20:00 +0100</pubDate>
-      <category>verkehr</category>
-    </item>
-    <item>
-      <title>Weihnachts- und Silvesterbuffet in der Wacht am Rhein</title>
-      <link>https://bdkng.de/genuss.html#wacht-rhein-festtagsbuffets-2026</link>
-      <guid isPermaLink="true">https://bdkng.de/genuss.html#wacht-rhein-festtagsbuffets-2026</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0100</pubDate>
-      <category>genuss</category>
     </item>
   </channel>
 </rss>
