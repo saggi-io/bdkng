@@ -27,9 +27,7 @@ def wahl(k):
     if k['typ'] not in('ankuendigung','ergebnis') or k['datum']<'2026-12-28': return dict(k,stil='klassik')
     i=datetime.date.fromisoformat(k['datum']).toordinal()*3+(2 if k['typ']=='ergebnis' else 0 if k.get('vorab') else 1);st=['klassik','sonne','blick','nacht'][i%4]
     k=dict(k,stil=st)
-    if st in('sonne','blick') and not k.get('nacht'): 
-        sl=k['disziplin']=='Slalom';w=([None] if sl else ['tor']) if st=='sonne' else ['portrait','ziel'] if sl else ['portrait','tor'] # Foto passt zur Disziplin
-        k['emma']=w[(i//4)%len(w)]
+    # Fotos von Emma: zurzeit keine freigegeben (Nutzer, 26.12.2026), deshalb Ortsfoto mit Zeichnung
     return k
 def felder(k):
     """Kartendaten (Ergebnis oder Ankuendigung) in die Felder der Stile uebersetzen"""
