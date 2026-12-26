@@ -77,3 +77,8 @@ button.knopf{border:0;font-family:inherit;cursor:pointer}.knopf[hidden]{display:
 #app[hidden]{display:none}
 @media(max-width:34rem){.kopf{gap:.2rem;flex-wrap:wrap}.kopf nav{margin-left:0;gap:.25rem .9rem}.sprachen{margin-left:auto}.sprachen button{padding:.7rem .3rem;min-width:2.4rem}.sprachen svg{width:27px;height:18px}}
 @media(display-mode:standalone){.kopf{padding-top:max(1rem,env(safe-area-inset-top))}}
+
+.bericht{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.4rem 2.4rem;margin:1.5rem 0 2.4rem}.bericht dt{font-weight:600;font-size:1.25rem;color:var(--blau)}.bericht dd{margin:.2rem 0 0}
+#bericht .news{margin-top:.8rem}.weg{color:#C81E33;font-weight:600}
+.tab{border-collapse:collapse;width:100%;max-width:38rem;margin:1.5rem 0 .8rem;font-size:1.12rem}.tab td{padding:.7rem .8rem;border-top:2px solid rgba(7,18,49,.14)}.tab td:first-child{width:3.4rem;font-weight:600}.tab td:last-child{text-align:right;color:var(--grau)}.tab .emma td{background:var(--gelb,#FFE500);color:var(--nacht);font-weight:600}
+#letztes{margin-bottom:3rem}

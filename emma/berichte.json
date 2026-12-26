@@ -1,0 +1,104 @@
+{
+ "stand": "2026-12-26T19:30:00+01:00",
+ "bericht": {
+  "rennen": [
+   "131608",
+   "131609"
+  ],
+  "ort": "Gosau",
+  "phase": "vor",
+  "punkte": {
+   "de": [
+    [
+     "Premiere",
+     "Gosau ist zum ersten Mal im Weltcup dabei. In Oberösterreich sind die Frauen zuletzt vor 34 Jahren gefahren."
+    ],
+    [
+     "Emma",
+     "In Courchevel fuhr sie im Slalom von Rang 11 auf Rang 4, drei Hundertstel fehlten zum Podest. Für Gosau steht sie in beiden Rennen im deutschen Aufgebot."
+    ],
+    [
+     "Piste",
+     "Gefahren wird auf dem Hornspitz. Bis zu 60 cm Neuschnee am Start und Regen im Ziel machen den Helfern viel Arbeit, zum Rennen wird leichter Frost erwartet."
+    ]
+   ],
+   "en": [
+    [
+     "First time",
+     "Gosau is hosting its first World Cup. Upper Austria last saw the women race 34 years ago."
+    ],
+    [
+     "Emma",
+     "In the Courchevel slalom she climbed from 11th to 4th and missed the podium by three hundredths. She is on the German team for both races in Gosau."
+    ],
+    [
+     "Course",
+     "The races are on the Hornspitz. Up to 60 cm of fresh snow at the start and rain at the finish mean a lot of work for the crew. Light frost is expected for race day."
+    ]
+   ],
+   "sv": [
+    [
+     "Premiär",
+     "Gosau är med i världscupen för första gången. I Oberösterreich körde damerna senast för 34 år sedan."
+    ],
+    [
+     "Emma",
+     "I slalomen i Courchevel gick hon från elfte till fjärde plats, tre hundradelar från pallen. I Gosau är hon uttagen till båda tävlingarna."
+    ],
+    [
+     "Backen",
+     "Tävlingarna körs på Hornspitz. Upp till 60 cm nysnö vid starten och regn i mål ger funktionärerna mycket jobb. Lätt frost väntas till tävlingen."
+    ]
+   ]
+  },
+  "links": [
+   [
+    "Gosau zur Weltcup-Premiere mit Worst Case",
+    "laola1",
+    "https://www.laola1.at/de/red/wintersport/ski-alpin/news/gosau-zur-weltcup-premiere-mit-worst-case-/"
+   ],
+   [
+    "Weltcup-Premiere in Gosau: Herausforderung für gesamte Region",
+    "Sky Sport Austria",
+    "https://www.skysportaustria.at/weltcup-premiere-in-gosau-herausforderung-fuer-gesamte-region/"
+   ],
+   [
+    "Ansage vor Weihnachten: Aicher gibt Gas",
+    "kicker",
+    "https://www.kicker.de/ansage-vor-weihnachten-aicher-gibt-gas-1283808/artikel"
+   ],
+   [
+    "DSV gibt Aufgebote für Gosau bekannt",
+    "Eurosport",
+    "https://www.eurosport.de/ski-alpin/dachstein-west-gosau/2026/weltcup-dsv-gibt-aufgebote-premiere-bekannt-kurze-weihnachtspause-fuer-emma-aicher_sto23367217/story.shtml"
+   ],
+   [
+    "Damen-Skiweltcup kehrt nach 34 Jahren nach Oberösterreich zurück",
+    "MeinBezirk",
+    "https://www.meinbezirk.at/oberoesterreich/c-sport/damen-skiweltcup-kehrt-nach-34-jahren-nach-oberoesterreich-zurueck_a9054332"
+   ],
+   [
+    "Zeitplan für Riesentorlauf und Slalom",
+    "ski1",
+    "https://www.ski1.at/ski1/red/w/s/weltcup-damen/weltcup-in-gosau--zeitplan-fuer-riesentorlauf-und-slalom/"
+   ]
+  ]
+ },
+ "status": {},
+ "podest": {
+  "131607": [
+   [
+    "Lara Colturi",
+    "ALB"
+   ],
+   [
+    "Camille Rast",
+    "SUI"
+   ],
+   [
+    "Katharina Truppe",
+    "AUT"
+   ]
+  ]
+ }
+}

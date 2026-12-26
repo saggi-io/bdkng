@@ -1,0 +1,29 @@
+name: GEMMA EMMA Karten rendern
+on:
+  push:
+    paths: ['data/emma-karten/**.json', 'tools/emma_karte.py', 'tools/emma/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: emma-karten
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: command -v convert || (sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick)
+      - run: python3 tools/emma_karte.py
+      - run: |
+          git config user.name "bdkng-bot"
+          git config user.email "bot@bdkng.de"
+          git add -A emma/karten
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "GEMMA EMMA: Karten gerendert"
+          for i in 1 2 3 4 5 6; do
+            if git pull -q --rebase origin main && git push -q origin HEAD:main; then echo "gepusht"; exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i*4))
+          done
+          exit 1

@@ -1,0 +1,13 @@
+<g transform="TRANS">
+<path d="M-120 164 C-210 152 -270 118 -345 62 C-322 104 -340 112 -412 104 C-362 132 -380 146 -462 156 C-350 178 -230 180 -120 164 Z" fill="#FFFFFF"></path>
+<g fill="#FFFFFF"><circle cx="-392" cy="70" r="11"></circle><circle cx="-446" cy="122" r="8"></circle><circle cx="-300" cy="58" r="8"></circle></g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-190 130 L226 130 Q264 128 280 102" stroke="#071231" stroke-width="14"></path>
+<path d="M-226 154 L190 154 Q230 152 246 126" stroke="#E5243B" stroke-width="14"></path>
+<path d="M4 132 L74 74 L-62 40" stroke="#071231" stroke-width="50"></path>
+<path d="M-60 32 L88 -8" stroke="#071231" stroke-width="74"></path>
+<path d="M118 -62 C60 -92 20 -62 -52 -92 C-14 -46 50 -38 122 -40 Z" fill="#071231" stroke="#071231" stroke-width="6"></path>
+<path d="M214 34 L-150 66" stroke="#FFFFFF" stroke-width="9"></path>
+<path d="M92 6 L142 58 L216 32" stroke="#FFFFFF" stroke-width="28"></path></g>
+<circle cx="150" cy="-34" r="47" fill="#FFFFFF"></circle>
+<path d="M156 -54 L194 -46 Q201 -30 192 -16 L156 -22 Q146 -38 156 -54 Z" fill="#FFE500"></path></g>

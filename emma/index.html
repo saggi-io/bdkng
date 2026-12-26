@@ -21,9 +21,9 @@
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="app-180.png">
-<link rel="stylesheet" href="stil.css?v=3">
-<script src="sprache.js?v=5" defer></script>
-<script src="app.js?v=3" defer></script>
+<link rel="stylesheet" href="stil.css?v=4">
+<script src="sprache.js?v=6" defer></script>
+<script src="app.js?v=4" defer></script>
 </head>
 <body>
 <header class="held">
@@ -61,13 +61,14 @@
  <div class="wetter" id="wetter" hidden></div>
  <noscript><p>Für Countdown und Rennkalender braucht die Seite JavaScript.</p></noscript>
 </div></div>
+<section id="bericht" hidden><div class="b"><h2 id="btitel"></h2><dl class="bericht" id="bpunkte"></dl><h3 data-i="hMedien">Das schreiben die Medien</h3><ul class="news" id="blinks"></ul><p class="klein" id="bstand"></p></div></section>
 <section id="rennen" class="eis"><div class="b">
  <h2 data-i="hNext">Die nächsten Rennen</h2>
  <ul class="liste" id="naechste"></ul>
  <p class="klein" data-i="start">Weltcup der Frauen. Ob Emma startet, entscheidet sich jeweils kurz vorher.</p>
  <p class="klein" id="wquelle" hidden><span data-i="wq">Wetter für den Renntag:</span> <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a> (CC BY 4.0)</p>
 </div></section>
-<section id="ergebnisse"><div class="b zwei">
+<section id="ergebnisse"><div class="b" id="letztes" hidden><h2 id="ltitel"></h2><table class="tab"><tbody id="ltab"></tbody></table><p class="klein"><a id="lfis" href="https://www.fis-ski.com/DB/alpine-skiing/calendar-results.html" rel="noopener" data-i="fisE">Komplette Ergebnisliste bei der FIS</a></p></div><div class="b zwei">
  <div><h2 data-i="hSaison">Emmas Saison</h2><ul class="liste" id="saison"></ul></div>
  <div><h2 data-i="hGesamt">Gesamtweltcup</h2><ol class="wertung" id="wertung"></ol><p class="klein" id="wstand"></p></div>
 </div>
