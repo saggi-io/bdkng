@@ -60,4 +60,10 @@ svg{{left:0;top:0;width:1080px;height:1350px}}</style><div class="a bg"></div><d
 <svg class=a viewBox="0 0 1080 1350"><defs><filter id=w x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="28"/></filter></defs>
 <path d="M0 1150L1080 1262V1350H0Z" fill="#fff"/>{fahne}{'' if echt else GLANZ}{schnee(420,3,0,760,960,1210,8,.95)}{schnee(120,5,0,1080,60,1100,4,.6)}{"" if echt else m.ski("translate(770 1080) scale(.8) rotate(8)")}{schnee(120,9,0,600,1060,1210,13,1)}</svg>
 <div class="a n">{e(nw)}</div><div class="a fu">emma.bdkng.de<i>{e(k["fuss"])}</i></div><div class="st">VON FANS FÜR FANS<i>inoffizielle Fancommunity</i></div><style>.st{{color:#C81E33;border:5px solid #C81E33;border-radius:12px;text-align:center;font:italic 900 34px/1.1 K;padding:8px 18px 10px;transform:rotate(-4deg);background:#fff}}.st i{{display:block;font:400 22px/1.2 K}}</style>'''
-if __name__=='__main__': k=json.load(open(sys.argv[1]));m.render(k,sys.argv[2],seite=seite(k))
+if __name__=='__main__': 
+    k=json.load(open(sys.argv[1]))
+    import subprocess
+    for _ in range(5): # Chrome liefert selten ein verrutschtes Bild: Ecke unten rechts pruefen
+        m.render(k,sys.argv[2],seite=seite(k));px=subprocess.run(['convert',sys.argv[2],'-crop','1x1+1072+1344','-depth','8','rgb:-'],capture_output=True).stdout
+        if len(px)>2 and px[0]>235: break
+    else: raise SystemExit('Karte nicht sauber gerendert')
