@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   webkit:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 7
     steps:
       - uses: actions/checkout@v4
@@ -19,5 +19,5 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/testkit"
           . "$RUNNER_TEMP/testkit/bin/activate"
           pip -q install playwright==1.56.0
-          python -m playwright install --with-deps webkit > "$RUNNER_TEMP/installation.log"
+          python -m playwright install --with-deps webkit
           python tools/test_mobile.py
