@@ -129,7 +129,7 @@
     var f = w.length ? l.filter(function (x) { var s = (x.home + ' ' + x.away).toLowerCase(); return w.some(function (y) { return s.indexOf(y) >= 0; }); }) : l;
     if (!f.length) f = l;
     var h = '<p>Die nächsten Fußballspiele' + (/kinzig/.test(ql) ? ' der SpVgg Kinzigtal' : /^m/.test(f[0].team) && f.every(function (x) { return /^m/.test(x.team); }) ? ' der SG Bad König/Zell' : ' (SG Bad König/Zell und SpVgg Kinzigtal)') + ':</p><ul>';
-    f.slice(0, 8).forEach(function (x) { h += '<li>' + esc(deDatum(x.date)) + ', ' + esc(x.time) + ' Uhr (' + tageBis(x.date) + '): <strong>' + vn(x.home) + ' – ' + vn(x.away) + '</strong> <small>(' + esc(TEAMN[x.team] || '') + ')</small></li>'; });
+    f.slice(0, 8).forEach(function (x) { h += '<li>' + esc(deDatum(x.date)) + ', ' + esc(x.time) + ' Uhr (' + tageBis(x.date) + '): <strong>' + vn(x.home) + ' – ' + vn(x.away) + '</strong> <small>(' + esc(x.competition ? x.competition+(x.provisional?' · vorläufig':'') : TEAMN[x.team] || '') + ')</small></li>'; });
     return h + '</ul><p class="bs-src">Quelle: <a href="https://www.fupa.net/region/odenwald" target="_blank" rel="noopener">FuPa</a> · Änderungen bitte beim Verein prüfen. Alle Sportarten: <a href="/sport.html">Sport &amp; Vereine</a></p>';
   }
   function ttAntwort(q) {

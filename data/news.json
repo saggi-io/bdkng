@@ -61,7 +61,6 @@
     "zeit": "10:52",
     "valid_until": "2027-01-02",
     "categories": [
-      "termine",
       "genuss"
     ],
     "title": "Restaurant Poseidon: Öffnungszeiten an Weihnachten und Silvester",
@@ -84,7 +83,6 @@
     ],
     "title": "TERMINE & VERANSTALTUNGEN · Das Wochenende",
     "paragraphs": [
-      "• Freitag, 25.12., 13:00 Uhr: Weihnachtsmenü (bis 16:00 Uhr, Tischreservierung erforderlich) – Ristorante Wandelhalle, Bad König",
       "• Samstag, 26.12., 18:00 Uhr: Offenes Singen der NaturFreunde Bad König – Alte Schule Bad König, Schulstraße 7 (NaturFreunde Bad König)",
       "• Sonntag, 27.12.: Silvesterturnier der TSG Bad König, Abt. Fußball / Förderverein – Sportzentrum Bad König, Schwimmbadstraße 38 (TSG Bad König, Abt. Fußball / Förderverein)",
       "• Sonntag, 27.12., 10:30 Uhr: Georg-Vetter-Museum – Georg-Vetter-Museum, Alexanderstraße 2",
@@ -200,7 +198,7 @@
     "checked": "2026-12-22",
     "valid_until": "2027-01-01",
     "categories": [
-      "aktuell"
+      "genuss"
     ],
     "title": "La Calabrisella: Öffnungszeiten in der Weihnachtswoche",
     "paragraphs": [
@@ -213,9 +211,9 @@
   {
     "id": "hand-2026-12-22-965273209",
     "checked": "2026-12-22",
-    "valid_until": "2027-01-01",
+    "valid_until": "2027-01-15",
     "categories": [
-      "termine"
+      "genuss"
     ],
     "title": "Fafnirkeller: Winterpause und Öffnung am 28.12.",
     "paragraphs": [
@@ -262,7 +260,7 @@
     "checked": "2026-12-22",
     "valid_until": "2027-01-01",
     "categories": [
-      "aktuell"
+      "genuss"
     ],
     "title": "Pizzeria Odenwald: Weihnachtspause bis 31. Dezember",
     "paragraphs": [
@@ -277,7 +275,7 @@
     "checked": "2026-12-21",
     "valid_until": "2026-12-31",
     "categories": [
-      "termine"
+      "genuss"
     ],
     "title": "Weihnachtsmenü im Ristorante Wandelhalle am 25.12.",
     "paragraphs": [
@@ -292,7 +290,7 @@
     "checked": "2026-12-21",
     "valid_until": "2026-12-31",
     "categories": [
-      "termine"
+      "genuss"
     ],
     "title": "Weihnachtsumtrunk im Ristorante Wandelhalle am 24.12.",
     "paragraphs": [
@@ -373,7 +371,6 @@
     "checked": "2026-12-19",
     "valid_until": "2027-01-04",
     "categories": [
-      "aktuell",
       "genuss"
     ],
     "title": "Backecke Straßner: Öffnungszeiten über Weihnachten und Neujahr",
@@ -407,7 +404,6 @@
     "checked": "2026-12-19",
     "valid_until": "2027-01-02",
     "categories": [
-      "aktuell",
       "genuss"
     ],
     "title": "Eulbacher Hof in Zell: Öffnungszeiten an den Feiertagen",
@@ -487,7 +483,6 @@
     "checked": "2026-12-10",
     "valid_until": "2026-12-31",
     "categories": [
-      "termine",
       "genuss"
     ],
     "title": "Weihnachts- und Silvesterbuffet in der Wacht am Rhein",

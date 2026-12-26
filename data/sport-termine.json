@@ -1,34 +1,54 @@
 {
- "stand": "2026-12-19T06:00",
- "quelle": "FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
+ "stand": "2026-12-26T16:31",
+ "quelle": "FUSSBALL.DE, FuPa, nuLiga, click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
    "date": "2027-01-10",
-   "time": "13:03",
-   "home": "SG Bad König/Zell",
-   "away": "SV Gammelsbach",
-   "team": "m1"
-  },
-  {
-   "date": "2027-01-10",
-   "time": "14:27",
-   "home": "SG Bad König/Zell",
-   "away": "SG Sandbach",
-   "team": "m1"
-  },
-  {
-   "date": "2027-01-10",
-   "time": "15:15",
-   "home": "Türkspor Beerfelden",
+   "time": "12:54",
+   "home": "SV Gammelsbach",
    "away": "SG Bad König/Zell",
-   "team": "m1"
+   "team": "m1",
+   "competition": "Seniorenturnier des SV Beerfelden",
+   "provisional": true,
+   "matchId": "361756012",
+   "source": "FUSSBALL.DE",
+   "url": "https://www.fussball.de/mannschaft/sg-bad-koenig-zell-tsg-bad-koenig-hessen/-/saison/2627/team-id/01VUVOP614000000VS548985VV08G435"
   },
   {
    "date": "2027-01-10",
-   "time": "16:03",
-   "home": "SV Beerfelden",
+   "time": "14:25",
+   "home": "SG Bad König/Zell",
+   "away": "Türkspor Beerfelden",
+   "team": "m1",
+   "competition": "Seniorenturnier des SV Beerfelden",
+   "provisional": true,
+   "matchId": "361756015",
+   "source": "FUSSBALL.DE",
+   "url": "https://www.fussball.de/mannschaft/sg-bad-koenig-zell-tsg-bad-koenig-hessen/-/saison/2627/team-id/01VUVOP614000000VS548985VV08G435"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "15:30",
+   "home": "SG Bad König/Zell",
+   "away": "SV Beerfelden",
+   "team": "m1",
+   "competition": "Seniorenturnier des SV Beerfelden",
+   "provisional": true,
+   "matchId": "361756018",
+   "source": "FUSSBALL.DE",
+   "url": "https://www.fussball.de/mannschaft/sg-bad-koenig-zell-tsg-bad-koenig-hessen/-/saison/2627/team-id/01VUVOP614000000VS548985VV08G435"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "16:22",
+   "home": "SG Sandbach",
    "away": "SG Bad König/Zell",
-   "team": "m1"
+   "team": "m1",
+   "competition": "Seniorenturnier des SV Beerfelden",
+   "provisional": true,
+   "matchId": "361756020",
+   "source": "FUSSBALL.DE",
+   "url": "https://www.fussball.de/mannschaft/sg-bad-koenig-zell-tsg-bad-koenig-hessen/-/saison/2627/team-id/01VUVOP614000000VS548985VV08G435"
   },
   {
    "date": "2027-02-14",

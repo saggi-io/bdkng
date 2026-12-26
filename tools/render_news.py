@@ -91,8 +91,11 @@ def rueck_html(n):
  return ''.join('<p>'+e(p)+'</p>' for p in rest)+'<ul class="wt-liste">'+''.join('<li><b>'+e(p.split(': ',1)[0])+'</b><span>'+e(p.split(': ',1)[-1])+'</span></li>' for p in tag)+'</ul>'
 def render(n):
  e=html.escape
+ bild=''
+ if n.get('image') == 'https://bdkng.de/assets/social/kinnicher-budenzauber-2026.jpg' and n['id']=='hand-2026-12-22-690274492':
+  bild='<img src="'+e(n['image'],quote=True)+'" alt="Kinnicher Budenzauber 2026 mit den Wappen aller fünf Teams" width="1080" height="1062" style="display:block;width:100%;max-width:620px;height:auto;margin:1em auto;border-radius:12px">'
  expiry=f' data-valid-until="{n["valid_until"]}"' if n.get('valid_until') else ''
- return f'<article class="news-entry" id="{n["id"]}"{expiry}><p class="news-meta">Eingestellt: {datum_de(n)}</p><h2>{e(re.sub(r"^WETTER · ","Wetter: ",n["title"]))}</h2><p class="expired-label" hidden>Archiv: Der angegebene Zeitraum ist abgelaufen.</p>'+((wetter_html(n) if n['id'].endswith('-wetter') else rueck_html(n) if n['id'].startswith('wetter-rueckblick') else None) or ''.join(absatz_html(p) for p in n['paragraphs']))+f'<p class="source">Quelle: <a href="{e(n["url"],quote=True)}" target="_blank" rel="noopener">{e(n["source"])}</a>'+''.join(f' · <a href="{e(w["url"],quote=True)}" target="_blank" rel="noopener">{e(w["source"])}</a>' for w in n.get('weitere',[]) if str(w.get('url','')).startswith('https://'))+'</p><a class="nach-oben" href="#" aria-label="Nach oben">↑ nach oben</a></article>'
+ return f'<article class="news-entry" id="{n["id"]}"{expiry}><p class="news-meta">Eingestellt: {datum_de(n)}</p><h2>{e(re.sub(r"^WETTER · ","Wetter: ",n["title"]))}</h2><p class="expired-label" hidden>Archiv: Der angegebene Zeitraum ist abgelaufen.</p>'+bild+((wetter_html(n) if n['id'].endswith('-wetter') else rueck_html(n) if n['id'].startswith('wetter-rueckblick') else None) or ''.join(absatz_html(p).replace('\n','<br>') if bild else absatz_html(p) for p in n['paragraphs']))+f'<p class="source">Quelle: <a href="{e(n["url"],quote=True)}" target="_blank" rel="noopener">{e(n["source"])}</a>'+''.join(f' · <a href="{e(w["url"],quote=True)}" target="_blank" rel="noopener">{e(w["source"])}</a>' for w in n.get('weitere',[]) if str(w.get('url','')).startswith('https://'))+'</p><a class="nach-oben" href="#" aria-label="Nach oben">↑ nach oben</a></article>'
 outputs={}
 for slug in categories:
  path=root/(slug+'.html');text=path.read_text(encoding='utf-8')

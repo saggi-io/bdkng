@@ -1,31 +1,7 @@
 {
- "stand": "2026-12-25",
+ "stand": "2026-12-26",
  "quelle": "Von BDKNG eingetragen (z. B. aus Beiträgen von Vereinen und Geschäften)",
  "termine": [
-  {
-   "datum": "2026-12-23",
-   "bis": "2026-12-31",
-   "uhrzeit": "",
-   "titel": "Pizzeria Odenwald geschlossen (Weihnachtspause)",
-   "ort": "Pizzeria Odenwald, Bad König",
-   "quelle": "Pizzeria Odenwald (Facebook)"
-  },
-  {
-   "datum": "2026-12-25",
-   "bis": "",
-   "uhrzeit": "",
-   "titel": "Weihnachtsmenü (Tischreservierung erforderlich)",
-   "ort": "Wandelhalle, Bad König",
-   "quelle": "Wandelhalle Apuliaexperience (Facebook)"
-  },
-  {
-   "datum": "2026-12-25",
-   "bis": "",
-   "uhrzeit": "13:00",
-   "titel": "Weihnachtsmenü (bis 16:00 Uhr)",
-   "ort": "Ristorante Wandelhalle, Bad König",
-   "quelle": "Wandelhalle Apuliaexperience (Facebook)"
-  },
   {
    "datum": "2026-12-27",
    "bis": "",
@@ -46,14 +22,6 @@
    "quelle": "Facebook-Story mit Plakat zum Hüttenzauber (Facebook)"
   },
   {
-   "datum": "2026-12-28",
-   "bis": "",
-   "uhrzeit": "18:00",
-   "titel": "Fafnirkeller: geöffnet zwischen den Jahren",
-   "ort": "Fafnirkeller",
-   "quelle": "Fafnirkeller (Facebook)"
-  },
-  {
    "datum": "2026-12-29",
    "bis": "",
    "uhrzeit": "18:00",
@@ -62,28 +30,15 @@
    "quelle": "KULTurGARAGE33 (Facebook)"
   },
   {
-   "datum": "2027-01-07",
+   "datum": "2027-02-20",
    "bis": "",
    "uhrzeit": "",
-   "titel": "Fafnirkeller: Wiedereröffnung nach der Winterpause",
-   "ort": "Fafnirkeller",
-   "quelle": "Fafnirkeller (Facebook)"
-  },
-  {
-   "datum": "2027-01-14",
-   "bis": "",
-   "uhrzeit": "19:30",
-   "titel": "Außerordentliche Mitgliederversammlung der TSG Bad König",
-   "ort": "Sportzentrum Bad König, Schwimmbadstraße 38",
-   "quelle": "TSG Bad König 1863 e.V."
-  },
-  {
-   "datum": "2027-01-15",
-   "bis": "",
-   "uhrzeit": "",
-   "titel": "Fafnirkeller: Anstich Vollbier Dunkel",
-   "ort": "Fafnirkeller",
-   "quelle": "Fafnirkeller (Facebook)"
+   "ort": "",
+   "veranstalter": "TSG Bad König",
+   "quelle": "TSG Bad König",
+   "titel": "Kreismeisterschaften Halle I mit KiLA",
+   "info": "TSG Bad König",
+   "hinweis": "TSG Bad König · Uhrzeit und Ort noch offen"
   }
  ]
 }

@@ -94,12 +94,15 @@ for t in k.get('termine', []) + eig:
         zeit = ganztags(t['datum'], t.get('bis') or None)
     else:
         zeit = zeitlich(t['datum'], t['uhrzeit'])
+        if t.get('ende') and t['ende'] > t['uhrzeit']:
+            zeit[1] = 'DTEND;TZID=Europe/Berlin:' + dt_lokal(t['datum'], t['ende'])
+    url = t.get('link') or ('https://bdkng.de/termine.html' if t in eig else k.get('url', 'https://bdkng.de/termine.html'))
     desc = ' – '.join(x for x in [t.get('info', ''), ('Veranstalter: ' + t['veranstalter']) if t.get('veranstalter') else '',
-                                    'Quelle: ' + k.get('quelle', '') + ' ' + k.get('url', '')] if x)
+                                    'Quelle: ' + (t.get('quelle') or k.get('quelle', '')) + ' ' + url] if x)
     z = zeit + ['SUMMARY:' + esc(t['titel'])]
     if t.get('ort'):
         z.append('LOCATION:' + esc(t['ort'] + ('' if 'Bad K' in t['ort'] else ', Bad König')))
-    z += ['DESCRIPTION:' + esc(desc), 'URL:' + k.get('url', 'https://bdkng.de/termine.html')]
+    z += ['DESCRIPTION:' + esc(desc), 'URL:' + url]
     ev.append({'uid': uid('termin', t['datum'], t.get('uhrzeit', ''), t['titel']), 'zeilen': z})
 # Gottesdienste und Gedenkfeiern aus den Stadtnachrichten
 try:
@@ -123,6 +126,17 @@ ev = []
 heute = date.today().isoformat()
 for x in s.get('spiele', []):
     if x.get('date', '') < heute or not x.get('time'):
+        continue
+    if x.get('competition'):
+        # Die bisherige Termin-ID auch bei getauschter Paarung beibehalten.
+        alt = [x['home'], x['away']]
+        if x.get('matchId') in {'361756012','361756015','361756018','361756020'}:
+            alt.reverse()
+        ev.append({'uid': uid('fb', x['date'], *alt), 'zeilen': [
+            'DTSTART;TZID=Europe/Berlin:' + dt_lokal(x['date'], x['time']),
+            'SUMMARY:' + esc('⚽ ' + x['home'] + ' – ' + x['away'] + ' · ' + x['competition']),
+            'DESCRIPTION:' + esc('Vorläufiger Turnierplan laut ' + x['source'] + '. Änderungen möglich.'),
+            'STATUS:TENTATIVE', 'URL:' + x['url']]})
         continue
     liga = 'Kreisliga A' if x.get('team') == 'm1' else 'Kreisliga B'
     ev.append({'uid': uid('fb', x['date'], x['home'], x['away']), 'zeilen': zeitlich(x['date'], x['time']) + [

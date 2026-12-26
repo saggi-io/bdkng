@@ -22,12 +22,12 @@ fetch('/data/sport-termine.json',{cache:'no-cache'}).then(function(r){return r.j
  var neu=function(a){return (a||[]).filter(function(x){return x.date>=gs&&x.date<=h}).sort(function(a,b){return b.date.localeCompare(a.date)}).slice(0,8)};
  var klub=function(a,k){return (a||[]).filter(function(x){return String(x.team||'').charAt(0)===k})};
  var fbErg=function(re,namen){return function(x){var w=re.test(x.home);return vn(x.home)+' – '+vn(x.away)+' <strong>'+x.hg+':'+x.ag+'</strong>'+sym(w?x.hg:x.ag,w?x.ag:x.hg)+'<br><small>'+namen[x.team]+'</small>'}};
- var fbKom=function(re,namen){return function(x){var heim=re.test(x.home);return '<strong>'+vn(x.home)+'</strong> – <strong>'+vn(x.away)+'</strong><br><small>'+namen[x.team]+(heim?' · Heimspiel':' · Auswärts')+'</small>'}};
+ var fbKom=function(re,namen){return function(x){var heim=re.test(x.home);return '<strong>'+vn(x.home)+'</strong> – <strong>'+vn(x.away)+'</strong><br><small>'+(x.competition?esc(x.competition)+(x.provisional?' · vorläufig':''):namen[x.team]+(heim?' · Heimspiel':' · Auswärts'))+'</small>'}};
  var nSG={m1:'1. Mannschaft · Kreisliga A',m2:'2. Mannschaft · Kreisliga B'},nKi={k1:'1. Mannschaft',k2:'2. Mannschaft'};
  var html='';
  html+=sek('sp-fussball','⚽ Fußball',
   teil('SG Bad König/Zell',neu(klub(d.ergebnisse,'m')),fbErg(/Bad König/,nSG),ab(klub(d.spiele,'m')),fbKom(/Bad König/,nSG))+
-  teil('SpVgg Kinzigtal',neu(klub(d.ergebnisse,'k')),fbErg(/Kinzigtal/,nKi),ab(klub(d.spiele,'k')),fbKom(/Kinzigtal/,nKi)),'FuPa');
+  teil('SpVgg Kinzigtal',neu(klub(d.ergebnisse,'k')),fbErg(/Kinzigtal/,nKi),ab(klub(d.spiele,'k')),fbKom(/Kinzigtal/,nKi)),'FuPa · <a target="_blank" rel="noopener" href="https://www.fussball.de/mannschaft/sg-bad-koenig-zell-tsg-bad-koenig-hessen/-/saison/2627/team-id/01VUVOP614000000VS548985VV08G435">FUSSBALL.DE (SG Bad König/Zell)</a>');
  html+=sek('sp-handball','🤾 Handball',teil('HSG Odenwald',
   neu((d.handball_ergebnisse||[]).filter(function(x){return x.hg+x.ag>0})),function(x){var w=/Odenwald/.test(x.home);return esc(x.home)+' – '+esc(x.away)+' <strong>'+x.hg+':'+x.ag+'</strong>'+sym(w?x.hg:x.ag,w?x.ag:x.hg)+'<br><small>'+esc(x.team)+' ('+esc(x.liga)+')</small>'},
   ab(d.handball),function(x){return '<strong>'+esc(x.home)+'</strong> – <strong>'+esc(x.away)+'</strong><br><small>'+esc(x.team)+' ('+esc(x.liga)+')</small>'}),'nuLiga (HHV) · Ergebnisse am Spieltag können Zwischenstände sein');

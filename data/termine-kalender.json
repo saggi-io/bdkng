@@ -172,9 +172,11 @@
    "bis": "",
    "uhrzeit": "14:11",
    "titel": "Kinderfastnacht bei der TSG Bad König",
-   "ort": "Sportlerheim Bad König, Schwimmbadstraße",
-   "veranstalter": "TSG Bad König Abt. Leichtathlethik",
-   "info": ""
+   "ort": "Kleine Halle, Sportzentrum Bad König",
+   "veranstalter": "TSG Bad König – Leichtathletik",
+   "info": "",
+   "ende": "17:11",
+   "hinweis": "14:11–17:11 Uhr"
   },
   {
    "datum": "2027-01-30",
@@ -190,9 +192,12 @@
    "bis": "",
    "uhrzeit": "20:11",
    "titel": "Fastnachtsparty Vol. 2 bei der TSG Bad König",
-   "ort": "Sportzentrum Bad König, Schwimmbadstraße",
-   "veranstalter": "",
-   "info": "Letztes Jahr war einfach sensationell – und genau daran wollen wir anknüpfen! Am Samstag, 30. Januar 2027, feiern wir ab 20:11 Uhr wieder gemeinsam im Sportzentrum Bad König. DJ Sunny Reed sorgt für die passende Musik, dazu gibt es Bar, Snacks und Getränke. Natürlich darf auch die Prämierung des bes"
+   "ort": "Sportzentrum Bad König, Schwimmbadstraße 38",
+   "veranstalter": "TSG Bad König",
+   "info": "Vorverkauf 7,00 € · Abendkasse 10,00 € · Ticketreservierung per E-Mail an gastro@tsg-bad-koenig.de",
+   "hinweis": "Vorverkauf 7,00 € · Abendkasse 10,00 €",
+   "reservierung": "gastro@tsg-bad-koenig.de",
+   "link": "https://tsg-badkoenig.de/news-details/fastnachtsparty-2027"
   },
   {
    "datum": "2027-02-13",
@@ -207,10 +212,10 @@
    "datum": "2027-03-12",
    "bis": "",
    "uhrzeit": "18:00",
-   "titel": "Kinnicher Abend in der Kinnicher Stubb",
-   "ort": "Sportzentrum Bad König, Schwimmbadstraße",
+   "titel": "TSG-Vereinsabend – Kinnicher Abend in der Kinnicher Stubb",
+   "ort": "Kinnicher Stubb, Sportzentrum Bad König",
    "veranstalter": "TSG Bad König 1863 e.V.",
-   "info": "weitere Informationen folgen"
+   "info": ""
   },
   {
    "datum": "2027-03-13",
@@ -280,5 +285,6 @@
    "info": "Einlass 19:00 Uhr. Tickets und Infos: https://freilichtbuehne-bad-koenig.de/2026/10/06/anders/",
    "quelle": "freilicht"
   }
- ]
+ ],
+ "redaktionell_geprueft": "2026-12-26"
 }
