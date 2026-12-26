@@ -1,7 +1,7 @@
 name: GEMMA EMMA Karten rendern
 on:
   push:
-    paths: ['data/emma-karten/**.json', 'tools/emma_karte.py', 'tools/emma/**']
+    paths: ['data/emma-karten/**.json', 'tools/emma_karte.py', 'tools/emma_dynamik.py', 'tools/emma/**']
   workflow_dispatch:
 permissions:
   contents: write

@@ -104,6 +104,7 @@ if __name__=='__main__':
     for n in sorted(os.listdir(W+'/data/emma-karten')):
         if not n.endswith('.json') or not re.fullmatch(r'[a-z0-9-]+\.json',n): continue
         q=W+'/data/emma-karten/'+n;z=W+'/emma/karten/'+n[:-5]+'.jpg';r=open(q).read();m=W+'/emma/karten/'+n[:-5]+'.txt'
-        import hashlib;s=hashlib.sha256((r+open(__file__).read()).encode()).hexdigest()
+        import hashlib;sys.path.insert(0,W+'/tools');import emma_dynamik as dy;neu=dy.wahl(json.loads(r))['stil']!='klassik'
+        s=hashlib.sha256((r+open(__file__).read()+(open(dy.__file__).read() if neu else '')).encode()).hexdigest()
         if os.path.exists(z) and os.path.exists(m) and open(m).read()==s and '--alle' not in sys.argv: continue
-        render(json.loads(r),z);open(m,'w').write(s);print(n)
+        dy.zeichne(json.loads(r),z);open(m,'w').write(s);print(n)
