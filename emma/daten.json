@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T18:07:41.084+01:00",
+ "stand": "2026-12-26T18:25:38.585+01:00",
  "rennen": [
   {
    "id": "131577",
@@ -406,5 +406,180 @@
    "url": "https://www.br.de/nachrichten/sport/sportler-des-jahres-emma-aicher-bei-journalistenwahl-ausgezeichnet,VeLSDS8",
    "datum": "2026-12-20T19:59:56.000Z"
   }
- ]
+ ],
+ "disziplinen": [
+  {
+   "name": "Abfahrt",
+   "liste": [
+    [
+     "Cornelia Hütter",
+     "AUT",
+     200
+    ],
+    [
+     "Ester Ledecká",
+     "CZE",
+     140
+    ],
+    [
+     "Sofia Goggia",
+     "ITA",
+     110
+    ],
+    [
+     "Laura Pirovano",
+     "ITA",
+     85
+    ],
+    [
+     "Allison Mollin",
+     "USA",
+     80
+    ]
+   ],
+   "emma": {
+    "rang": null,
+    "punkte": 50
+   }
+  },
+  {
+   "name": "Super-G",
+   "liste": [
+    [
+     "Sofia Goggia",
+     "ITA",
+     160
+    ],
+    [
+     "Marta Bassino",
+     "ITA",
+     116
+    ],
+    [
+     "Lauren Macuga",
+     "USA",
+     106
+    ],
+    [
+     "Cornelia Hütter",
+     "AUT",
+     80
+    ],
+    [
+     "Corinne Suter",
+     "SUI",
+     80
+    ]
+   ],
+   "emma": {
+    "rang": null,
+    "punkte": 0
+   }
+  },
+  {
+   "name": "Riesenslalom",
+   "liste": [
+    [
+     "Paula Moltzan",
+     "USA",
+     160
+    ],
+    [
+     "Alice Robinson",
+     "NZL",
+     132
+    ],
+    [
+     "Mikaela Shiffrin",
+     "USA",
+     116
+    ],
+    [
+     "Lara Colturi",
+     "ALB",
+     106
+    ],
+    [
+     "Sara Hector",
+     "SWE",
+     86
+    ]
+   ],
+   "emma": {
+    "rang": 8,
+    "punkte": 72
+   }
+  },
+  {
+   "name": "Slalom",
+   "liste": [
+    [
+     "Lara Colturi",
+     "ALB",
+     360
+    ],
+    [
+     "Camille Rast",
+     "SUI",
+     249
+    ],
+    [
+     "Emma Aicher",
+     "GER",
+     218
+    ],
+    [
+     "Anna Swenn-Larsson",
+     "SWE",
+     182
+    ],
+    [
+     "Katharina Truppe",
+     "AUT",
+     170
+    ]
+   ],
+   "emma": {
+    "rang": 3,
+    "punkte": 218
+   }
+  }
+ ],
+ "wetter": {
+  "stand": "2026-12-26T18:25:38.585+01:00",
+  "rennen": {
+   "131608": {
+    "code": 80,
+    "max": 6,
+    "min": 0,
+    "schnee": 0,
+    "nass": 100,
+    "wind": 55
+   },
+   "131609": {
+    "code": 80,
+    "max": 5,
+    "min": 2,
+    "schnee": 0,
+    "nass": 100,
+    "wind": 40
+   },
+   "131654": {
+    "code": 73,
+    "max": 2,
+    "min": -2,
+    "schnee": 3,
+    "nass": 49,
+    "wind": 30
+   },
+   "131655": {
+    "code": 73,
+    "max": 1,
+    "min": -2,
+    "schnee": 6,
+    "nass": 48,
+    "wind": 20
+   }
+  }
+ }
 }
