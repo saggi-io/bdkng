@@ -117,7 +117,7 @@ for t in kk.get('termine', []):
     z = zeit + ['SUMMARY:' + esc('⛪ ' + t['titel'] + gem)]
     if t.get('ort'):
         z.append('LOCATION:' + esc(t['ort'] + ('' if 'Bad K' in t['ort'] else ', Bad König')))
-    z += ['DESCRIPTION:' + esc(' – '.join(x for x in [t.get('info', ''), 'Quelle: ' + kk.get('quelle', 'Stadtnachrichten')] if x)), 'URL:https://bdkng.de/termine.html#kalender']
+    z += ['DESCRIPTION:' + esc(' – '.join(x for x in [t.get('info', ''), 'Quelle: ' + (t.get('quelle') or kk.get('quelle', 'Stadtnachrichten'))] if x)), 'URL:' + (t.get('link') or 'https://bdkng.de/termine.html#kalender')]
     ev.append({'uid': uid('kirche', t['datum'], t.get('uhrzeit', ''), t['titel'], t.get('ort', '')), 'zeilen': z})
 if schreiben('termine.ics', kalender('BDKNG Termine Bad König', 'Veranstaltungen in Bad König (Quelle: Veranstaltungskalender der Stadt Bad König). Privates Angebot von bdkng.de, ohne Gewähr.', ev)):
     geaendert.append('termine.ics')

@@ -1,4 +1,4 @@
-// Termine-Seite: Termin melden mit Kollisions-Check, „Diese Woche“, Kalender für 4 Monate (Spalten je Monat),
+// Termine-Seite: Termin melden mit Kollisions-Check, „Diese Woche“, Kalender für 13 Monate (Spalten je Monat),
 // Kirche & Gedenken, Feiertage, Freilichtbühne – alles aus /data/*.json zusammengeführt.
 (function () {
   var EA = location.pathname === '/ehrenamt.html';
@@ -31,7 +31,7 @@
       var m = (t.info || '').match(/https:\/\/\S+/);
       A.push({ datum: t.datum, bis: t.bis || '', uhrzeit: t.uhrzeit || '', titel: t.titel, ort: t.ort || '', art: t.art==='sport' ? 'sport' : fl ? 'freilicht' : (/Gottesdienst|Messe|Andacht|Kirche/i.test(t.titel) ? 'kirche' : 'veranstaltung'), link: t.link || (m ? m[0] : (fl ? '#freilicht' : STADT)), quelle: fl ? 'Freilichtbühne' : 'Stadt Bad König', hinweis: t.hinweis || '', reservierung: t.reservierung || '' });
     });
-    ki.forEach(function (t) { A.push({ datum: t.datum, uhrzeit: t.uhrzeit || '', titel: t.titel + (t.gemeinde === 'ev' ? ' (ev.)' : t.gemeinde === 'kath' ? ' (kath.)' : ''), ort: t.ort || '', info: t.info || '', art: 'kirche', link: (r[1] && r[1].url) || '', quelle: 'Stadtnachrichten' }); });
+    ki.forEach(function (t) { A.push({ datum: t.datum, uhrzeit: t.uhrzeit || '', titel: t.titel + (t.gemeinde === 'ev' ? ' (ev.)' : t.gemeinde === 'kath' ? ' (kath.)' : ''), ort: t.ort || '', info: t.info || '', art: 'kirche', link: t.link || (r[1] && r[1].url) || '', quelle: t.quelle || 'Stadtnachrichten' }); });
     ((r[3] && r[3].termine) || []).forEach(function (t) { A.push({ datum: t.datum, bis: t.bis || '', uhrzeit: t.uhrzeit || '', titel: t.titel, ort: t.ort || '', info: t.info || '', hinweis: t.hinweis || '', art: t.art==='sport' ? 'sport' : 'veranstaltung', link: t.link || '/termine.html', quelle: t.quelle || 'BDKNG' }); });
     var sport=r[2]||{};
     [['handball','Handball','sp-handball',/Odenwald/],['tischtennis','Tischtennis','sp-tt',/Bad König|Kimbach|Fürstengrund/],['tennis','Tennis','sp-tennis',/Bad König/]].forEach(function(cfg){
@@ -101,9 +101,9 @@
     var spalten=[0,1,2,3].map(monat).join('');
     var folge=[4,5,6,7,8,9,10,11,12].map(monat).join('');
     var filter = [['alle', 'Alle'], ['veranstaltung', '🎉 Veranstaltungen'], ['kirche', '⛪ Kirche & Gedenken'], ['sport', '⚽ Heimspiele & Turniere'], ['freilicht', '🎭 Freilichtbühne'], ['feiertag', '🗓️ Feiertage']].map(function (f, i) { return '<button type="button" class="tk-f' + (i ? '' : ' an') + '" data-f="' + f[0] + '">' + f[1] + '</button>'; }).join('');
-    kal.innerHTML = '<h2>📆 Kalender – laufender Monat und drei Folgemonate</h2><p class="form-note">Alle Termine, die wir kennen: Stadtkalender, Freilichtbühne, Gottesdienste und Gedenkfeiern aus den Stadtnachrichten, Heimspiele, Turniere und Feiertage. Ein Klick auf den Titel führt zur Quelle.</p><div class="tk-filter">' + filter + '</div><div class="tk-spalten">' + spalten + '</div><details><summary style="cursor:pointer;padding:1em 0">Weitere Monate bis '+MON[heute.getMonth()]+' '+(heute.getFullYear()+1)+'</summary><div class="tk-spalten">'+folge+'</div></details>' +
+    kal.innerHTML = '<h2>📆 Kalender für Bad König</h2><p class="form-note">Unter den ersten vier Monaten kannst du weitere Monate aufklappen. Hier findest du Stadtkalender, Freilichtbühne, Gottesdienste und Gedenkfeiern aus den Stadtnachrichten, Heimspiele, Turniere und Feiertage. Ein Klick auf den Titel führt zur Quelle.</p><div class="tk-filter">' + filter + '</div><div class="tk-spalten">' + spalten + '</div><details><summary style="cursor:pointer;padding:1em 0">Weitere Monate bis '+MON[heute.getMonth()]+' '+(heute.getFullYear()+1)+'</summary><div class="tk-spalten">'+folge+'</div></details>' +
       '<div class="tk-knoepfe"><a class="btn" href="https://meinort.de/bad-koenig/neues/" target="_blank" rel="noopener">📰 Stadtnachrichten (meinOrt) ↗</a><a class="btn" href="' + STADT + '" target="_blank" rel="noopener">📅 Veranstaltungskalender der Stadt ↗</a><a class="btn" href="webcal://bdkng.de/kalender/termine.ics">📥 Kalender abonnieren</a></div>' +
-      '<p class="form-note">Kalender abonnieren klappt direkt auf iPhone, iPad und Mac. Android/Google Kalender: <a href="/kalender/termine.ics" download>diesen Link</a> kopieren und im Google Kalender am PC unter „Weitere Kalender → Per URL“ einfügen. Alle Angaben ohne Gewähr – Absagen und Änderungen bitte beim Veranstalter prüfen.</p>';
+      '<p class="form-note">Über „Kalender abonnieren“ kannst du die Kalender-App öffnen oder den Link für Outlook und Google Kalender kopieren. Alle Angaben ohne Gewähr – Absagen und Änderungen bitte beim Veranstalter prüfen.</p>';
     dw.insertAdjacentElement('afterend', kal);
     kal.querySelectorAll('.tk-f').forEach(function (b) { b.addEventListener('click', function () { var f = b.getAttribute('data-f'); kal.querySelectorAll('.tk-f').forEach(function (x) { x.classList.toggle('an', x === b); }); kal.querySelectorAll('.tk-spalten li').forEach(function (li) { li.hidden = f !== 'alle' && li.getAttribute('data-art') !== f; }); }); });
     // alter Kasten „Was ist los“ (Links und Abo stehen jetzt unter dem Kalender), Freilichtbühne danach

@@ -11,7 +11,7 @@ function sym(eig,geg){return eig>geg?' ✅':eig<geg?' ❌':' 🤝'}
 function teil(titel,erg,ergZ,kom,komZ){
  var h='';if(titel)h+='<h4 class="sp-t">'+titel+'</h4>';
  if(erg&&erg.length)h+='<p class="sp-k">Letzte Ergebnisse</p>'+liste(erg,ergZ);
- if(kom&&kom.length)h+='<p class="sp-k">Nächste Termine</p>'+liste(kom.slice(0,limit),komZ)+(kom.length>limit?'<details><summary style="cursor:pointer;padding:8px 0">Weitere '+(kom.length-limit)+' Termine</summary>'+liste(kom.slice(limit),komZ)+'</details>':'');
+ if(kom&&kom.length)h+='<p class="sp-k">Nächste Termine</p>'+liste(kom.slice(0,limit),komZ)+(kom.length>limit?'<details><summary style="cursor:pointer;padding:8px 0">'+(kom.length-limit===1?'Ein weiterer Termin':'Weitere '+(kom.length-limit)+' Termine')+'</summary>'+liste(kom.slice(limit),komZ)+'</details>':'');
  if(!(erg&&erg.length)&&!(kom&&kom.length))h+='<p class="sp-leer">Derzeit keine Infos.</p>';
  return h;}
 function sek(id,titel,inhalt,quelle){return '<div class="sp-sek" id="'+id+'"><h3 class="sp-h">'+titel+'</h3>'+inhalt+(quelle?'<p class="form-note">Quelle: '+quelle+'</p>':'')+'</div>';}

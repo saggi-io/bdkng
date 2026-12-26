@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05",
+ "stand": "2026-12-26",
  "quelle": "Bad Königer Stadtnachrichten (Kirchliche Nachrichten), LINUS WITTICH",
  "url": "https://epaper.wittich.de/frontend/mvc/catalog/by-name/2173/newest",
  "termine": [
@@ -205,6 +205,17 @@
   },
   {
    "datum": "2026-12-27",
+   "uhrzeit": "09:00",
+   "titel": "Hl. Messe mit Aussendung der Sternsinger",
+   "ort": "Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2026-12-27",
    "uhrzeit": "09:30",
    "titel": "Gottesdienst mit Weihnachtsliedern",
    "ort": "Schlosskirche Bad König",
@@ -212,6 +223,259 @@
    "art": "gottesdienst",
    "info": "Raum für persönliche Liedwünsche",
    "ausgabe": "2173_50_2026"
+  },
+  {
+   "datum": "2026-12-30",
+   "uhrzeit": "09:30",
+   "titel": "Gottesdienst zum Lokalfeiertag",
+   "ort": "Momart",
+   "gemeinde": "ev",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://meinort.de/bad-koenig/neues/evangelische-kirchengemeinde-bad-koenig-veranstaltungsuebersicht-2173-2026-51-0-56190636",
+   "quelle": "Evangelische Kirchengemeinde Bad König · Stadtnachrichten"
+  },
+  {
+   "datum": "2026-12-30",
+   "uhrzeit": "18:00",
+   "titel": "Hl. Messe",
+   "ort": "Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2026-12-31",
+   "uhrzeit": "18:00",
+   "titel": "Jahresschlussgottesdienst mit Kirchenchor und Posaunenchor",
+   "ort": "Bad König",
+   "gemeinde": "ev",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://meinort.de/bad-koenig/neues/evangelische-kirchengemeinde-bad-koenig-veranstaltungsuebersicht-2173-2026-51-0-56190636",
+   "quelle": "Evangelische Kirchengemeinde Bad König · Stadtnachrichten"
+  },
+  {
+   "datum": "2026-12-31",
+   "uhrzeit": "18:00",
+   "titel": "Hl. Messe",
+   "ort": "Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2027-01-01",
+   "uhrzeit": "17:00",
+   "titel": "Gottesdienstlicher Sektempfang zum neuen Jahr",
+   "ort": "Evangelisches Gemeindehaus Bad König",
+   "gemeinde": "ev",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://meinort.de/bad-koenig/neues/evangelische-kirchengemeinde-bad-koenig-veranstaltungsuebersicht-2173-2026-51-0-56190636",
+   "quelle": "Evangelische Kirchengemeinde Bad König · Stadtnachrichten"
+  },
+  {
+   "datum": "2027-01-01",
+   "uhrzeit": "18:00",
+   "titel": "Hl. Messe",
+   "ort": "Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2027-01-02",
+   "uhrzeit": "10:00",
+   "titel": "Holy Mass",
+   "ort": "Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2027-01-03",
+   "uhrzeit": "09:00",
+   "titel": "Hl. Messe",
+   "ort": "Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2027-01-06",
+   "uhrzeit": "10:00",
+   "titel": "Wort-Gottes-Feier",
+   "ort": "Blaues Haus, Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2027-01-06",
+   "uhrzeit": "18:00",
+   "titel": "Hl. Messe",
+   "ort": "Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2027-01-08",
+   "uhrzeit": "18:00",
+   "titel": "Hl. Messe",
+   "ort": "Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2027-01-10",
+   "uhrzeit": "09:00",
+   "titel": "Hl. Messe",
+   "ort": "Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2027-01-10",
+   "uhrzeit": "09:30",
+   "titel": "Gottesdienst und Kinderkirche",
+   "ort": "Bad König",
+   "gemeinde": "ev",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://meinort.de/bad-koenig/neues/evangelische-kirchengemeinde-bad-koenig-veranstaltungsuebersicht-2173-2026-51-0-56190636",
+   "quelle": "Evangelische Kirchengemeinde Bad König · Stadtnachrichten"
+  },
+  {
+   "datum": "2027-01-10",
+   "uhrzeit": "16:00",
+   "titel": "Hl. Messe im syro-malabarischen Ritus",
+   "ort": "Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2027-01-14",
+   "uhrzeit": "16:00",
+   "titel": "Wort-Gottes-Feier",
+   "ort": "Haus Brunnengarten, Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2027-01-15",
+   "uhrzeit": "18:00",
+   "titel": "Hl. Messe",
+   "ort": "Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2027-01-17",
+   "uhrzeit": "09:00",
+   "titel": "Hl. Messe",
+   "ort": "Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2027-01-20",
+   "uhrzeit": "18:00",
+   "titel": "Hl. Messe",
+   "ort": "Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2027-01-22",
+   "uhrzeit": "18:00",
+   "titel": "Hl. Messe",
+   "ort": "Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2027-01-24",
+   "uhrzeit": "09:00",
+   "titel": "Hl. Messe",
+   "ort": "Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2027-01-24",
+   "uhrzeit": "16:00",
+   "titel": "Hl. Messe im syro-malabarischen Ritus",
+   "ort": "Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2027-01-27",
+   "uhrzeit": "18:00",
+   "titel": "Hl. Messe",
+   "ort": "Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2027-01-29",
+   "uhrzeit": "18:00",
+   "titel": "Hl. Messe",
+   "ort": "Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "",
+   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
+   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
   }
  ],
  "ausgabe": "2173_50_2026"

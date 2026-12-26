@@ -28,7 +28,7 @@
       fetch('/data/termine-kalender.json').then(function (r) { return r.json(); }).catch(function () { return null; }),
       fetch('/data/speisekarte-kebab.json').then(function (r) { return r.json(); }).catch(function () { return null; }),
       fetch('/data/speisekarten/index.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).catch(function () { return null; }),
-      fetch('/data/termine-eigene.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).catch(function () { return null; })]).then(function (a) { data.karten = a[7] && a[7].karten || []; data.kal = (a[5] && a[5].termine || []).concat(a[8] && a[8].termine || []).sort(function (x, y) { return (x.datum + (x.uhrzeit || '')).localeCompare(y.datum + (y.uhrzeit || '')); }); data.karte = a[6]; data.muell = a[0]; data.news = a[1] || []; data.spiele = a[2] && a[2].spiele || []; data.ergebnisse = a[2] && a[2].ergebnisse || []; data.hbErg = (a[2] && a[2].handball_ergebnisse || []).filter(function (x) { return x.hg + x.ag > 0; }); data.tt = a[2] && a[2].tischtennis || []; data.handball = a[2] && a[2].handball || []; data.la = a[2] && a[2].leichtathletik || []; data.wetter = a[3]; data.wissen = a[4] && a[4].eintraege || []; });
+      fetch('/data/termine-eigene.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).catch(function () { return null; }),fetch('/data/termine-kirche.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return null})]).then(function (a) { data.karten = a[7] && a[7].karten || []; data.kal = (a[5] && a[5].termine || []).concat(a[8] && a[8].termine || [],a[9] && a[9].termine || []).sort(function (x, y) { return (x.datum + (x.uhrzeit || '')).localeCompare(y.datum + (y.uhrzeit || '')); }); data.karte = a[6]; data.muell = a[0]; data.news = a[1] || []; data.spiele = a[2] && a[2].spiele || []; data.ergebnisse = a[2] && a[2].ergebnisse || []; data.hbErg = (a[2] && a[2].handball_ergebnisse || []).filter(function (x) { return x.hg + x.ag > 0; }); data.tennis = a[2] && a[2].tennis || []; data.tt = a[2] && a[2].tischtennis || []; data.handball = a[2] && a[2].handball || []; data.la = a[2] && a[2].leichtathletik || []; data.wetter = a[3]; data.wissen = a[4] && a[4].eintraege || []; });
     return loading;
   }
   function ortsteil(q, muell) {
@@ -47,6 +47,8 @@
       var b = Object.keys(m.ortsteile).map(function (o) { return '<button type="button" class="bs-chip" data-q="' + esc(q + ' ' + o) + '">' + esc(o) + '</button>'; }).join('');
       return '<p>Für welchen Ortsteil?</p><div class="bs-chips">' + b + '</div>';
     }
+    var jahr=(q.match(/\b20\d\d\b/)||[])[0];
+    if(jahr&&m.jahreskalender&&m.jahreskalender[jahr]&&!arten.length)return '<p><a href="/muell.html?jahr='+jahr+'&amp;ot='+encodeURIComponent(ot)+'#abfallkalender">Müllkalender '+jahr+' · '+esc(ot)+'</a></p><a href="'+esc(m.jahreskalender[jahr].replace('ot=Alle','ot='+encodeURIComponent(ot)))+'">RESO-Original öffnen</a>';
     var alle = !arten.length; if (alle) arten = ARTEN.slice(0, 4);
     // Alle kommenden Abholungen nach Datum aufsteigend (gleiche Tage zusammengefasst)
     var grenze = plus(heute(), alle ? 28 : 120), tage = {}, leer = [];
@@ -185,6 +187,12 @@
     laden().then(function () {
       var h = null;
       if (!/grünschnitt|gruenschnitt|bauhof/i.test(q) && /müll|muell|abfall|abfuhr|tonne|sack|säcke|saecke|papier|biotonne|bio-?tonne|restmüll|restmuell|rest-?müll|gelbe?r? sa|sperrmüll|schadstoff|sonderabfall/i.test(q)) h = muellAntwort(q);
+      if (!h && /\btennis\b|\btc bad k[öo]nig/i.test(q) && !/tischtennis|ergebnisse|gewonnen|verloren/i.test(q)) {
+        var te=(data.tennis||[]).filter(function(x){return x.date>=heute()});
+        if(te.length)h='<p><strong>🎾 TC Bad König · Nächste Spiele</strong></p><ul>'+te.slice(0,8).map(function(x){return '<li>'+esc(deDatum(x.date))+', '+esc(x.time)+' Uhr · '+esc(x.team)+' · '+esc(x.home)+' – '+esc(x.away)+' · '+esc(x.ort||'')+'</li>'}).join('')+'</ul><p><a href="/sport.html#sp-tennis">Zum Tennis-Spielplan</a></p>';
+      }
+      if (!h && heute()<='2026-12-31' && /silvester|31\.12\./i.test(q) && /öffn|geöffnet|einkauf|auf |rewe|edeka|rossmann/i.test(q))h='<p>Am 31.12. öffnet REWE von 7 bis 14 Uhr. EDEKA Löwe und ROSSMANN öffnen von 8 bis 14 Uhr, die Backecke Straßner von 7 bis 12 Uhr. Rathaus und Therme sind geschlossen.</p><a href="/aktuell.html#silvester-oeffnungszeiten-2026">Sonderöffnungszeiten an Silvester</a>';
+      if (!h && heute()<='2027-01-03' && /rathaus|stadtverwaltung|standesamt|einwohnermelde|passamt/i.test(q) && /öffn|geöffnet|zeiten|geschlossen|auf\b|jahren|notdienst|wann|silvester/i.test(q))h='<p>Die Stadtverwaltung hat bis einschließlich 1. Januar geschlossen. Am 28., 29. und 30. Dezember bieten Standesamt sowie Einwohnermelde- und Passamt von 10 bis 12 Uhr Notdienst an. Regulär geöffnet ab 4. Januar.</p><a href="/aktuell.html#service-2026-12-24-rathaus-therme">Rathaus zwischen den Jahren</a>';
       if (!h) h = ttAntwort(q);
       if (!h) h = ergebnisAntwort(q);
       if (!h && !/handball/i.test(q) && !/gespielt|ergebnis|ausgang|gewonnen|verloren|letzte|vergangen|tabelle|torsch/i.test(q)) h = spieleAntwort(q);

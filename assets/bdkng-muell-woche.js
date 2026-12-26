@@ -36,6 +36,9 @@ fetch('/data/muell.json',{cache:'no-cache'}).then(function(r){return r.json()}).
    draw();plan();
  }
  if(form){
+  var param=new URLSearchParams(location.search);
+  if(ots.indexOf(param.get('ot'))>=0)cur=param.get('ot');
+  if(Object.keys(d.jahreskalender||{}).indexOf(param.get('jahr'))>=0)year.value=param.get('jahr');
   district.addEventListener('change',function(){change(district.value)});
   year.addEventListener('change',plan);
   form.addEventListener('submit',function(e){e.preventDefault();plan();result.querySelector('details')?.setAttribute('open','');result.focus();result.scrollIntoView({block:'center'})});
