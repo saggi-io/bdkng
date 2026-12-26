@@ -18,6 +18,7 @@
  function wertung(ol,liste){liste.forEach(function(w,i){var li=el('li',w[0]==='Emma Aicher'?'emma':'');var p=1+liste.filter(function(x){return x[2]>w[2]}).length;li.value=p;li.append(el('i',null,p),el('span',null,w[0]),el('b',null,w[2]+(ol.id?T('punkte'):'')));ol.append(li)})}
  function leer(){[].forEach.call(arguments,function(i){$(i).textContent=''})}
  function weg(r){var s=(B.status||{})[r.id]||{};if(s.neu&&s.neu!==r.datum)return T('versch',{d:tag(s.neu,{day:'numeric',month:'long'})});if(s.art==='verschoben'&&!s.neu)return T('verschoben');return r.status==='abgesagt'||s.art==='abgesagt'?T('abgesagt'):''}
+function sender(r){var s=(B.tv||{})[r.id];return s&&s.length?' '+T('live')+s.join(', ')+'.':''}
 function bericht(){
  leer('bpunkte','blinks','ltab','high');var H=B.highlights||[];$('hlb').hidden=!H.length;H.forEach(function(x){if(!/^https:\/\//.test(x.url))return;var t=x[L]||x.de,li=el('li'),a=el('a',null,t[0]);a.href=x.url;a.rel='noopener';li.append(a,el('p',null,t[1]),el('small',null,x.quelle+' · '+tag(x.datum,{day:'numeric',month:'long'})));$('high').append(li)});var b=B.bericht,p=b&&(b.punkte[L]||b.punkte.de);$('bericht').hidden=!p;
  if(p){$('btitel').textContent=T(b.phase==='nach'?'nach':'vor')+b.ort;p.forEach(function(x){var k=el('div');k.append(el('dt',null,x[0]),el('dd',null,x[1]));$('bpunkte').append(k)});
@@ -49,9 +50,9 @@ function zeichnen(){
    wbox(n);
    $('wann').textContent=T(n.disziplin)+T('in_')+n.ort+', '+tag(n.datum,{weekday:'long',day:'numeric',month:'long'})+(n.zeiten?', '+zeit(n.zeiten[0]):'');
    var z2=n.zeiten&&n.zeiten[1]?T('lauf2',{z:n.zeiten[1]}):'',r=Math.floor((berlin(n.datum,n.zeiten?n.zeiten[0]:'00:00')-jetzt)/1000);
-   if(r<=0){$('uhr').hidden=true;$('hinweis').textContent=T('heute')+' '+z2;return}
+   if(r<=0){$('uhr').hidden=true;$('hinweis').textContent=T('heute')+' '+z2+sender(n);return}
    $('uhr').hidden=false;var t=Math.floor(r/86400);$('t').textContent=t;$('t').nextSibling.textContent=T(t===1?'tag':'tage');$('h').textContent=Math.floor(r%86400/3600);$('m').textContent=Math.floor(r%3600/60);$('s').textContent=r%60;
-   $('hinweis').textContent=n.zeiten?z2+'Gemma, Emma!':T('offen');
+   $('hinweis').textContent=(n.zeiten?z2+'Gemma, Emma!':T('offen'))+sender(n);
   }
   tick();uhr=setInterval(tick,1000);
  }

@@ -26,6 +26,7 @@ CSS=f'''@font-face{{font-family:K;font-weight:400;src:url({S}kanit-400-normal.wo
 .u{{position:absolute;left:60px;right:60px;top:calc(var(--h) + 80px)}}h1{{font:italic 900 104px/.98 K;letter-spacing:-2px}}h1.s{{font-size:72px}}h1 b{{color:#0B4DA2;font-weight:900}}
 .kurs{{position:absolute;right:30px;top:calc(var(--h) + 62px);width:300px;height:calc(1330px - var(--h) - 62px - 170px)}}
 .z{{display:flex;gap:20px;margin-top:26px;width:660px}}.z div{{background:#071231;color:#fff;border-radius:16px;padding:14px 26px 18px;flex:1;font-size:29px}}.z b{{display:block;font:italic 900 76px/1 K;color:#FFE500;margin-top:4px}}
+.tv{{font:600 34px/1.2 K;color:#0B4DA2;margin-top:16px;width:660px}}
 .f{{position:absolute;left:60px;right:52px;bottom:36px;display:flex;align-items:center;justify-content:space-between;color:#0B4DA2;font-size:46px}}
 .st{{color:#C81E33;border:5px solid #C81E33;border-radius:12px;text-align:center;font:italic 900 36px/1.1 K;padding:9px 20px 11px;transform:rotate(-4deg);background:#fff}}.st i{{display:block;font:400 24px/1.2 K}}
 .gross{{position:absolute;left:50%;top:calc(var(--h) + 190px);transform:translate(-50%,-50%) rotate(-8deg);background:#fff;color:#C81E33;border:16px solid #C81E33;border-radius:28px;font:italic 900 176px/.95 K;padding:22px 46px 30px;white-space:nowrap;text-align:center}}.gross i{{display:block;font:italic 900 68px/1.2 K;color:#071231}}
@@ -62,7 +63,7 @@ def bau(k):
         t=k.get('zeiten') or []
         zt=''.join(f'<div>{i+1}. Durchgang<b>{e(x)}</b></div>' if len(t)>1 else f'<div>Start<b>{e(x)}</b></div>' for i,x in enumerate(t))
         lang=len(k['ort']);gr=104 if lang<=11 else 86 if lang<=13 else 68 if lang<=17 else 54
-        inhalt=f'<h1>{e(k["disziplin"])}<br><b style="font-size:{gr}px;white-space:nowrap">in {e(k["ort"])}</b></h1>'+(f'<div class="z">{zt}</div>' if zt else '')
+        inhalt=f'<h1>{e(k["disziplin"])}<br><b style="font-size:{gr}px;white-space:nowrap">in {e(k["ort"])}</b></h1>'+(f'<div class="z">{zt}</div>' if zt else '')+(f'<p class="tv">Live: {e(", ".join(k["tv"]))}</p>' if k.get('tv') else '')
     extra=''
     if typ=='start':
         kopf=f'<div class="foto">{foto}</div><div class="name">GEMMA<b>EMMA!</b></div><div class="tag">Wir sind da!</div>{rund}'
@@ -77,6 +78,7 @@ def bau(k):
         zeilen=''.join(f'<tr class="{"e" if z[2] in ("1.","2.","3.") else ""}"><td>{e(z[0])}</td><td>{e(z[1])}</td><td>{e(z[2])}</td></tr>' for z in k['zeilen'])
         inhalt=f'<style>.u{{top:calc(var(--h) + 72px)}}.sais{{font-size:37px;margin:0}}.sais td{{padding:9px 16px}}.sais td:first-child{{font:400 34px/1 K;width:130px}}.sais td:last-child{{font:italic 900 42px/1 K;color:#071231}}.rund{{top:calc(var(--h) - 250px)}}</style><table class="sais">{zeilen}</table><p class="q" style="font:600 31px/1.3 K;color:#0B4DA2">{e(k["fazit"])}</p><p class="q" style="margin-top:4px">{e(k["quelle"])}</p>'
     if typ not in('ergebnis','start','news','saison'): kopf=kurs(k['disziplin']=='Slalom')+kopf
+    if k.get('vorab'): kopf=kopf.replace(e(datum(k['datum'])),'Morgen, '+e(datum(k['datum']).split(', ')[1]))
     if typ=='abgesagt': extra='<div class="gross">ABGESAGT</div>'
     if typ=='verschoben': extra=f'<div class="gross" style="font-size:118px">VERSCHOBEN<i>{e("auf "+datum(k["neu"])) if k.get("neu") else "neuer Termin folgt"}</i></div>'
     if k.get('muster'): extra+='<div style="position:absolute;left:0;top:0;background:#C81E33;color:#fff;font-size:28px;padding:8px 22px">MUSTER</div>'

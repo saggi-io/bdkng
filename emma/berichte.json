@@ -170,5 +170,17 @@
     "Modemärket Bogner gör Emma till varumärkesambassadör."
    ]
   }
- ]
+ ],
+ "tv": {
+  "131608": [
+   "ZDF",
+   "ORF 1",
+   "SRF zwei"
+  ],
+  "131609": [
+   "ZDF",
+   "ORF 1",
+   "SRF zwei"
+  ]
+ }
 }

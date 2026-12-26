@@ -27,8 +27,8 @@
    "id": "saison-bisher-2026-12",
    "zeit": "2026-12-26T21:30:00+01:00",
    "rennen": "",
-   "frei": false,
-   "text": "Emmas Saison bisher: 10 Rennen, 1 Sieg, 2 Podestplätze. 🎿\n\nHighlights: Platz 1 im Slalom in Levi und Platz 3 im Riesenslalom in Sölden. Im Gesamtweltcup liegt sie mit 340 Punkten auf Platz 2 (Stand 23.12.).\n\nWas war dein Lieblingsrennen? Alle Ergebnisse und Wertungen: emma.bdkng.de\n\nFoto: Sölden, dort begann die Saison. Fotonachweis: im Bild und auf emma.bdkng.de/fotos.html\n\n#gemmaemma #emmaaicher #skiweltcup"
+   "frei": true,
+   "text": "Emmas Saison bisher: 10 Rennen, 1 Sieg, 2 Podestplätze, 2 Ausfälle. 🎿\n\nHighlights: Platz 1 im Slalom in Levi und Platz 3 im Riesenslalom in Sölden. Pech hatte sie im Super-G: In Beaver Creek und St. Moritz ist sie ausgeschieden. Vier weitere Rennen wurden abgesagt. Im Gesamtweltcup liegt sie mit 340 Punkten auf Platz 2 (Stand 23.12.).\n\nWas war dein Lieblingsrennen? Alle Ergebnisse und Wertungen: emma.bdkng.de\n\nFoto: Sölden, dort begann die Saison. Fotonachweis: im Bild und auf emma.bdkng.de/fotos.html\n\n#gemmaemma #emmaaicher #skiweltcup"
   },
   {
    "id": "2026-12-27-start",
@@ -42,15 +42,18 @@
    "zeit": "2026-12-28T08:00:00+01:00",
    "rennen": "131608",
    "frei": true,
-   "text": "Heute ist Renntag! 🎿\n\nRiesenslalom in Gosau: 1. Durchgang 10:00 Uhr, 2. Durchgang 13:00 Uhr. let’s have some fuuuuuuun!\n\nWo landet Emma heute? Schreib deinen Tipp in die Kommentare!\n\nAlles zum Rennen: emma.bdkng.de\n\nFoto: Blick vom Hornspitz nach Gosau von Karl Posch, CC BY-SA 4.0 (Wikimedia Commons), bearbeitet\n\n#gemmaemma #emmaaicher #skiweltcup #gosau"
+   "text": "Heute ist Renntag! 🎿\n\nRiesenslalom in Gosau: 1. Durchgang 10:00 Uhr, 2. Durchgang 13:00 Uhr. let’s have some fuuuuuuun!\n\n📺 Live: 1. Durchgang im ZDF-Livestream, ORF 1 und SRF zwei, 2. Durchgang im ZDF, ORF 1 und SRF zwei.\n\nWo landet Emma heute? Schreib deinen Tipp in die Kommentare!\n\nAlles zum Rennen: emma.bdkng.de\n\nFoto: Blick vom Hornspitz nach Gosau von Karl Posch, CC BY-SA 4.0 (Wikimedia Commons), bearbeitet\n\n#gemmaemma #emmaaicher #skiweltcup #gosau"
   },
   {
    "id": "2026-12-29-slalom",
    "zeit": "2026-12-29T08:00:00+01:00",
    "rennen": "131609",
    "frei": true,
-   "text": "Gosau, Tag 2: Heute ist Slalom! 🎿\n\n1. Durchgang 10:00 Uhr, 2. Durchgang 13:00 Uhr. let’s have some fuuuuuuun!\n\nWer drückt mit die Daumen? Alles zum Rennen: emma.bdkng.de\n\nFoto: Blick vom Hornspitz nach Gosau von Karl Posch, CC BY-SA 4.0 (Wikimedia Commons), bearbeitet\n\n#gemmaemma #emmaaicher #skiweltcup #gosau"
+   "text": "Gosau, Tag 2: Heute ist Slalom! 🎿\n\n1. Durchgang 10:00 Uhr, 2. Durchgang 13:00 Uhr. let’s have some fuuuuuuun!\n\n📺 Live: 1. Durchgang im ZDF-Livestream, ORF 1 und SRF zwei, 2. Durchgang im ZDF, ORF 1 und SRF zwei.\n\nWer drückt mit die Daumen? Alles zum Rennen: emma.bdkng.de\n\nFoto: Blick vom Hornspitz nach Gosau von Karl Posch, CC BY-SA 4.0 (Wikimedia Commons), bearbeitet\n\n#gemmaemma #emmaaicher #skiweltcup #gosau"
   }
  ],
- "ankuendigung_frei": false
+ "ankuendigung_frei": true,
+ "ohne_vorab": [
+  "131608"
+ ]
 }
