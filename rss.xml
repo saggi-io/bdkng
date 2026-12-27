@@ -56,13 +56,6 @@
       <category>aktuell</category>
     </item>
     <item>
-      <title>WETTER · Die nächsten 3 Tage</title>
-      <link>https://bdkng.de/wetter.html#2026-12-25-wetter</link>
-      <guid isPermaLink="true">https://bdkng.de/wetter.html#2026-12-25-wetter</guid>
-      <pubDate>Fri, 25 Dec 2026 19:00:00 +0100</pubDate>
-      <category>wetter</category>
-    </item>
-    <item>
       <title>Jahresabschluss in der KULTurGARAGE33</title>
       <link>https://bdkng.de/termine.html#hk-2026-12-25-858186721</link>
       <guid isPermaLink="true">https://bdkng.de/termine.html#hk-2026-12-25-858186721</guid>
@@ -81,34 +74,6 @@
       <link>https://bdkng.de/termine.html#2026-12-25-termine</link>
       <guid isPermaLink="true">https://bdkng.de/termine.html#2026-12-25-termine</guid>
       <pubDate>Fri, 25 Dec 2026 10:00:00 +0100</pubDate>
-      <category>termine</category>
-    </item>
-    <item>
-      <title>Frohe Weihnachten, Bad König!</title>
-      <link>https://bdkng.de/aktuell.html#weihnachtsgruss-2026</link>
-      <guid isPermaLink="true">https://bdkng.de/aktuell.html#weihnachtsgruss-2026</guid>
-      <pubDate>Thu, 24 Dec 2026 10:58:00 +0100</pubDate>
-      <category>aktuell</category>
-    </item>
-    <item>
-      <title>Weihnachten: Ärztlicher Bereitschaftsdienst und Notapotheken</title>
-      <link>https://bdkng.de/wichtig.html#service-2026-12-24-notdienst</link>
-      <guid isPermaLink="true">https://bdkng.de/wichtig.html#service-2026-12-24-notdienst</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0100</pubDate>
-      <category>wichtig</category>
-    </item>
-    <item>
-      <title>Bus und Bahn über Weihnachten: Fahrten vorher prüfen</title>
-      <link>https://bdkng.de/verkehr.html#service-2026-12-24-mobilitaet</link>
-      <guid isPermaLink="true">https://bdkng.de/verkehr.html#service-2026-12-24-mobilitaet</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0100</pubDate>
-      <category>verkehr</category>
-    </item>
-    <item>
-      <title>Weihnachtsgottesdienste in Bad König und den Ortsteilen</title>
-      <link>https://bdkng.de/termine.html#service-2026-12-24-gottesdienste</link>
-      <guid isPermaLink="true">https://bdkng.de/termine.html#service-2026-12-24-gottesdienste</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0100</pubDate>
       <category>termine</category>
     </item>
     <item>
@@ -215,6 +180,34 @@
       <guid isPermaLink="true">https://bdkng.de/aktuell.html#q-2026-12-18-mo725803354</guid>
       <pubDate>Fri, 18 Dec 2026 07:00:00 +0100</pubDate>
       <category>aktuell</category>
+    </item>
+    <item>
+      <title>Gegen Branchentrend: Ober-Kinziger Malerbetrieb Ballheimer wächst weiter</title>
+      <link>https://bdkng.de/aktuell.html#medien-2026-12-17-135693338</link>
+      <guid isPermaLink="true">https://bdkng.de/aktuell.html#medien-2026-12-17-135693338</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 +0100</pubDate>
+      <category>aktuell</category>
+    </item>
+    <item>
+      <title>Wie die evangelische Kirchengemeinde Zell den Brückenarbeitern dankt</title>
+      <link>https://bdkng.de/verkehr.html#medien-2026-12-17-165007835</link>
+      <guid isPermaLink="true">https://bdkng.de/verkehr.html#medien-2026-12-17-165007835</guid>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 +0100</pubDate>
+      <category>verkehr</category>
+    </item>
+    <item>
+      <title>Haltverbot in der Straße Am Rosengarten wegen Autokran</title>
+      <link>https://bdkng.de/verkehr.html#stadtverkehr-543235581</link>
+      <guid isPermaLink="true">https://bdkng.de/verkehr.html#stadtverkehr-543235581</guid>
+      <pubDate>Mon, 14 Dec 2026 09:20:00 +0100</pubDate>
+      <category>verkehr</category>
+    </item>
+    <item>
+      <title>Weihnachts- und Silvesterbuffet in der Wacht am Rhein</title>
+      <link>https://bdkng.de/genuss.html#wacht-rhein-festtagsbuffets-2026</link>
+      <guid isPermaLink="true">https://bdkng.de/genuss.html#wacht-rhein-festtagsbuffets-2026</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0100</pubDate>
+      <category>genuss</category>
     </item>
   </channel>
 </rss>
