@@ -1,0 +1,41 @@
+{
+ "rubrik": "muell",
+ "titel": "Welche Tonne ist diese Woche dran?",
+ "ueber": "So. 27.12. · 19:04 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Biotonne – Dienstag, 29.12.",
+   "e": "🟤"
+  },
+  {
+   "t": "überall (Kernstadt und alle Ortsteile)",
+   "e": "📍"
+  },
+  {
+   "t": "Gelbe Säcke – Mittwoch, 30.12.",
+   "e": "🟡"
+  },
+  {
+   "t": "nur in: Kernstadt, Kimbach",
+   "e": "📍"
+  },
+  {
+   "t": "Danach: Nächste Woche (04.01.–10.01.)",
+   "e": "📆"
+  },
+  {
+   "t": "Restmüll – Mittwoch, 06.01.",
+   "e": "⚫"
+  },
+  {
+   "t": "nur in: Kernstadt, Kimbach, Momart, Zell",
+   "e": "📍"
+  },
+  {
+   "t": "Papier – Donnerstag, 07.01.",
+   "e": "🔵"
+  }
+ ],
+ "quelle": "RESO Odenwald, Stadt Bad König"
+}
