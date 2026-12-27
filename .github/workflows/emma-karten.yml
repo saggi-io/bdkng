@@ -1,7 +1,7 @@
 name: GEMMA EMMA Karten rendern
 on:
   push:
-    paths: ['data/emma-karten/**.json', 'tools/emma_karte.py', 'tools/emma_dynamik.py', 'tools/emma/**']
+    paths: ['data/emma-karten/**.json', 'tools/emma_karte.py', 'tools/emma_dynamik.py', 'tools/emma_story.py', 'tools/emma/**']
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,6 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: command -v convert || (sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick)
       - run: python3 tools/emma_karte.py
+      - run: python3 tools/emma_story.py
       - run: |
           git config user.name "bdkng-bot"
           git config user.email "bot@bdkng.de"
