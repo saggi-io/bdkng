@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-27-muell",
+    "checked": "2026-12-27",
+    "zeit": "19:04",
+    "valid_until": "2027-01-04",
+    "categories": [
+      "muell"
+    ],
+    "title": "MÜLL · Diese Woche in Bad König",
+    "paragraphs": [
+      "Biotonne – Dienstag, 29.12.  überall (Kernstadt und alle Ortsteile)",
+      "Gelbe Säcke – Mittwoch, 30.12.  nur in: Kernstadt, Kimbach",
+      "Danach: Nächste Woche (04.01.–10.01.)",
+      "Restmüll – Mittwoch, 06.01.  nur in: Kernstadt, Kimbach, Momart, Zell",
+      "Papier – Donnerstag, 07.01.  nur in: Gumpersberg, Momart, Nieder-Kinzig, Ober-Kinzig, Zell",
+      "Restmüll – Freitag, 08.01.  nur in: Gumpersberg, Nieder-Kinzig, Ober-Kinzig",
+      "Gelbe Säcke – Samstag, 09.01.  nur in: Etzen-Gesäß, Fürstengrund, Gumpersberg, Momart, Nieder-Kinzig, Ober-Kinzig, Zell",
+      "Behälter und Säcke laut RESO am Abfuhrtag ab 06:00 Uhr bereitstellen."
+    ],
+    "source": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2026",
+    "url": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2026"
+  },
+  {
     "id": "2026-12-27-wetter",
     "checked": "2026-12-27",
     "zeit": "19:00",
@@ -411,26 +433,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/weihnachtskugel-wettbewerb-der-cws-7486105",
     "zeit": "12:00"
-  },
-  {
-    "id": "2026-12-20-muell",
-    "checked": "2026-12-20",
-    "zeit": "19:04",
-    "valid_until": "2026-12-28",
-    "categories": [
-      "muell"
-    ],
-    "title": "MÜLL · Diese Woche in Bad König",
-    "paragraphs": [
-      "Restmüll – Montag, 21.12.  nur in: Etzen-Gesäß, Fürstengrund",
-      "Gelbe Säcke – Donnerstag, 24.12.  nur in: Etzen-Gesäß, Fürstengrund, Gumpersberg, Momart, Nieder-Kinzig, Ober-Kinzig, Zell",
-      "Danach: Nächste Woche (28.12.–03.01.)",
-      "Biotonne – Dienstag, 29.12.  überall (Kernstadt und alle Ortsteile)",
-      "Gelbe Säcke – Mittwoch, 30.12.  nur in: Kernstadt, Kimbach",
-      "Behälter und Säcke laut RESO am Abfuhrtag ab 06:00 Uhr bereitstellen. Für Montag also schon heute Abend rausstellen."
-    ],
-    "source": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2026",
-    "url": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2026"
   },
   {
     "id": "medien-2026-12-20-138317796",
