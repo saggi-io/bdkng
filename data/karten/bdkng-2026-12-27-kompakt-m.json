@@ -1,0 +1,24 @@
+{
+ "rubrik": "aktuell",
+ "titel": "Heute früh in Bad König: 3 Neuigkeiten",
+ "ueber": "So. 27.12. · 07:30 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Wetter heute: Regen, 4 bis 7 °C, ca. 2 l/m² Regen",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "TSG-Silvesterturnier heute · G-Jugend um 09:30 Uhr und E-Jugend um 13:00 Uhr im Sportzentrum Bad König. Kommt zum Anfeuern!",
+   "r": "sport",
+   "k": "Sport"
+  },
+  {
+   "t": "Heute",
+   "r": "termine",
+   "k": "Termine"
+  }
+ ],
+ "quelle": "BDKNG"
+}
