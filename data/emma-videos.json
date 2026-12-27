@@ -1,0 +1,40 @@
+{
+ "hinweis": "Videos für Facebook, Instagram und TikTok (über Buffer). Gepostet wird nur, was frei=true hat, bis 3 Stunden nach zeit. Dateien in emma/videos.",
+ "videos": [
+  {
+   "id": "emmas-weg-1",
+   "zeit": "2026-12-30T18:00:00+01:00",
+   "frei": true,
+   "video": "emmas-weg-1.mp4",
+   "text": "Wie wird man so schnell? 👀 Emmas Weg, Teil 1 von 5: Alles beginnt in Schweden.\n\nVom Kindergarten auf die Ski, dann in die Schweiz und zurück nach Schweden aufs Skigymnasium.\n\nWusstest du, dass Emma in Schweden geboren ist?\n\nMehr zu Emma: emma.bdkng.de\n\n#gemmaemma #emmaaicher #skiweltcup #skialpin"
+  },
+  {
+   "id": "emmas-weg-2",
+   "zeit": "2026-12-31T18:00:00+01:00",
+   "frei": true,
+   "video": "emmas-weg-2.mp4",
+   "text": "Neues Land, neue Schule, neues Team. Emmas Weg, Teil 2 von 5: Neustart mit 16. 🏔️\n\nSie fährt zur WM, bevor sie auch nur ein einziges Weltcuprennen bestritten hat. Und kommt mit Bronze nach Hause!\n\nHättest du dich das mit 17 getraut?\n\nMehr zu Emma: emma.bdkng.de\n\n#gemmaemma #emmaaicher #skiweltcup #skialpin"
+  },
+  {
+   "id": "emmas-weg-3",
+   "zeit": "2027-01-01T18:00:00+01:00",
+   "frei": true,
+   "video": "emmas-weg-3.mp4",
+   "text": "Startnummer 60? Klingt hoffnungslos. 😏 Emmas Weg, Teil 3 von 5.\n\nWas Emma in Levi daraus gemacht hat und warum es danach Silber geregnet hat, siehst du im Video.\n\nSeit wann bist du Fan?\n\nMehr zu Emma: emma.bdkng.de\n\n#gemmaemma #emmaaicher #skiweltcup #skialpin"
+  },
+  {
+   "id": "emmas-weg-4",
+   "zeit": "2027-01-02T18:00:00+01:00",
+   "frei": true,
+   "video": "emmas-weg-4.mp4",
+   "text": "Drei Hundertstel. So knapp war Emmas erster Weltcupsieg! ⏱️ Emmas Weg, Teil 4 von 5.\n\nKvitfjell, La Thuile, St. Moritz, Soldeu: Welcher Sieg ist dein Favorit?\n\nMehr zu Emma: emma.bdkng.de\n\n#gemmaemma #emmaaicher #skiweltcup #skialpin"
+  },
+  {
+   "id": "emmas-weg-5",
+   "zeit": "2027-01-03T18:00:00+01:00",
+   "frei": true,
+   "video": "emmas-weg-5.mp4",
+   "text": "Olympia-Silber, noch mal Silber und Sportlerin des Jahres. 🥈🥈🏆 Emmas Weg, Teil 5 von 5.\n\nDie Fortsetzung fährt Emma gerade selbst. let’s have some fuuuuuuun!\n\nWas traust du ihr diese Saison noch zu?\n\nMehr zu Emma: emma.bdkng.de\n\n#gemmaemma #emmaaicher #skiweltcup #skialpin"
+  }
+ ]
+}
