@@ -1,5 +1,22 @@
 [
   {
+    "id": "hk-2026-12-27-891206715",
+    "checked": "2026-12-27",
+    "valid_until": "2027-01-10",
+    "categories": [
+      "verkehr",
+      "aktuell"
+    ],
+    "title": "Odenwaldbahn: Sperrung zwischen Bad König und Michelstadt",
+    "paragraphs": [
+      "Wegen der Bauarbeiten an der Zeller Brücke ist die Odenwaldbahn von Montag, 4. Januar, bis Samstag, 9. Januar 2027, zwischen Bad König und Michelstadt gesperrt. In diesem Abschnitt ist ein Schienenersatzverkehr mit Bussen vorgesehen.",
+      "Bitte bei der Reiseplanung zusätzliche Fahrzeit und mögliche Umstiege berücksichtigen. Aktuelle Fahrzeiten und Haltestellen vor der Fahrt bei VIAS oder im RMV-Fahrplan prüfen."
+    ],
+    "source": "Odenwaldkreis / Hessen Mobil",
+    "url": "https://www.odenwaldkreis.de/de/dienstleistungen/verkehr/strassensperrungen/",
+    "zeit": "08:50"
+  },
+  {
     "id": "2026-12-26-wetter",
     "checked": "2026-12-26",
     "zeit": "19:00",
