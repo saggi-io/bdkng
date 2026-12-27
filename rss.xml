@@ -7,6 +7,13 @@
     <language>de-de</language>
     <atom:link href="https://bdkng.de/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>MÜLL · Diese Woche in Bad König</title>
+      <link>https://bdkng.de/muell.html#2026-12-27-muell</link>
+      <guid isPermaLink="true">https://bdkng.de/muell.html#2026-12-27-muell</guid>
+      <pubDate>Sun, 27 Dec 2026 19:04:00 +0100</pubDate>
+      <category>muell</category>
+    </item>
+    <item>
       <title>WETTER · Die nächsten 3 Tage</title>
       <link>https://bdkng.de/wetter.html#2026-12-27-wetter</link>
       <guid isPermaLink="true">https://bdkng.de/wetter.html#2026-12-27-wetter</guid>
@@ -152,13 +159,6 @@
       <guid isPermaLink="true">https://bdkng.de/aktuell.html#medien-2026-12-21-166080125</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
       <category>aktuell</category>
-    </item>
-    <item>
-      <title>MÜLL · Diese Woche in Bad König</title>
-      <link>https://bdkng.de/muell.html#2026-12-20-muell</link>
-      <guid isPermaLink="true">https://bdkng.de/muell.html#2026-12-20-muell</guid>
-      <pubDate>Sun, 20 Dec 2026 19:04:00 +0100</pubDate>
-      <category>muell</category>
     </item>
     <item>
       <title>Handball: Frauen der HSG Odenwald bleiben im Bezirksoberliga-Titelkampf dabei</title>
