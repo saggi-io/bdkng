@@ -158,21 +158,6 @@
     ]
   },
   {
-    "id": "2026-12-25-wetter",
-    "checked": "2026-12-25",
-    "zeit": "19:00",
-    "valid_until": "2026-12-28",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Samstag, 26.12.: bedeckt, 8 bis 11 °C  Sonntag, 27.12.: leichter Regen, 5 bis 9 °C, Regenrisiko 100 % (ca. 2 l/m²)  Montag, 28.12.: leichter Regen, 2 bis 7 °C, Regenrisiko 100 % (ca. 3 l/m²)"
-    ],
-    "source": "Wetter Bad König – wetter-badkoenig.de",
-    "url": "https://bdkng.de"
-  },
-  {
     "id": "hk-2026-12-25-858186721",
     "checked": "2026-12-25",
     "valid_until": "2027-01-04",
@@ -223,75 +208,6 @@
     ],
     "source": "Stadt Bad König, Veranstaltungskalender",
     "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/"
-  },
-  {
-    "id": "weihnachtsgruss-2026",
-    "title": "Frohe Weihnachten, Bad König!",
-    "categories": [
-      "aktuell"
-    ],
-    "checked": "2026-12-24",
-    "valid_until": "2026-12-26",
-    "paragraphs": [
-      "24 Türchen Heimat liegen hinter uns. Danke, dass ihr mitgerätselt, Erinnerungen geteilt und uns eure Geschichten aus Bad König und den Stadtteilen geschickt habt.",
-      "Wir wünschen euch und euren Lieben ein frohes Weihnachtsfest, Zeit füreinander und viele schöne Momente. Ein besonderer Gruß geht an alle, die über die Feiertage für uns im Einsatz sind.",
-      "Wir sind Bad König. Gemeinsam sind wir BDKNG."
-    ],
-    "source": "Wir sind Bad König · BDKNG – Weihnachtskarte",
-    "url": "https://bdkng.de/assets/weihnachtsgruss26.png",
-    "zeit": "10:58"
-  },
-  {
-    "id": "service-2026-12-24-gottesdienste",
-    "checked": "2026-12-24",
-    "valid_until": "2026-12-26",
-    "categories": [
-      "termine"
-    ],
-    "title": "Weihnachtsgottesdienste in Bad König und den Ortsteilen",
-    "paragraphs": [
-      "Heiligabend, 24.12.: 15 Uhr Familiengottesdienst mit Singspiel in der evangelischen Schlosskirche; 16 Uhr Krabbelgottesdienst im evangelischen Gemeindehaus; 17:30 Uhr Gottesdienst mit Krippenspiel in der evangelischen Kirche Zell; 18 Uhr Christvesper in der Schlosskirche sowie Heiligabend-Gottesdienst in Fürstengrund.",
-      "Katholisch in Bad König: 16 Uhr Kinderkrippenfeier und 22 Uhr Christmette.",
-      "25.12.: 9 Uhr katholische Heilige Messe; 9:30 Uhr evangelischer Festgottesdienst mit Abendmahl in der Schlosskirche. 26.12.: 9:30 Uhr evangelischer Weihnachtsgottesdienst in Bad König; 16 Uhr katholische Messe im syro-malabarischen Ritus in Bad König.",
-      "Quellen: Evangelische Gottesdienstsuche https://gottesdienste.sinnundsegen.de/bad-k%C3%B6nig · Stadtnachrichten, Ausgabe 50/2026 · Pfarrei Guter Hirte https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html?page=5"
-    ],
-    "source": "Evangelische Kirchengemeinden / Pfarrei Guter Hirte im Odenwaldkreis",
-    "url": "https://gottesdienste.sinnundsegen.de/bad-k%C3%B6nig",
-    "kompakt_skip": true
-  },
-  {
-    "id": "service-2026-12-24-notdienst",
-    "checked": "2026-12-24",
-    "valid_until": "2026-12-26",
-    "categories": [
-      "wichtig"
-    ],
-    "title": "Weihnachten: Ärztlicher Bereitschaftsdienst und Notapotheken",
-    "paragraphs": [
-      "Bei akuten, nicht lebensbedrohlichen Beschwerden außerhalb der Sprechzeiten, die nicht bis zur nächsten Sprechstunde warten können: 116117. Bei lebensbedrohlichen Notfällen: 112.",
-      "Die jeweils diensthabenden Apotheken findet ihr in der offiziellen Notdienstsuche der Bundesapothekerkammer: PLZ 64732 eingeben und gewünschten Tag auswählen. Die Dienste können sich kurzfristig ändern; vor der Fahrt bitte noch einmal prüfen.",
-      "Ärztlicher Bereitschaftsdienst: https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php"
-    ],
-    "source": "Bundesapothekerkammer / 116117",
-    "url": "https://www.aponet.de/notdienstsuche/64732-Bad-K%C3%B6nig",
-    "kompakt_skip": true
-  },
-  {
-    "id": "service-2026-12-24-mobilitaet",
-    "checked": "2026-12-24",
-    "valid_until": "2026-12-26",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Bus und Bahn über Weihnachten: Fahrten vorher prüfen",
-    "paragraphs": [
-      "Wer über die Feiertage mit Bus oder Odenwaldbahn unterwegs ist, sollte die Verbindung für den konkreten Reisetag in der Fahrplanauskunft prüfen. Es können Sonder- und Feiertagsfahrpläne gelten.",
-      "Bei garantiert mobil im Odenwaldkreis endet der Betrieb am 24.12. bereits um 15 Uhr; dies ist keine generelle Aussage über sämtliche Bus- und Bahnlinien.",
-      "Fahrpläne und Linien: https://www.odenwaldmobil.de/fahrplaene/ · Aktuelle Verkehrsmeldungen: https://www.odenwaldmobil.de/news/"
-    ],
-    "source": "OREG / Odenwaldmobil",
-    "url": "https://www.odenwaldmobil.de/nahverkehr/garantiert-mobil/",
-    "kompakt_skip": true
   },
   {
     "id": "service-2026-12-24-rathaus-therme",
