@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-27-wetter",
+    "checked": "2026-12-27",
+    "zeit": "19:00",
+    "valid_until": "2026-12-30",
+    "categories": [
+      "wetter"
+    ],
+    "title": "WETTER · Die nächsten 3 Tage",
+    "paragraphs": [
+      "Montag, 28.12.: leichter Regen, 3 bis 10 °C, Regenrisiko 66 % (ca. 2 l/m²)  Dienstag, 29.12.: bedeckt, 4 bis 7 °C  Mittwoch, 30.12.: leichter Regen, 5 bis 7 °C, Regenrisiko 100 % (ca. 2 l/m²)"
+    ],
+    "source": "Wetter Bad König – wetter-badkoenig.de",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "hand-2026-12-27-aerzte-feiertage",
     "checked": "2026-12-27",
     "zeit": "12:00",
