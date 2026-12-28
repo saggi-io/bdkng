@@ -1,6 +1,7 @@
 {
  "hinweis": "Beiträge für Facebook und Instagram. Gepostet wird nur, was frei=true hat. automatik_frei gilt für Ergebnisse, Absagen und Verschiebungen.",
  "automatik_frei": true,
+ "zwischenstand_frei": true,
  "posts": [
   {
    "id": "2026-11-14-slalom-ergebnis",

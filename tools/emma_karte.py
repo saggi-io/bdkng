@@ -60,6 +60,7 @@ def bau(k):
         if k.get('ausfall'): z.append(('–','Emma Aicher','Ausfall'))
         zeilen=''.join(f'<tr class="{"e" if n=="Emma Aicher" else ""}"><td>{p if p=="–" else str(p)+"."}</td><td>{e(n)}</td><td>{e(l)}</td></tr>' for p,n,l in z)
         inhalt=f'<h1 class="s">{e(k["disziplin"])}<br><b>in {e(k["ort"])}</b></h1><table>{zeilen}</table><p class="q">{e(k.get("quelle",""))}</p>'
+        if k.get('zwischen'): kopf=kopf.replace(e(datum(k['datum'])),'<span style="font-size:52px">Zwischenstand nach Lauf 1</span>')
     elif typ=='startnummer':
         t=k.get('zeiten') or []
         inhalt='<style>.kurs{display:none}</style>'+f'<div class="lz"><i>GER</i><b>{int(k["nr"])}</b><i>AICHER</i></div><div class="lr"><p>Emmas<br>Startnummer</p><h1 style="font-size:70px;margin-top:22px">{e(k["disziplin"])}<br><b style="font-size:{min(70,int(900/(len(k["ort"])+3)))}px;white-space:nowrap">in {e(k["ort"])}</b></h1>'+(f'<p class="tv" style="width:auto;font-size:40px">{e(t[0])} Uhr</p>' if t else '')+'</div>'
