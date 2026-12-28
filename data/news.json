@@ -55,30 +55,6 @@
     "kompakt_skip": true
   },
   {
-    "id": "hand-2026-12-22-690274492",
-    "checked": "2026-12-27",
-    "valid_until": "2026-12-27",
-    "categories": [
-      "sport"
-    ],
-    "title": "⚽🍻 KINNICHER BUDENZAUBER 2026 – DIE TEAMS STEHEN!💙🤍",
-    "paragraphs": [
-      "Na, wer von euch kann sich bei diesen Namen noch an die ein oder andere Geschichte erinnern? 😉",
-      "Für unseren Kinnicher Budenzauber haben wir fünf Mannschaftsnamen ausgewählt, die an vergangene Zeiten erinnern:",
-      "🟢 SG Birkenhöhe\n🟤 Trinkfreunde Holzwurm\n🔴 Schuhfreunde Heinrich Kunkelmann\n🟡 1. FC Mokkes\n🔵 Sportfreunde Pferdestall",
-      "Welche ehemaligen und aktiven Seniorenspieler für welches Team auflaufen, entscheidet das Los am Turnierabend selbst.",
-      "Wir freuen uns auf einen Abend voller Budenzauber, Wiedersehensfreude, sportlicher Überraschungen und jeder Menge Spaß. Ein Abend, an dem alte Geschichten wieder ausgepackt und hoffentlich viele neue geschrieben werden!",
-      "Auch abseits des Spielfeldes freuen wir uns auf viele bekannte Gesichter aus Bad König und Umgebung.",
-      "📅 Sonntag, 27.12.2026\n🕠 Ab 17:30 Uhr\n📍 Beim Hotte in de Ballsporthall\n🎟️ Eintritt frei!",
-      "Kommt vorbei und verbringt mit uns einen geselligen Abend im Zeichen der Kinnicher Fußballtradition! 💙🤍"
-    ],
-    "source": "TSG Bad König – Fußball (Facebook)",
-    "url": "https://www.facebook.com/share/p/1A2N77Wpmp/?mibextid=wwXIfr",
-    "zeit": "11:00",
-    "image": "https://bdkng.de/assets/social/kinnicher-budenzauber-2026.jpg",
-    "kompakt_skip": true
-  },
-  {
     "id": "hk-2026-12-27-891206715",
     "checked": "2026-12-27",
     "valid_until": "2027-01-10",
@@ -94,21 +70,6 @@
     "source": "Odenwaldkreis / Hessen Mobil",
     "url": "https://www.odenwaldkreis.de/de/dienstleistungen/verkehr/strassensperrungen/",
     "zeit": "08:50"
-  },
-  {
-    "id": "2026-12-26-wetter",
-    "checked": "2026-12-26",
-    "zeit": "19:00",
-    "valid_until": "2026-12-29",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Sonntag, 27.12.: leichter Regen, 4 bis 8 °C, Regenrisiko 91 % (ca. 2 l/m²)  Montag, 28.12.: leichter Regen, 3 bis 10 °C, Regenrisiko 100 % (ca. 6 l/m²)  Dienstag, 29.12.: bedeckt, 4 bis 7 °C"
-    ],
-    "source": "Wetter Bad König – wetter-badkoenig.de",
-    "url": "https://bdkng.de"
   },
   {
     "id": "tsg-silvesterturnier-2026",
@@ -529,37 +490,6 @@
     ],
     "source": "Bad Königer Stadtnachrichten (meinOrt)",
     "url": "https://meinort.de/bad-koenig/neues/feuerwehren-der-stadt-bad-koenig-2173-2026-51-0-56173932"
-  },
-  {
-    "id": "medien-2026-12-17-135693338",
-    "checked": "2026-12-17",
-    "valid_until": "2026-12-27",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Gegen Branchentrend: Ober-Kinziger Malerbetrieb Ballheimer wächst weiter",
-    "paragraphs": [
-      "In seinem Ober-Kinziger Malerfachbetrieb hat Mario Ballheimer zusätzliches Personal eingestellt. Wie das in einer Branche gelingt, die in schwierigerem Fahrwasser unterwegs ist."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/ober-kinzig-malerbetrieb-waechst-gegen-den-branchentrend-7369117",
-    "zeit": "14:00"
-  },
-  {
-    "id": "medien-2026-12-17-165007835",
-    "checked": "2026-12-17",
-    "valid_until": "2026-12-27",
-    "categories": [
-      "verkehr",
-      "aktuell"
-    ],
-    "title": "Wie die evangelische Kirchengemeinde Zell den Brückenarbeitern dankt",
-    "paragraphs": [
-      "Brücken bauen und Menschen zusammenbringen: Nach diesem Motto gab es nun bei der evangelischen Kirchengemeinde Zell ein gemeinsames Mittagessen der besonderen Art."
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/wie-zeller-kirchengemeinde-den-brueckenarbeitern-dankt-7471165",
-    "zeit": "13:00"
   },
   {
     "id": "stadtverkehr-543235581",
