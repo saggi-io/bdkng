@@ -7,6 +7,13 @@
     <language>de-de</language>
     <atom:link href="https://bdkng.de/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>TERMINE &amp; VERANSTALTUNGEN · Diese Woche</title>
+      <link>https://bdkng.de/termine.html#2026-12-28-termine</link>
+      <guid isPermaLink="true">https://bdkng.de/termine.html#2026-12-28-termine</guid>
+      <pubDate>Mon, 28 Dec 2026 09:20:00 +0100</pubDate>
+      <category>termine</category>
+    </item>
+    <item>
       <title>MÜLL · Diese Woche in Bad König</title>
       <link>https://bdkng.de/muell.html#2026-12-27-muell</link>
       <guid isPermaLink="true">https://bdkng.de/muell.html#2026-12-27-muell</guid>
@@ -49,13 +56,6 @@
       <category>sport</category>
     </item>
     <item>
-      <title>Hüttenzauber der TSG-Handballer auf der Piazza</title>
-      <link>https://bdkng.de/termine.html#tsg-handball-huettenzauber-2026</link>
-      <guid isPermaLink="true">https://bdkng.de/termine.html#tsg-handball-huettenzauber-2026</guid>
-      <pubDate>Sat, 26 Dec 2026 16:47:00 +0100</pubDate>
-      <category>termine</category>
-    </item>
-    <item>
       <title>Hallenfußball in Beerfelden – feuert die SG Bad König/Zell an!</title>
       <link>https://bdkng.de/sport.html#sg-hallenturnier-2027</link>
       <guid isPermaLink="true">https://bdkng.de/sport.html#sg-hallenturnier-2027</guid>
@@ -89,13 +89,6 @@
       <guid isPermaLink="true">https://bdkng.de/genuss.html#hk-2026-12-25-poseidon-feiertage</guid>
       <pubDate>Fri, 25 Dec 2026 10:52:00 +0100</pubDate>
       <category>genuss</category>
-    </item>
-    <item>
-      <title>TERMINE &amp; VERANSTALTUNGEN · Das Wochenende</title>
-      <link>https://bdkng.de/termine.html#2026-12-25-termine</link>
-      <guid isPermaLink="true">https://bdkng.de/termine.html#2026-12-25-termine</guid>
-      <pubDate>Fri, 25 Dec 2026 10:00:00 +0100</pubDate>
-      <category>termine</category>
     </item>
     <item>
       <title>Abschließende Worte zum Jahresende 2026</title>
