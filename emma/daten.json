@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-28T09:27:58.887+01:00",
+ "stand": "2026-12-28T11:28:00.614+01:00",
  "rennen": [
   {
    "id": "131577",
@@ -359,6 +359,12 @@
  },
  "news": [
   {
+   "titel": "Ski Alpin: Dürr und Aicher mit reichlich Rückstand",
+   "quelle": "Sportschau Wintersport",
+   "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+   "datum": "2026-12-28T09:46:14.000Z"
+  },
+  {
    "titel": "Straßer, Dürr, Aicher: Slalom-Asse vor Weihnachten im Aufwind",
    "quelle": "BR24 Sport",
    "url": "https://www.br.de/nachrichten/sport/ski-alpin-deutsches-slalomteam-rund-um-linus-strasser-und-emma-aicher-sorgt-fuer-lichtblick,VedqwNI",
@@ -381,12 +387,6 @@
    "quelle": "BR24 Sport",
    "url": "https://www.br.de/nachrichten/sport/ski-alpin-weltcup-live-nachtslalom-in-courchevel-im-livestream-und-im-free-tv,VdrqiR5",
    "datum": "2026-12-22T21:40:58.000Z"
-  },
-  {
-   "titel": "Ski alpin: Aicher fehlen drei Hundertstel zum Podest",
-   "quelle": "Sportschau Wintersport",
-   "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-   "datum": "2026-12-22T20:44:51.000Z"
   },
   {
    "titel": "Alte Muster, große Leidenschaft: DSV bleibt bei Aicher gelassen",
