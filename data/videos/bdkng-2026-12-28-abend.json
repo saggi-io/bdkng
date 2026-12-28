@@ -1,0 +1,57 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Mo. 28.12. · 18:30 Uhr",
+ "quelle": "Echo Online",
+ "zeilen": [
+  {
+   "t": "Termine dieser Woche – alle auf bdkng.de",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Was Bad Königer Lesesereihe 2027 bietet",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  }
+ ],
+ "morgen_ueber": "Di. 29.12.",
+ "morgen": [
+  [
+   "☁️",
+   "Wetter",
+   "Bedeckt, 5 bis 7 °C"
+  ],
+  [
+   "🗑️",
+   "Müll",
+   "Biotonne: mehrere Ortsteile"
+  ],
+  [
+   "📅",
+   "Termine",
+   "09:30 Uhr: TSG-Silvesterturnier der F-Jugend · 14:00 Uhr: TSG-Silvesterturnier der D-Jugend"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,71 € (Reichelsheim), Diesel ab 2,04 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
