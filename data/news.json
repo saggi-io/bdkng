@@ -1,5 +1,20 @@
 [
   {
+    "id": "hk-2026-12-28-144570614",
+    "checked": "2026-12-28",
+    "valid_until": "2027-01-07",
+    "categories": [
+      "termine"
+    ],
+    "title": "Kinder-Workshop: Flammenfärbungen, Feuer und Kerzen",
+    "paragraphs": [
+      "Das verrückte Kinderlabor bietet am Mittwoch, 30.12.2026, von 15 bis 17:30 Uhr einen Workshop für Kinder an. Es geht darum, wie die Farben und Funken beim Feuerwerk entstehen und warum Kerzen brennen. Zum Abschluss gießen die Kinder ihre eigene Kerze. Die Teilnahme kostet 25 Euro. Weitere Infos gibt es auf der Website des Kinderlabors (das-verrückte-kinderlabor.de)."
+    ],
+    "source": "Das verrückte Kinderlabor (Facebook)",
+    "url": "https://bdkng.de",
+    "zeit": "20:31"
+  },
+  {
     "id": "2026-12-28-wetter",
     "checked": "2026-12-28",
     "zeit": "19:00",
