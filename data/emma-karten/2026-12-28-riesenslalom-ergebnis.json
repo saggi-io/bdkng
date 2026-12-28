@@ -1,0 +1,25 @@
+{
+ "typ": "ergebnis",
+ "rennen": "131608",
+ "datum": "2026-12-28",
+ "disziplin": "Riesenslalom",
+ "ort": "Gosau",
+ "nacht": false,
+ "podest": [
+  [
+   "Zrinka Ljutić",
+   "CRO"
+  ],
+  [
+   "Alice Robinson",
+   "NZL"
+  ],
+  [
+   "Vanessa Kasper",
+   "SUI"
+  ]
+ ],
+ "platz": null,
+ "ausfall": true,
+ "quelle": "Quelle: Sportschau, Wikipedia oder Medienberichte. Alle Ergebnisse: fis-ski.com"
+}
