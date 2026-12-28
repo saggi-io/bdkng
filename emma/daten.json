@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-28T12:28:00.292+01:00",
+ "stand": "2026-12-28T14:28:00.802+01:00",
  "rennen": [
   {
    "id": "131577",
@@ -135,7 +135,11 @@
    "zeiten": [
     "10:00",
     "13:00"
-   ]
+   ],
+   "platz": null,
+   "ausfall": true,
+   "quelle": "Sportschau",
+   "quelle_url": "https://www.sportschau.de/wintersport/ski-alpin/ski-alpin-weltcup-gosau-riesenslalom-zrinka-ljutic-sieg-emma-aicher-lena-duerr-jana-fritz,ski-alpin-riesenslalom-frauen-dachstein-gosau-100.html"
   },
   {
    "id": "131609",
