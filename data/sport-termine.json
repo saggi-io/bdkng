@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T21:40",
+ "stand": "2026-12-28T06:00",
  "quelle": "FUSSBALL.DE, FuPa, nuLiga (HHV/HTV), click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -1392,17 +1392,7 @@
    "ort": "Sporthalle Kirchbrombach (Brombachtal)"
   }
  ],
- "handball_ergebnisse": [
-  {
-   "date": "2026-12-19",
-   "liga": "F-BOL",
-   "team": "Frauen",
-   "home": "HSG Aschaffenburg 08",
-   "away": "HSG Odenwald",
-   "hg": 28,
-   "ag": 33
-  }
- ],
+ "handball_ergebnisse": [],
  "tischtennis": [
   {
    "date": "2027-01-19",
