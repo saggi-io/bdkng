@@ -1,0 +1,19 @@
+{
+ "typ": "ankuendigung",
+ "rennen": "131609",
+ "datum": "2026-12-29",
+ "disziplin": "Slalom",
+ "ort": "Gosau",
+ "nacht": false,
+ "vorab": true,
+ "zeiten": [
+  "10:00",
+  "13:00"
+ ],
+ "tv": [
+  "ZDF",
+  "ORF 1",
+  "SRF zwei",
+  "Eurosport"
+ ]
+}
