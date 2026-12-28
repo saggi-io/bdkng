@@ -1,0 +1,13 @@
+{
+ "typ": "startnummer",
+ "nr": 6,
+ "rennen": "131609",
+ "datum": "2026-12-29",
+ "disziplin": "Slalom",
+ "ort": "Gosau",
+ "nacht": false,
+ "zeiten": [
+  "10:00",
+  "13:00"
+ ]
+}
