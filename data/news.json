@@ -1,5 +1,21 @@
 [
   {
+    "id": "bahn-2026-12-28",
+    "checked": "2026-12-28",
+    "zeit": "12:20",
+    "valid_until": "2026-12-28",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "Odenwaldbahn: Zugausfall ab Bad König",
+    "paragraphs": [
+      "RE 80 (Zug 25305) Bad König → Erbach, 13:51: fällt aus – Kurzfristiger Personalausfall",
+      "Stand: 28.12.2026, 12:20 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
+    ],
+    "source": "Echtzeitdaten der Deutschen Bahn",
+    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
+  },
+  {
     "id": "2026-12-28-termine",
     "checked": "2026-12-28",
     "zeit": "09:20",
