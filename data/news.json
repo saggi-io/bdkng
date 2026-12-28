@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-28-termine",
+    "checked": "2026-12-28",
+    "zeit": "09:20",
+    "valid_until": "2027-01-04",
+    "categories": [
+      "termine"
+    ],
+    "title": "TERMINE & VERANSTALTUNGEN · Diese Woche",
+    "paragraphs": [
+      "• Montag, 28.12., 09:30 Uhr: TSG-Silvesterturnier der C-Jugend – Sportzentrum Bad König (TSG Bad König)",
+      "• Montag, 28.12., 13:30 Uhr: TSG-Silvesterturnier der B-Jugend – Sportzentrum Bad König (TSG Bad König)",
+      "• Montag, 28.12., 14:30 Uhr: Hüttenzauber – Piazza vor der Wandelhalle (TSG Bad König, Abt. Handball)",
+      "• Dienstag, 29.12., 09:30 Uhr: TSG-Silvesterturnier der F-Jugend – Sportzentrum Bad König (TSG Bad König)",
+      "• Dienstag, 29.12., 14:00 Uhr: TSG-Silvesterturnier der D-Jugend – Sportzentrum Bad König (TSG Bad König)",
+      "• Dienstag, 29.12., 18:00 Uhr: Jahresabschluss in der KULTurGARAGE33 – KULTurGARAGE33",
+      "• Freitag, 01.01., 17:00 Uhr: Gottesdienstlicher Sektempfang zum neuen Jahr – Evangelisches Gemeindehaus, Kernstadt (Evangelische Kirchengemeinde Bad König)",
+      "Änderungen bitte beim Veranstalter prüfen. Quellen: Stadt Bad König, Veranstaltungskalender; Bad Königer Stadtnachrichten (meinOrt-App) https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/ https://meinort.de/neues?ort=2307 Stand: 28.12.2026. Automatisch zusammengestellt."
+    ],
+    "source": "Stadt Bad König, Veranstaltungskalender; Bad Königer Stadtnachrichten (meinOrt-App)",
+    "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/"
+  },
+  {
     "id": "2026-12-27-muell",
     "checked": "2026-12-27",
     "zeit": "19:04",
@@ -96,22 +118,6 @@
         "url": "https://bdkng.de/sport.html#hand-2026-12-22-690274492"
       }
     ]
-  },
-  {
-    "id": "tsg-handball-huettenzauber-2026",
-    "checked": "2026-12-26",
-    "zeit": "16:47",
-    "valid_until": "2026-12-28",
-    "categories": [
-      "termine"
-    ],
-    "title": "Hüttenzauber der TSG-Handballer auf der Piazza",
-    "paragraphs": [
-      "Am Montag, 28. Dezember, lädt die Handballabteilung der TSG Bad König ab 14:30 Uhr zum Hüttenzauber auf die Piazza vor der Wandelhalle ein. Schaut vorbei und trefft euch zwischen den Jahren in Bad König!"
-    ],
-    "source": "Stadt Bad König · Veranstaltungskalender",
-    "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/",
-    "kompakt_skip": true
   },
   {
     "id": "sg-hallenturnier-2027",
@@ -246,25 +252,6 @@
     ],
     "source": "Restaurant Poseidon Bad König – eigener Facebook-Beitrag (Screenshot vom 25.12.2026)",
     "url": "https://bdkng.de"
-  },
-  {
-    "id": "2026-12-25-termine",
-    "checked": "2026-12-25",
-    "zeit": "10:00",
-    "valid_until": "2027-01-01",
-    "categories": [
-      "termine"
-    ],
-    "title": "TERMINE & VERANSTALTUNGEN · Das Wochenende",
-    "paragraphs": [
-      "• Samstag, 26.12., 18:00 Uhr: Offenes Singen der NaturFreunde Bad König – Alte Schule Bad König, Schulstraße 7 (NaturFreunde Bad König)",
-      "• Sonntag, 27.12.: TSG-Silvesterturnier im Sportzentrum Bad König – G-Jugend ab 9:30 Uhr, E-Jugend ab 13 Uhr",
-      "• Sonntag, 27.12., 10:30 Uhr: Georg-Vetter-Museum – Georg-Vetter-Museum, Alexanderstraße 2",
-      "• Sonntag, 27.12., 17:30 Uhr: Kinnicher Budenzauber 2026 – Fußballturnier (Eintritt frei) – Ballsporthalle Bad König",
-      "Änderungen bitte beim Veranstalter prüfen. Quellen: Stadt Bad König, Veranstaltungskalender https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/ Stand: 25.12.2026. Automatisch zusammengestellt."
-    ],
-    "source": "Stadt Bad König, Veranstaltungskalender",
-    "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/"
   },
   {
     "id": "service-2026-12-24-rathaus-therme",
