@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-28T14:28:00.802+01:00",
+ "stand": "2026-12-28T15:27:58.766+01:00",
  "rennen": [
   {
    "id": "131577",
@@ -332,12 +332,17 @@
   }
  ],
  "wertung": {
-  "stand": "2026-12-23",
+  "stand": "2026-12-28",
   "liste": [
    [
     "Lara Colturi",
     "ALB",
-    466
+    486
+   ],
+   [
+    "Camille Rast",
+    "SUI",
+    379
    ],
    [
     "Emma Aicher",
@@ -345,23 +350,30 @@
     340
    ],
    [
-    "Camille Rast",
-    "SUI",
-    334
+    "Zrinka Ljutić",
+    "CRO",
+    314
    ],
    [
-    "Cornelia Hütter",
-    "AUT",
-    280
-   ],
-   [
-    "Sofia Goggia",
-    "ITA",
-    279
+    "Alice Robinson",
+    "NZL",
+    299
    ]
   ]
  },
  "news": [
+  {
+   "titel": "Zrinka Ljutic schreibt Ski-Geschichte - Emma Aicher scheidet aus",
+   "quelle": "Sportschau Wintersport",
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/ski-alpin-weltcup-gosau-riesenslalom-zrinka-ljutic-sieg-emma-aicher-lena-duerr-jana-fritz,ski-alpin-riesenslalom-frauen-dachstein-gosau-100.html",
+   "datum": "2026-12-28T14:03:31.000Z"
+  },
+  {
+   "titel": "Wintersport-Ticker: Aicher patzt in Gosau - Ljutic rettet Sieg",
+   "quelle": "BR24 Sport",
+   "url": "https://www.br.de/nachrichten/sport/wintersport-ticker-alle-news-vom-27-12-2026-bis-03-01-2027,Vf0Qi5i",
+   "datum": "2026-12-28T13:15:42.000Z"
+  },
   {
    "titel": "Ski Alpin: Dürr und Aicher mit reichlich Rückstand",
    "quelle": "Sportschau Wintersport",
@@ -397,18 +409,6 @@
    "quelle": "BR24 Sport",
    "url": "https://www.br.de/nachrichten/sport/ski-alpin-dsv-bleibt-bei-nach-mauen-ergebnissen-und-ausfaellen-emma-aicher-gelassen,VeQOJpU",
    "datum": "2026-12-22T10:11:07.000Z"
-  },
-  {
-   "titel": "Svenska Emma Aicher utsedd till årets idrottare i Tyskland",
-   "quelle": "SVT Alpint",
-   "url": "https://www.svt.se/sport/alpint/svenska-emma-aicher-utsedd-till-arets-idrottare-i-tyskland",
-   "datum": "2026-12-21T07:39:33.000Z"
-  },
-  {
-   "titel": "Emma Aicher als Sportlerin des Jahres ausgezeichnet",
-   "quelle": "BR24 Sport",
-   "url": "https://www.br.de/nachrichten/sport/sportler-des-jahres-emma-aicher-bei-journalistenwahl-ausgezeichnet,VeLSDS8",
-   "datum": "2026-12-20T19:59:56.000Z"
   }
  ],
  "disziplinen": [
@@ -484,33 +484,33 @@
    "name": "Riesenslalom",
    "liste": [
     [
-     "Paula Moltzan",
-     "USA",
-     160
-    ],
-    [
      "Alice Robinson",
      "NZL",
-     132
+     212
     ],
     [
-     "Mikaela Shiffrin",
+     "Zrinka Ljutić",
+     "CRO",
+     174
+    ],
+    [
+     "Paula Moltzan",
      "USA",
-     116
+     163
+    ],
+    [
+     "Camille Rast",
+     "SUI",
+     130
     ],
     [
      "Lara Colturi",
      "ALB",
-     106
-    ],
-    [
-     "Sara Hector",
-     "SWE",
-     86
+     126
     ]
    ],
    "emma": {
-    "rang": 8,
+    "rang": 9,
     "punkte": 72
    }
   },
@@ -550,7 +550,7 @@
   }
  ],
  "wetter": {
-  "stand": "2026-12-28T12:28:00.292+01:00",
+  "stand": "2026-12-28T15:27:58.766+01:00",
   "rennen": {
    "131608": {
     "code": 61,
