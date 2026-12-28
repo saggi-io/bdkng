@@ -1,5 +1,20 @@
 [
   {
+    "id": "medien-2026-12-28-167034648",
+    "checked": "2026-12-28",
+    "valid_until": "2027-01-07",
+    "categories": [
+      "aktuell"
+    ],
+    "title": "Was Bad Königer Lesesereihe 2027 bietet",
+    "paragraphs": [
+      "Kabarett, Krimi und musikalische Leseshow: Die Rentmeisterei in Bad König legt ihr Programm für 2027 vor. Karten für die Reihe sind bereits erhältlich."
+    ],
+    "source": "Echo Online",
+    "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/was-bad-koeniger-lesesereihe-2027-bietet-7497287",
+    "zeit": "13:00"
+  },
+  {
     "id": "bahn-2026-12-28",
     "checked": "2026-12-28",
     "zeit": "12:20",
