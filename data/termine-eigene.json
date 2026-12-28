@@ -1,21 +1,7 @@
 {
- "stand": "2026-12-26",
+ "stand": "2026-12-28",
  "quelle": "Von BDKNG eingetragen (z. B. aus Beiträgen von Vereinen und Geschäften)",
  "termine": [
-  {
-   "datum": "2026-12-27",
-   "bis": "",
-   "uhrzeit": "17:30",
-   "titel": "Kinnicher Budenzauber 2026 – Fußballturnier (Eintritt frei)",
-   "ort": "Ballsporthalle Bad König",
-   "veranstalter": "TSG Bad König – Fußball",
-   "info": "Fünf traditionelle Teams, Auslosung der Mannschaften am Turnierabend. Zuschauer willkommen.",
-   "quelle": "TSG Bad König – Fußball (Facebook)",
-   "link": "https://bdkng.de/sport.html#hand-2026-12-22-690274492",
-   "art": "sport",
-   "ende": "",
-   "hinweis": "Eintritt frei · Ende offen"
-  },
   {
    "datum": "2026-12-29",
    "bis": "",
@@ -23,6 +9,14 @@
    "titel": "Jahresabschluss in der KULTurGARAGE33",
    "ort": "KULTurGARAGE33",
    "quelle": "KULTurGARAGE33 (Facebook)"
+  },
+  {
+   "datum": "2026-12-30",
+   "bis": "",
+   "uhrzeit": "15:00",
+   "titel": "Workshop: Flammenfärbungen, Feuer und Kerzen (bis 17:30 Uhr, 25 €)",
+   "ort": "",
+   "quelle": "Das verrückte Kinderlabor (Facebook)"
   },
   {
    "datum": "2027-02-20",
