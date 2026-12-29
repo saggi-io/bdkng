@@ -32,7 +32,7 @@ def wahl(k):
 def felder(k):
     """Kartendaten (Ergebnis oder Ankuendigung) in die Felder der Stile uebersetzen"""
     if 'zeilen' in k or k['typ'] not in('ergebnis','ankuendigung'): return k
-    k=dict(k,titel=k['disziplin'],titel2='in '+k['ort']);d=m.datum(k['datum'])
+    k=m.mit_bib(k);k=dict(k,titel=k['disziplin'],titel2='in '+k['ort']);d=m.datum(k['datum'])
     if k['typ']=='ergebnis':
         z=[[f'{i+1}.',n,l] for i,(n,l) in enumerate(k['podest'][:3])]
         if k.get('ausfall'): z.append(['–','Emma Aicher','Aus'])
@@ -43,7 +43,8 @@ def felder(k):
             k.update(band='Zwischenstand nach Lauf 1',zw=True,ruf='Leider raus!' if aus else 'Emma führt!' if k['platz']==1 else f"Emma auf {k['platz']}!",box=k['box']+([('2. Durchgang',t[0])] if t and weiter else []),fuss='Kein Endergebnis'+(f', 2. Durchgang {t[0]} Uhr' if t and weiter else ''))
     else:
         t=k.get('zeiten') or [];nam=[f'{i+1}. Durchgang' for i in range(len(t))] if len(t)>1 else ['Start']
-        k.update(zeilen=[['',n,x] for n,x in zip(nam,t)],box=list(zip(nam,t)),band=('Morgen, '+d.split(', ')[1]) if k.get('vorab') else d,zahl=f"{int(k['datum'][8:])}.",ruf='Morgen!' if k.get('vorab') else 'Renntag!')
+        k.update(zeilen=[['',n,x] for n,x in zip(nam,t)],box=list(zip(nam,t)),band=('Morgen, '+d.split(', ')[1]) if k.get('vorab') else d,zahl=f"{int(k['datum'][8:])}.{int(k['datum'][5:7])}.",ruf='Morgen!' if k.get('vorab') else 'Renntag!')
+        if k.get('nr'): k.update(zeilen=k['zeilen']+[['','Emmas BIB',str(k['nr'])]],box=k['box']+[('BIB',str(k['nr']))])
     return k
 def klein(t,g,n): return min(g,int(g*n/max(len(t),1)))
 GLANZ='<ellipse cx="800" cy="1085" rx="300" ry="120" fill="#8FE0FF" opacity=".85" filter="url(#w)"/>'
@@ -65,11 +66,14 @@ def blick(k):
     ski='' if echt else '<svg class=a style="left:0;top:0;width:1080px;height:1350px" viewBox="0 0 1080 1350"><ellipse cx="640" cy="640" rx="330" ry="170" fill="#8FE0FF" opacity=".75" style="filter:blur(50px)"/>'+schnee(260,4,0,620,560,860,9,.95)+m.ski("translate(640 640) scale(1.15) rotate(12)")+'</svg>'
     z=''.join(f'<div class="{"e" if n=="Emma Aicher" else ""}"><b>{e(p)}</b><span style="font-size:{klein(n,35,18)}px;align-self:center">{e(n)}</span><i>{e(l)}</i></div>' for p,n,l,*_ in k['zeilen'])
     if k.get('tv'): z+=f'<p style="font:600 30px/1.25 K;color:#0B4DA2;margin-top:12px">Live: {e(", ".join(k["tv"]))}</p>'
-    gr=520 if len(k['zahl'])<3 else 360 if k['zahl'][-1]=='.' else 270
+    gr=520 if len(k['zahl'])<3 else 360 if k['zahl'][-1]=='.' and len(k['zahl'])<4 else 270
+    dat=k['typ']=='ankuendigung' # Datum mit Monat: etwas kleiner und hoeher, damit der letzte Punkt frei steht
+    if dat: gr=236
+    bib=f'<div class="a bib"><i>BIB</i><b>{int(k["nr"])}</b></div><style>.bib{{left:60px;top:236px;width:250px;background:#fff;color:#071231;border:9px solid #071231;border-radius:32px 32px 18px 18px;text-align:center;transform:rotate(-4deg);overflow:hidden;box-shadow:0 12px 30px rgba(7,18,49,.4)}}.bib i{{display:block;background:#E5243B;color:#fff;font:600 44px/1 K;letter-spacing:4px;padding:8px 0 12px}}.bib b{{display:block;font:italic 900 170px/1 K;padding:0 14px 12px 0;letter-spacing:-6px}}</style>' if k.get('nr') and k['typ']=='ankuendigung' else ''
     return grund()+f'''<style>body{{background:#071231;color:#fff}}.bg{{inset:0 0 330px 0;background:url({u}) {pos}/cover}}.vl{{inset:0 0 330px 0;background:linear-gradient(rgba(7,18,49,.55),transparent 42%,transparent 60%,rgba(7,18,49,.75))}}h1{{left:0;right:0;top:44px;text-align:center;font:italic 900 142px/1 K;letter-spacing:-5px;white-space:nowrap;text-shadow:0 6px 0 #071231}}h1 b{{color:#FFE500;font-weight:900}}
 .nr{{left:26px;top:560px;font:italic 900 520px/.8 K;color:#FFE500;letter-spacing:-20px;text-shadow:0 12px 0 #071231,0 24px 60px rgba(7,18,49,.6)}}.un{{left:0;right:0;top:0;height:1350px;background:#fff;clip-path:polygon(0 74%,100% 68%,100% 100%,0 100%)}}.rs{{left:0;right:0;top:0;height:1350px;background:#C81E33;clip-path:polygon(0 72%,100% 66%,100% 68%,0 74%)}}
 .t{{left:56px;top:1006px;color:#071231;font:italic 900 76px/.95 K;letter-spacing:-2px}}.t b{{color:#0B4DA2;font-weight:900}}.l{{left:600px;top:960px;width:446px;color:#071231;font:600 35px/1 K}}.l div{{white-space:nowrap;display:flex;padding:10px 14px;border-bottom:3px solid rgba(7,18,49,.13)}}.l b{{font:italic 900 40px/.9 K;min-width:16px;padding-right:12px}}.l i{{margin-left:auto;font:400 28px/1.2 K}}.l .e{{background:#FFE500}}.zw{{left:0;top:236px;background:#C81E33;color:#fff;font:italic 900 52px/1 K;padding:16px 60px 20px 56px;clip-path:polygon(0 0,100% 0,95% 100%,0 100%)}}.w{{left:56px;bottom:46px;color:#0B4DA2;font:600 42px/1 K}}</style>
-<div class="a bg" style="top:{178 if echt else 0}px"></div><div class="a vl" style="{'background:linear-gradient(transparent 60%,rgba(7,18,49,.6))' if echt else ''}"></div>{ski}<h1 class=a style="{'top:20px' if echt else ''}">GEMMA <b>EMMA!</b></h1><div class="a nr" style="font-size:{gr}px;top:{560+int((520-gr)*.72)}px;letter-spacing:{-gr//26}px">{e(k["zahl"])}</div><div class="a rs"></div><div class="a un"></div><div class="a n" style="right:20px;top:{846 if echt else 198}px">{e(nw)}</div>
+<div class="a bg" style="top:{178 if echt else 0}px"></div><div class="a vl" style="{'background:linear-gradient(transparent 60%,rgba(7,18,49,.6))' if echt else ''}"></div>{ski}<h1 class=a style="{'top:20px' if echt else ''}">GEMMA <b>EMMA!</b></h1><div class="a nr" style="font-size:{gr}px;top:{708 if dat else 560+int((520-gr)*.72)}px;letter-spacing:{0 if dat else -gr//26}px">{e(k["zahl"])}</div>{bib}<div class="a rs"></div><div class="a un"></div><div class="a n" style="right:20px;top:{846 if echt else 198}px">{e(nw)}</div>
 {'<div class="a zw">Zwischenstand nach Lauf 1</div>' if k.get('zw') else ''}<div class="a t">{e(k["titel"])}<br><b style="font-size:{klein(k["titel2"],78,12)}px">{e(k["titel2"])}</b><div style="font:600 32px/1.4 K;letter-spacing:0">{e(k["band"])}</div></div><div class="a l">{z}</div><div class="a w">emma.bdkng.de</div>{STEMPEL}'''
 def seite(k):
     k=felder(k);st=k['stil']

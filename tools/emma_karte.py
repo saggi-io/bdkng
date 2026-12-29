@@ -46,7 +46,14 @@ def kurs(eng=False):
         tore+=(f'<circle cx="{ix+4}" cy="{y+5}" r="10" fill="#071231" opacity=".18"/><circle cx="{ix}" cy="{y}" r="10" fill="{c}"/>' if eng else
           f'<rect x="{min(ix,ix+s*54)}" y="{y-1}" width="54" height="16" rx="3" fill="#071231" opacity=".15"/><rect x="{min(ix,ix+s*54)}" y="{y-9}" width="54" height="16" rx="3" fill="{c}"/>')
     return f'<svg class="kurs" viewBox="0 0 300 376" preserveAspectRatio="xMidYMin meet"><path d="{d}" fill="none" stroke="#DCEBF5" stroke-width="30"/><path d="{d}" fill="none" stroke="#7FA9C6" stroke-width="4" transform="translate(-7 0)"/><path d="{d}" fill="none" stroke="#7FA9C6" stroke-width="4" transform="translate(7 0)"/>{tore}<path d="M70 370H230" stroke="#071231" stroke-width="8" stroke-dasharray="16 16"/></svg>'
+def mit_bib(k):
+    """Ankuendigungen bekommen Emmas Startnummer (BIB) dazu, sobald sie in emma/berichte.json steht."""
+    if k.get('typ')!='ankuendigung' or k.get('nr'): return k
+    try: n=json.load(open(W+'/emma/berichte.json')).get('startnummer',{}).get(k.get('rennen'),{}).get('nr')
+    except (OSError,ValueError): n=None
+    return dict(k,nr=int(n)) if n else k
 def bau(k):
+    k=mit_bib(k)
     typ=k['typ'];h={'ergebnis':500,'news':500,'saison':400,'fakt':600}.get(typ,730);n,nt={'ergebnis':('190px',84),'news':('190px',84),'saison':('150px',62)}.get(typ,('236px',104))
     f=foto_zu(k)
     if f: foto=f'<div class="b" style="background-image:url(file://{E}orte/{f["datei"]});background-position:{f.get("pos","50% 60%")}"></div><div class="nachweis">{"Symbolbild" if f.get("symbol") else "Foto"}: {e(f["von"])}, {e(f["lizenz"])}</div>'
@@ -63,10 +70,11 @@ def bau(k):
         if k.get('zwischen'): kopf=kopf.replace(e(datum(k['datum'])),'<span style="font-size:52px">Zwischenstand nach Lauf 1</span>')
     elif typ=='startnummer':
         t=k.get('zeiten') or []
-        inhalt='<style>.kurs{display:none}</style>'+f'<div class="lz"><i>GER</i><b>{int(k["nr"])}</b><i>AICHER</i></div><div class="lr"><p>Emmas<br>Startnummer</p><h1 style="font-size:70px;margin-top:22px">{e(k["disziplin"])}<br><b style="font-size:{min(70,int(900/(len(k["ort"])+3)))}px;white-space:nowrap">in {e(k["ort"])}</b></h1>'+(f'<p class="tv" style="width:auto;font-size:40px">{e(t[0])} Uhr</p>' if t else '')+'</div>'
+        inhalt='<style>.kurs{display:none}</style>'+f'<div class="lz"><i>BIB</i><b>{int(k["nr"])}</b><i>AICHER</i></div><div class="lr"><p>Emmas<br>Startnummer</p><h1 style="font-size:70px;margin-top:22px">{e(k["disziplin"])}<br><b style="font-size:{min(70,int(900/(len(k["ort"])+3)))}px;white-space:nowrap">in {e(k["ort"])}</b></h1>'+(f'<p class="tv" style="width:auto;font-size:40px">{e(t[0])} Uhr</p>' if t else '')+'</div>'
     else:
         t=k.get('zeiten') or []
         zt=''.join(f'<div>{i+1}. Durchgang<b>{e(x)}</b></div>' if len(t)>1 else f'<div>Start<b>{e(x)}</b></div>' for i,x in enumerate(t))
+        if k.get('nr'): zt+=f'<div class="bz">BIB<b>{int(k["nr"])}</b></div><style>.z .bz,.z .bz b{{background:#FFE500;color:#071231}}</style>'
         lang=len(k['ort']);gr=104 if lang<=11 else 86 if lang<=13 else 68 if lang<=17 else 54
         inhalt=f'<h1>{e(k["disziplin"])}<br><b style="font-size:{gr}px;white-space:nowrap">in {e(k["ort"])}</b></h1>'+(f'<div class="z">{zt}</div>' if zt else '')+(f'<p class="tv">Live: {e(", ".join(k["tv"]))}</p>' if k.get('tv') else '')
     extra=''

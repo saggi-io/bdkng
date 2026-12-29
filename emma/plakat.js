@@ -18,10 +18,10 @@ function inhalt(){
  if(k.typ==='ergebnis'){if(k.zwischen)o.band='Zwischenstand nach Lauf 1';
   o.zeilen=(k.podest||[]).map(function(p,i){return[i+1+'.',p[0],p[1]]});
   if(k.ausfall)o.zeilen.push(['–','Emma Aicher','Ausfall']);else if(!o.zeilen.some(function(p){return p[1]==='Emma Aicher'}))o.zeilen.push([k.platz+'.','Emma Aicher','GER'])}
- else if(k.typ==='startnummer')o.zeilen=[['','Emmas Startnummer',String(k.nr)]].concat(z[0]?[['','Start',z[0]+' Uhr']]:[]);
+ else if(k.typ==='startnummer')o.zeilen=[['','Emmas BIB (Startnummer)',String(k.nr)]].concat(z[0]?[['','Start',z[0]+' Uhr']]:[]);
  else if(k.typ==='abgesagt')o.band='Abgesagt';
  else if(k.typ==='verschoben'){o.band='Verschoben';o.zeilen=[['','Neuer Termin',k.neu?kurz(k.neu):'folgt']]}
- else{o.band=(k.vorab?'Morgen, '+kurz(k.datum):tag(k.datum));o.zeilen=z.map(function(t,i){return['',z.length>1?i+1+'. Durchgang':'Start',t+' Uhr']})}
+ else{o.band=(k.vorab?'Morgen, '+kurz(k.datum):tag(k.datum));o.zeilen=z.map(function(t,i){return['',z.length>1?i+1+'. Durchgang':'Start',t+' Uhr']});if(k.nr)o.zeilen.push(['','Emmas BIB (Startnummer)',String(k.nr)])}
  return o}
 function schrift(s,g,kursiv){x.font=(kursiv?'italic ':'')+s+' '+g+'px K'}
 function passend(t,s,g,b,kursiv){schrift(s,g,kursiv);while(x.measureText(t).width>b&&g>18){g-=2;schrift(s,g,kursiv)}return g}
