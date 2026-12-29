@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T13:27:59.138+01:00",
+ "stand": "2026-12-29T14:27:58.848+01:00",
  "rennen": [
   {
    "id": "131577",
@@ -367,10 +367,16 @@
  },
  "news": [
   {
+   "titel": "Emma Aicher scheidet auch im Slalom von Gosau aus - Tränen bei DSV-Star",
+   "quelle": "Sportschau Wintersport",
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/weltcup-gosau-slalom-emma-aicher-lena-duerr,ski-alpin-weltcup-gosau-slalom-100.html",
+   "datum": "2026-12-29T13:15:17.000Z"
+  },
+  {
    "titel": "Nächster Ausfall, Tränen: Aicher droht Anschluss zu verlieren",
    "quelle": "BR24 Sport",
    "url": "https://www.br.de/nachrichten/sport/ski-alpin-slalom-weltcup-gosau-naechster-ausfall-traenen-emma-aicher-droht-anschluss-zu-verlieren,VfBONoG",
-   "datum": "2026-12-29T11:45:14.000Z"
+   "datum": "2026-12-29T13:00:42.000Z"
   },
   {
    "titel": "Ski Alpin: Aichers schwarze Serie hält an",
@@ -407,12 +413,6 @@
    "quelle": "BR24 Sport",
    "url": "https://www.br.de/nachrichten/sport/ski-alpin-weltcup-live-nachtslalom-in-courchevel-im-livestream-und-im-free-tv,VdrqiR5",
    "datum": "2026-12-22T21:40:58.000Z"
-  },
-  {
-   "titel": "Alte Muster, große Leidenschaft: DSV bleibt bei Aicher gelassen",
-   "quelle": "BR24 Sport",
-   "url": "https://www.br.de/nachrichten/sport/ski-alpin-dsv-bleibt-bei-nach-mauen-ergebnissen-und-ausfaellen-emma-aicher-gelassen,VeQOJpU",
-   "datum": "2026-12-22T10:11:07.000Z"
   }
  ],
  "disziplinen": [
