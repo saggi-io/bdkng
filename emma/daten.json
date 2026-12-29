@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T14:27:58.848+01:00",
+ "stand": "2026-12-29T15:27:58.880+01:00",
  "rennen": [
   {
    "id": "131577",
@@ -370,13 +370,13 @@
    "titel": "Emma Aicher scheidet auch im Slalom von Gosau aus - Tränen bei DSV-Star",
    "quelle": "Sportschau Wintersport",
    "url": "https://www.sportschau.de/wintersport/ski-alpin/weltcup-gosau-slalom-emma-aicher-lena-duerr,ski-alpin-weltcup-gosau-slalom-100.html",
-   "datum": "2026-12-29T13:15:17.000Z"
+   "datum": "2026-12-29T13:28:45.000Z"
   },
   {
    "titel": "Nächster Ausfall, Tränen: Aicher droht Anschluss zu verlieren",
    "quelle": "BR24 Sport",
    "url": "https://www.br.de/nachrichten/sport/ski-alpin-slalom-weltcup-gosau-naechster-ausfall-traenen-emma-aicher-droht-anschluss-zu-verlieren,VfBONoG",
-   "datum": "2026-12-29T13:00:42.000Z"
+   "datum": "2026-12-29T12:07:56.000Z"
   },
   {
    "titel": "Ski Alpin: Aichers schwarze Serie hält an",
@@ -554,12 +554,12 @@
   }
  ],
  "wetter": {
-  "stand": "2026-12-29T12:27:58.764+01:00",
+  "stand": "2026-12-29T15:27:58.880+01:00",
   "rennen": {
    "131609": {
     "code": 61,
     "max": 6,
-    "min": 3,
+    "min": 2,
     "schnee": 0,
     "nass": 95,
     "wind": 20
