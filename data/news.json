@@ -61,22 +61,6 @@
     "zeit": "13:00"
   },
   {
-    "id": "bahn-2026-12-28",
-    "checked": "2026-12-28",
-    "zeit": "12:20",
-    "valid_until": "2026-12-28",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Odenwaldbahn: Zugausfall ab Bad König",
-    "paragraphs": [
-      "RE 80 (Zug 25305) Bad König → Erbach, 13:51: fällt aus – Kurzfristiger Personalausfall",
-      "Stand: 28.12.2026, 12:20 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
-    ],
-    "source": "Echtzeitdaten der Deutschen Bahn",
-    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
-  },
-  {
     "id": "2026-12-28-termine",
     "checked": "2026-12-28",
     "zeit": "09:20",
@@ -119,21 +103,6 @@
     ],
     "source": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2026",
     "url": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?pfad=Deutsch.muellkalender&ort=Bad%20K%C3%B6nig&ot=Alle&jahr=2026"
-  },
-  {
-    "id": "2026-12-27-wetter",
-    "checked": "2026-12-27",
-    "zeit": "19:00",
-    "valid_until": "2026-12-30",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Montag, 28.12.: leichter Regen, 3 bis 10 °C, Regenrisiko 66 % (ca. 2 l/m²)  Dienstag, 29.12.: bedeckt, 4 bis 7 °C  Mittwoch, 30.12.: leichter Regen, 5 bis 7 °C, Regenrisiko 100 % (ca. 2 l/m²)"
-    ],
-    "source": "Wetter Bad König – wetter-badkoenig.de",
-    "url": "https://bdkng.de"
   },
   {
     "id": "hand-2026-12-27-aerzte-feiertage",
@@ -539,37 +508,6 @@
     ],
     "source": "Eulbacher Hof – eigene Bekanntmachung auf Facebook (19.12.2026 geprüft)",
     "url": "https://eulbacherhof.de"
-  },
-  {
-    "id": "q-2026-12-18-mo725803354",
-    "checked": "2026-12-18",
-    "zeit": "07:00",
-    "valid_until": "2026-12-28",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Feuerwehren der Stadt Bad König",
-    "paragraphs": [
-      "Alle Details stehen in der Quelle – siehe Link."
-    ],
-    "source": "Bad Königer Stadtnachrichten (meinOrt)",
-    "url": "https://meinort.de/bad-koenig/neues/feuerwehren-der-stadt-bad-koenig-2173-2026-51-0-56173932"
-  },
-  {
-    "id": "stadtverkehr-543235581",
-    "checked": "2026-12-14",
-    "valid_until": "2026-12-28",
-    "categories": [
-      "verkehr"
-    ],
-    "title": "Haltverbot in der Straße Am Rosengarten wegen Autokran",
-    "paragraphs": [
-      "Am 18.12.2026 gilt von ca. 7.00 bis 18.00 Uhr im gesamten Verlauf der Straße Am Rosengarten Haltverbot, weil ein Autokran Baumaterial anliefert. Die Anlieger wurden schriftlich informiert.",
-      "Stand: 14.12.2026. Aus den Bad Königer Stadtnachrichten bzw. meinOrt zusammengefasst."
-    ],
-    "source": "Bad Königer Stadtnachrichten / meinOrt",
-    "url": "https://meinort.de/neues?ort=2307#v543235581",
-    "zeit": "09:20"
   },
   {
     "id": "wacht-rhein-festtagsbuffets-2026",
