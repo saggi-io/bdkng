@@ -1,0 +1,25 @@
+{
+ "typ": "ergebnis",
+ "rennen": "131609",
+ "datum": "2026-12-29",
+ "disziplin": "Slalom",
+ "ort": "Gosau",
+ "nacht": false,
+ "podest": [
+  [
+   "Mikaela Shiffrin",
+   "USA"
+  ],
+  [
+   "Paula Moltzan",
+   "USA"
+  ],
+  [
+   "Zrinka Ljutić",
+   "CRO"
+  ]
+ ],
+ "platz": null,
+ "ausfall": true,
+ "quelle": "Quelle: Sportschau, Wikipedia oder Medienberichte. Alle Ergebnisse: fis-ski.com"
+}
