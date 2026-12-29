@@ -1,6 +1,6 @@
-// Fotos aus dem Red Bull Content Pool, nur per Einbettung. Geladen wird erst nach einmaliger Zustimmung, dann wechseln sie durch.
+// Fotos aus dem Red Bull Content Pool, nur per Einbettung. Geladen wird erst nach einmaliger Zustimmung, gewechselt wird von Hand: Red Bull zeigt in jeder neu geladenen Einbettung seine Cookie-Abfrage.
 (function(){'use strict';
-var $=function(i){return document.getElementById(i)},l=[],n=0,uhr=0,stopp=matchMedia('(prefers-reduced-motion:reduce)').matches,box=$('fotobox');
+var $=function(i){return document.getElementById(i)},l=[],n=0,uhr=0,stopp=true,box=$('fotobox');
 function merk(w){try{if(w===undefined)return localStorage.getItem('fotos');if(w)localStorage.setItem('fotos',w);else localStorage.removeItem('fotos')}catch(e){return null}}
 function weiter(){clearTimeout(uhr);if(!stopp&&l.length>1)uhr=setTimeout(function(){if(document.hidden)weiter();else zeig(n+1)},9000)}
 function zeig(i){n=(i+l.length)%l.length;clearTimeout(uhr);
