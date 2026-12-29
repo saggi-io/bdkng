@@ -1,0 +1,30 @@
+{
+ "typ": "ergebnis",
+ "zwischen": true,
+ "rennen": "131609",
+ "datum": "2026-12-29",
+ "disziplin": "Slalom",
+ "ort": "Gosau",
+ "nacht": false,
+ "zeiten": [
+  "10:00",
+  "13:00"
+ ],
+ "podest": [
+  [
+   "Anna Swenn-Larsson",
+   "SWE"
+  ],
+  [
+   "Mikaela Shiffrin",
+   "USA"
+  ],
+  [
+   "Katharina Truppe",
+   "AUT"
+  ]
+ ],
+ "platz": null,
+ "ausfall": true,
+ "quelle": "Kein Endergebnis. Quelle: Medienberichte"
+}
