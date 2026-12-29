@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; frame-src https://www.redbullcontentpool.com; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GEMMA EMMA! – Emma Aicher Fancommunity (inoffiziell)</title>
 <meta name="description" content="Countdown, Rennkalender, Ergebnisse und News zu Emma Aicher. Inoffizielle, private Fancommunity.">
@@ -21,9 +21,10 @@
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="app-180.png">
-<link rel="stylesheet" href="stil.css?v=7">
-<script src="sprache.js?v=11" defer></script>
+<link rel="stylesheet" href="stil.css?v=8">
+<script src="sprache.js?v=12" defer></script>
 <script src="app.js?v=8" defer></script>
+<script src="foto.js?v=1" defer></script>
 </head>
 <body>
 <header class="held">
@@ -62,6 +63,9 @@
  <div class="wetter" id="wetter" hidden></div>
  <noscript><p>Für Countdown und Rennkalender braucht die Seite JavaScript.</p></noscript>
 </div></div>
+<section id="emmafoto" class="eis" hidden><div class="b"><h2 data-i="hFoto">Emma im Bild</h2>
+ <div class="fotobox" id="fotobox"><p data-i="pFoto">Das Foto kommt direkt vom Red Bull Content Pool. Beim Laden erhält Red Bull deine IP-Adresse.</p><button type="button" class="knopf" id="fotoladen" data-i="kFoto">Foto laden</button></div>
+ <p class="klein"><a href="https://www.redbullcontentpool.com/" rel="noopener" data-i="qFoto">Quelle: Red Bull Content Pool</a></p></div></section>
 <section id="bericht" hidden><div class="b"><h2 id="btitel"></h2><dl class="bericht" id="bpunkte"></dl><h3 data-i="hMedien">Das schreiben die Medien</h3><ul class="news" id="blinks"></ul><p class="klein" id="bstand"></p></div></section>
 <section id="rennen" class="eis"><div class="b">
  <h2 data-i="hNext">Die nächsten Rennen</h2>
