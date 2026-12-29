@@ -1,5 +1,21 @@
 [
   {
+    "id": "verkehr-live-522293476",
+    "checked": "2026-12-29",
+    "valid_until": "2027-01-12",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "B45: Höchst im Odenwald Michelstadt bei Bad König - Zell",
+    "paragraphs": [
+      "Die B45 Michelstadt - Höchst im Odenwald ist zwischen dem Abzweig nach Asselbrunn und Bad König - Zell wegen einer Baustelle in beiden Richtungen bis 25. Juni gesperrt. Umleitungen sind eingerichtet.",
+      "Stand: 29.12.2026, 06:03 Uhr"
+    ],
+    "source": "hessenschau.de Verkehrsservice",
+    "url": "https://www.hessenschau.de/verkehr/index.html#522293476",
+    "zeit": "06:03"
+  },
+  {
     "id": "hk-2026-12-28-144570614",
     "checked": "2026-12-28",
     "valid_until": "2027-01-07",
