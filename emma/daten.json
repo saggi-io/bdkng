@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T11:27:59.491+01:00",
+ "stand": "2026-12-29T12:27:58.764+01:00",
  "rennen": [
   {
    "id": "131577",
@@ -367,16 +367,16 @@
  },
  "news": [
   {
-   "titel": "Wintersport-Ticker: Aicher raus - Gosau Weltcup zum Vergessen",
-   "quelle": "BR24 Sport",
-   "url": "https://www.br.de/nachrichten/sport/wintersport-ticker-alle-news-vom-27-12-2026-bis-03-01-2027,Vf0Qi5i",
-   "datum": "2026-12-29T09:59:52.000Z"
-  },
-  {
    "titel": "Ski Alpin: Aichers schwarze Serie hält an",
    "quelle": "Sportschau Wintersport",
    "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-   "datum": "2026-12-29T09:49:53.000Z"
+   "datum": "2026-12-29T10:18:38.000Z"
+  },
+  {
+   "titel": "Wintersport-Ticker: Aicher raus - Gosau Weltcup zum Vergessen",
+   "quelle": "BR24 Sport",
+   "url": "https://www.br.de/nachrichten/sport/wintersport-ticker-alle-news-vom-27-12-2026-bis-03-01-2027,Vf0Qi5i",
+   "datum": "2026-12-29T10:00:55.000Z"
   },
   {
    "titel": "Alpin: Zrinka Ljutic schreibt Ski-Geschichte - Emma Aicher scheidet aus",
@@ -554,7 +554,7 @@
   }
  ],
  "wetter": {
-  "stand": "2026-12-29T09:27:59.898+01:00",
+  "stand": "2026-12-29T12:27:58.764+01:00",
   "rennen": {
    "131609": {
     "code": 61,
@@ -577,7 +577,7 @@
     "max": -1,
     "min": -13,
     "schnee": 4,
-    "nass": 43,
+    "nass": 41,
     "wind": 20
    }
   }
