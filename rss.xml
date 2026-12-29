@@ -28,13 +28,6 @@
       <category>aktuell</category>
     </item>
     <item>
-      <title>Odenwaldbahn: Zugausfall ab Bad König</title>
-      <link>https://bdkng.de/verkehr.html#bahn-2026-12-28</link>
-      <guid isPermaLink="true">https://bdkng.de/verkehr.html#bahn-2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 12:20:00 +0100</pubDate>
-      <category>verkehr</category>
-    </item>
-    <item>
       <title>TERMINE &amp; VERANSTALTUNGEN · Diese Woche</title>
       <link>https://bdkng.de/termine.html#2026-12-28-termine</link>
       <guid isPermaLink="true">https://bdkng.de/termine.html#2026-12-28-termine</guid>
@@ -47,13 +40,6 @@
       <guid isPermaLink="true">https://bdkng.de/muell.html#2026-12-27-muell</guid>
       <pubDate>Sun, 27 Dec 2026 19:04:00 +0100</pubDate>
       <category>muell</category>
-    </item>
-    <item>
-      <title>WETTER · Die nächsten 3 Tage</title>
-      <link>https://bdkng.de/wetter.html#2026-12-27-wetter</link>
-      <guid isPermaLink="true">https://bdkng.de/wetter.html#2026-12-27-wetter</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0100</pubDate>
-      <category>wetter</category>
     </item>
     <item>
       <title>„Die Odenwaldautobahn kommt“: Warum das große Versprechen von 1962 nie eingelöst wurde</title>
@@ -210,11 +196,11 @@
       <category>genuss</category>
     </item>
     <item>
-      <title>Feuerwehren der Stadt Bad König</title>
-      <link>https://bdkng.de/aktuell.html#q-2026-12-18-mo725803354</link>
-      <guid isPermaLink="true">https://bdkng.de/aktuell.html#q-2026-12-18-mo725803354</guid>
-      <pubDate>Fri, 18 Dec 2026 07:00:00 +0100</pubDate>
-      <category>aktuell</category>
+      <title>Weihnachts- und Silvesterbuffet in der Wacht am Rhein</title>
+      <link>https://bdkng.de/genuss.html#wacht-rhein-festtagsbuffets-2026</link>
+      <guid isPermaLink="true">https://bdkng.de/genuss.html#wacht-rhein-festtagsbuffets-2026</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0100</pubDate>
+      <category>genuss</category>
     </item>
   </channel>
 </rss>
