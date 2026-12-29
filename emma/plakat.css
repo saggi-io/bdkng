@@ -17,3 +17,4 @@ input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
 .reihe button[aria-pressed=true]{background:#071231;color:#FFE500;border-color:#071231}
 canvas{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 6px 24px rgba(7,18,49,.25)}
 .klein{font-size:15px;margin:0}.alt{color:#C81E33;font-weight:600}#meldung{min-height:26px;margin:10px 0;font-weight:600}
+.kasten{border-top:3px solid #0B4DA2;padding-top:14px}.kasten h2{font:italic 900 24px/1.1 K;margin:0 0 8px}.kasten p{margin:0 0 10px}#meine{list-style:none;padding:0;margin:12px 0 0}#meine li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #7FA9C6}#meine button{font:600 16px/1 K;min-height:44px;padding:0 14px;color:#C81E33;background:#fff;border:2px solid #C81E33;border-radius:8px;cursor:pointer}#hmeldung{min-height:26px;margin-top:10px;font-weight:600}

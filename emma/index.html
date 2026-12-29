@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; frame-src https://www.redbullcontentpool.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GEMMA EMMA! – Emma Aicher Fancommunity (inoffiziell)</title>
 <meta name="description" content="Countdown, Rennkalender, Ergebnisse und News zu Emma Aicher. Inoffizielle, private Fancommunity.">
@@ -21,10 +21,9 @@
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="app-180.png">
-<link rel="stylesheet" href="stil.css?v=10">
-<script src="sprache.js?v=13" defer></script>
-<script src="app.js?v=9" defer></script>
-<script src="foto.js?v=4" defer></script>
+<link rel="stylesheet" href="stil.css?v=11">
+<script src="sprache.js?v=14" defer></script>
+<script src="app.js?v=10" defer></script>
 </head>
 <body>
 <header class="held">
@@ -38,9 +37,7 @@
   <h1>GEMMA EMMA!</h1>
   <p class="zeile"><span class="balken">Emma Aicher Fancommunity</span><span class="inoff" data-i="inoff">inoffiziell</span></p>
  </div>
- <div class="b fotowahl" id="fotowahl" hidden><button type="button" class="knopf" id="fotoja" data-i="kFoto">Fotos von Emma zeigen</button><p data-i="pFoto">Die Fotos kommen direkt von Red Bull, dabei erhält Red Bull deine IP-Adresse. Einmal zustimmen reicht.</p></div>
- <div class="b fotozone" id="emmafoto" hidden><div class="fotobox" id="fotobox"></div>
-  <div class="fotoleiste"><span id="fotosteuer" hidden><button type="button" id="fotozur" aria-label="Voriges Foto">‹</button><button type="button" id="fotostopp" aria-label="Wechsel anhalten" aria-pressed="true">▶</button><button type="button" id="fotovor" aria-label="Nächstes Foto">›</button></span><a href="https://www.redbullcontentpool.com/" target="_blank" rel="noopener" data-i="qFoto">Quelle: Red Bull Content Pool</a><button type="button" class="text" id="fotonein" data-i="nFoto">Fotos ausblenden</button></div></div>
+ <div class="b fotolink"><a class="knopf" href="https://www.redbullcontentpool.com/athletes/13692" target="_blank" rel="noopener" data-i="kFoto">Fotos von Emma bei Red Bull ansehen</a></div>
  <svg class="hang" viewBox="0 0 1440 430" aria-hidden="true"><path d="M560 330 L770 40 L980 300 L1200 430 L560 430 Z" fill="#8FE0FF"/><path d="M770 40 L694 145 L738 166 L776 132 L818 176 L858 149 Z" fill="#fff"/><path d="M0 110 C420 170 860 330 1440 400 L1440 432 L0 432 Z" fill="#fff"/><g transform="translate(860 158) scale(1.05) rotate(14)">
 <path d="M-120 164 C-210 152 -270 118 -345 62 C-322 104 -340 112 -412 104 C-362 132 -380 146 -462 156 C-350 178 -230 180 -120 164 Z" fill="#FFFFFF"></path>
 <g fill="#FFFFFF"><circle cx="-392" cy="70" r="11"></circle><circle cx="-446" cy="122" r="8"></circle><circle cx="-300" cy="58" r="8"></circle></g>
@@ -66,7 +63,7 @@
  <div class="wetter" id="wetter" hidden></div>
  <noscript><p>Für Countdown und Rennkalender braucht die Seite JavaScript.</p></noscript>
 </div></div>
-<section id="bericht" hidden><div class="b"><h2 id="btitel"></h2><dl class="bericht" id="bpunkte"></dl><h3 data-i="hMedien">Das schreiben die Medien</h3><ul class="news" id="blinks"></ul><p class="klein" id="bstand"></p></div></section>
+<section id="bericht" hidden><div class="b"><h2 id="btitel"></h2><dl class="bericht" id="bpunkte"></dl><div class="fotos" id="bfotos" hidden></div><h3 data-i="hMedien">Das schreiben die Medien</h3><ul class="news" id="blinks"></ul><p class="klein" id="bstand"></p></div></section>
 <section id="rennen" class="eis"><div class="b">
  <h2 data-i="hNext">Die nächsten Rennen</h2>
  <ul class="liste" id="naechste"></ul>
@@ -77,6 +74,7 @@
  <div><h2 data-i="hSaison">Emmas Saison</h2><ul class="liste" id="saison"></ul></div>
  <div><h2 data-i="hGesamt">Gesamtweltcup</h2><ol class="wertung" id="wertung"></ol><p class="klein" id="wstand"></p></div>
 </div>
+<div class="b" id="sfotobox" hidden><h2 class="fotoh" data-i="hSFotos">Emma in dieser Saison</h2><div class="fotos" id="sfotos"></div></div>
 <div class="b"><h2 class="diszh" data-i="hDisz">Disziplinenweltcup</h2><div class="disz" id="disz"></div></div></section>
 <section id="news" class="eis"><div class="b"><div id="hlb" hidden><h2 data-i="hHigh">Das war schon los</h2><ul class="news" id="high"></ul></div><h2 data-i="hNews">News über Emma</h2><ul class="news" id="meldungen"></ul>
  <p class="klein" data-i="newsQ">Die Links führen direkt zu den Berichten der genannten Medien.</p></div></section>

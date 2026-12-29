@@ -2,7 +2,7 @@
  'use strict';
  var ISO={AUT:'AT',SUI:'CH',GER:'DE',ITA:'IT',FRA:'FR',USA:'US',CAN:'CA',FIN:'FI',SVK:'SK',SLO:'SI',AND:'AD',NOR:'NO',SWE:'SE',CZE:'CZ'},ORTS={de:'de-DE',en:'en-GB',sv:'sv-SE'};
  var BERGFEX={'Gosau':'https://www.bergfex.at/gosau/wetter/','Flachau':'https://www.bergfex.com/flachau/wetter/','Val di Fassa':'https://www.bergfex.com/sommer/passo-pellegrino-fassatal/wetter/'};
- var $=function(i){return document.getElementById(i)},DE={},L='de',D=null,B={},uhr=0;
+ var $=function(i){return document.getElementById(i)},DE={},L='de',D=null,B={},F=[],uhr=0;
  function el(t,k,x){var e=document.createElement(t);if(k)e.className=k;if(x!=null)e.textContent=x;return e}
  function merk(k,v){try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){return null}}
  function T(k,o){var s=TEXTE[L][k];if(s==null)s=TEXTE.de[k];if(s==null)s=k;for(var n in o||{})s=s.replace('{'+n+'}',o[n]);return s}
@@ -26,6 +26,9 @@ function streams(r){var p=$('streams');p.textContent='';Object.keys(STREAM).forE
 function sender(r){var s=(B.tv||{})[r.id],b=(B.startnummer||{})[r.id];return (b?' '+T('bib',{n:b.nr}).trim():'')+(s&&s.length?' '+T('live')+s.join(', ')+'.':'')}
 // Datum und Uhrzeit einer Meldung, ohne bekannte Uhrzeit nur das Datum
 function wann(d){if(!d)return'';var t=new Date(d.length>10?d:d+'T12:00:00Z');if(isNaN(t))return'';var o={day:'numeric',month:'long',timeZone:'Europe/Berlin'},s=t.toLocaleDateString(ORTS[L],o);return ' · '+s+(d.length>10?', '+t.toLocaleTimeString(ORTS[L],{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Berlin'})+T('uhr'):'')}
+// Fotos nur beim passenden Rennen: im Rennbericht, wenn das Rennen dazugehoert, sonst unter der Saison mit Ort und Datum
+function bild(f){var r=D.rennen.find(function(x){return x.id===f.rennen}),t=T(r.disziplin)+T('in_')+r.ort,g=el('figure'),a=el('a'),i=el('img');a.href='/bilder/'+f.id+'.jpg';a.target='_blank';i.src='/bilder/'+f.id+'-klein.jpg';i.width=f.b;i.height=f.h;i.loading='lazy';i.alt='Emma Aicher, '+t;a.append(i);g.append(a,el('figcaption',null,t+', '+tag(r.datum,{day:'numeric',month:'long',year:'numeric'})+('platz' in r?': '+(r.platz?rang(r.platz):T('aus')):'')));g.append(el('small',null,T('foto')+f.name));return g}
+function fotos(){leer('bfotos','sfotos');var im=((B.bericht||{}).rennen)||[],da=F.filter(function(f){return /^[a-z0-9-]+$/.test(f.id)&&f.bis>=heute()&&D.rennen.some(function(r){return r.id===f.rennen})}).sort(function(a,b){return a.datum<b.datum?1:-1}),x=da.filter(function(f){return im.indexOf(f.rennen)>=0}).slice(0,4),y=da.filter(function(f){return im.indexOf(f.rennen)<0}).slice(0,6);x.forEach(function(f){$('bfotos').append(bild(f))});y.forEach(function(f){$('sfotos').append(bild(f))});$('bfotos').hidden=!x.length;$('sfotobox').hidden=!y.length}
 function bericht(){
  leer('bpunkte','blinks','ltab','high');var H=B.highlights||[];$('hlb').hidden=!H.length;H.forEach(function(x){if(!/^https:\/\//.test(x.url))return;var t=x[L]||x.de,li=el('li'),a=el('a',null,t[0]);a.href=x.url;a.rel='noopener';li.append(a,el('p',null,t[1]),el('small',null,x.quelle+' · '+tag(x.datum,{day:'numeric',month:'long'})));$('high').append(li)});var b=B.bericht,p=b&&(b.punkte[L]||b.punkte.de);$('bericht').hidden=!p;
  if(p){$('btitel').textContent=T(b.phase==='nach'?'nach':'vor')+b.ort;p.forEach(function(x){var k=el('div');k.append(el('dt',null,x[0]),el('dd',null,x[1]));$('bpunkte').append(k)});
@@ -37,7 +40,7 @@ function bericht(){
  z.forEach(function(x){var tr=el('tr',x[1]==='Emma Aicher'?'emma':'');x.forEach(function(y){tr.append(el('td',null,y))});$('ltab').append(tr)})}
 function zeichnen(){
   if(!D)return;clearInterval(uhr);leer('naechste','saison','wertung','disz','meldungen');
-  var h=heute(),liste=D.rennen.filter(function(r){return r.datum>=h&&!('platz' in r)}),komm=liste.filter(function(r){return !weg(r)}),mitW=false;bericht();
+  var h=heute(),liste=D.rennen.filter(function(r){return r.datum>=h&&!('platz' in r)}),komm=liste.filter(function(r){return !weg(r)}),mitW=false;bericht();fotos();
   liste.slice(0,8).forEach(function(r){var li=zeile(r),s=el('span',weg(r)?'rechts weg':'rechts',weg(r)?weg(r):r.zeiten?zeit(r.zeiten[0]):T(r.hinweis||'')),w=weg(r)?null:wetter(r);if(w){mitW=true;var k=el('small',null,w.bild+' '+w.w.min+' / '+w.w.max+' °C');k.title=w.text;k.setAttribute('aria-label',w.text+', '+w.w.min+' / '+w.w.max+' °C');s.append(k)}li.append(s);$('naechste').append(li)});
   $('wquelle').hidden=!mitW;
   D.rennen.filter(function(r){return 'platz' in r}).reverse().forEach(function(r){var li=zeile(r),s=el('span','rechts');s.append(r.platz?el('span','platz'+(r.platz<=3?' podest':''),rang(r.platz)):el('span','aus',T('aus')));li.append(s);$('saison').append(li)});
@@ -69,7 +72,7 @@ function zeichnen(){
  document.querySelectorAll('[data-lang]').forEach(function(b){b.addEventListener('click',function(){merk('sprache',b.dataset.lang);sprache(b.dataset.lang)})});
  var q=new URLSearchParams(location.search),wahl=q.get('lang')||merk('sprache')||(navigator.language||'de').slice(0,2).toLowerCase();
  sprache(TEXTE[wahl]?wahl:'en');
- function laden(){return fetch('daten.json?'+Math.floor(Date.now()/6e5)).then(function(a){if(!a.ok)throw 0;return a.json()}).then(function(d){D=d;zeichnen();return fetch('berichte.json?'+Math.floor(Date.now()/6e5)).then(function(a){return a.json()}).then(function(b){B=b;zeichnen()}).catch(function(){})})}
+ function laden(){return fetch('daten.json?'+Math.floor(Date.now()/6e5)).then(function(a){if(!a.ok)throw 0;return a.json()}).then(function(d){D=d;zeichnen();return fetch('berichte.json?'+Math.floor(Date.now()/6e5)).then(function(a){return a.json()}).then(function(b){B=b;zeichnen();return fetch('/bilder/liste.json',{cache:'no-cache'}).then(function(a){return a.json()}).then(function(f){F=f;fotos()})}).catch(function(){})})}
  laden().catch(function(){$('wann').textContent=T('fehler')});
  setInterval(function(){if(!document.hidden)laden().catch(function(){})},6e5);
  // App

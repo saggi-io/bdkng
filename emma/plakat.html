@@ -7,11 +7,12 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Fotoplakat – GEMMA EMMA!</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="plakat.css?v=1">
+<link rel="stylesheet" href="plakat.css?v=2">
 <script src="plakat.js?v=2" defer></script>
+<script src="hochladen.js?v=1" defer></script>
 </head>
 <body>
-<header><h1>Fotoplakat</h1><p>Das Foto bleibt auf deinem Gerät. Es wird nirgends hochgeladen und nicht verändert.</p></header>
+<header><h1>Fotoplakat</h1><p>Das Foto wird nicht verändert. Es bleibt auf deinem Gerät, bis du es unten in den Rennbericht stellst.</p></header>
 <main>
 <section class="wahl">
  <div class="feld" id="fotofeld">
@@ -24,6 +25,10 @@
  <div class="feld" id="eigen" hidden><label for="t1">Überschrift</label><input id="t1" maxlength="26"><label for="t2">Text</label><input id="t2" maxlength="60"></div>
  <fieldset><legend>Farbe</legend><div class="reihe" id="farben"></div></fieldset>
  <fieldset><legend>Format</legend><div class="reihe" id="formate"></div></fieldset>
+ <div class="kasten"><h2>In den Rennbericht auf der Homepage</h2>
+  <div id="anmelden"><p>Einmal je Gerät: Code anfordern, er kommt als Push auf dein Handy.</p><button type="button" class="knopf hell" id="codeholen">Code anfordern</button><label for="code">Code aus dem Push</label><input id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6"><button type="button" class="knopf" id="codeok">Gerät anmelden</button></div>
+  <div id="stellen" hidden><label for="rennen">Wo wurde das Foto gemacht?</label><select id="rennen"></select><p class="klein">Das Foto erscheint nur bei genau diesem Rennen. Ort und Datum stehen im Content Pool beim Foto.</p><button type="button" class="knopf" id="hoch">Foto in den Rennbericht stellen</button><ul id="meine"></ul></div>
+  <p id="hmeldung" role="status"></p></div>
 </section>
 <section class="bild">
  <canvas id="c" width="1080" height="1350" role="img" aria-label="Vorschau des Plakats"></canvas>
