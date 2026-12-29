@@ -18,7 +18,8 @@ h2{font-size:clamp(1.9rem,5.4vw,3rem)}
 .held .innen{padding:1.5rem 1.25rem 0;position:relative;z-index:1}
 h1{font-size:clamp(3.4rem,14vw,8rem);line-height:.88}
 .balken{display:inline-block;background:var(--gelb);color:var(--nacht);font-weight:900;font-style:italic;font-size:clamp(1.15rem,4.4vw,2.1rem);line-height:1;padding:.42em .8em;margin-top:.7rem;clip-path:polygon(2% 0,100% 0,98% 100%,0 100%)}
-.stempel{display:inline-block;color:var(--rot);background:#fff;border:3px solid var(--rot);border-radius:.4rem;font-weight:600;letter-spacing:.12em;font-size:.82rem;line-height:1;padding:.5em .7em;transform:rotate(-5deg);margin-left:.8rem;vertical-align:middle}
+.zeile{display:flex;flex-wrap:wrap;align-items:stretch;gap:.35rem 0;margin:.9rem 0 0}.zeile .balken{margin-top:0;clip-path:polygon(.7rem 0,100% 0,calc(100% - .7rem) 100%,0 100%)}
+.inoff{display:flex;align-items:center;background:#fff;color:var(--nacht);font-weight:900;font-style:italic;font-size:clamp(.95rem,2.6vw,1.3rem);line-height:1;padding:.45em 1.3em .5em 1.4em;margin-left:-.3rem;clip-path:polygon(.7rem 0,100% 0,calc(100% - .7rem) 100%,0 100%)}
 .hang{display:block;width:100%;height:auto;margin-top:-1rem}
 .zaehler{background:#fff;padding:.5rem 0 3.5rem}
 .zaehler h2{margin-bottom:.4rem}
@@ -87,4 +88,8 @@ button.knopf{border:0;font-family:inherit;cursor:pointer}.knopf[hidden]{display:
 
 .live{margin-top:1.6rem}.live h3{margin:0}.live .knopf{margin:.7rem .6rem 0 0}.live .klein{margin-top:.8rem}
 .knopf.ticker{background:var(--blau)}.knopf.ticker:hover{background:var(--nacht)}
-.fotobox{margin:1.2rem 0 0;max-width:894px;aspect-ratio:894/640;background:#8FE0FF;border-radius:.5rem;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:1rem}.fotobox p{max-width:32rem;margin:0 0 .8rem}.fotobox.da{padding:0}.fotobox iframe{border:0;width:100%;height:100%;display:block}
+.fotowahl{position:relative;z-index:1;padding-top:1.4rem}.fotowahl[hidden],.fotozone[hidden],.hang[hidden],.fotoleiste [hidden]{display:none}.fotowahl .knopf{background:var(--gelb);color:var(--nacht);margin:0}.fotowahl .knopf:hover{background:#fff}.fotowahl p{margin:.6rem 0 0;max-width:34rem;font-size:.95rem}
+.fotozone{padding-top:1.8rem;padding-bottom:2.2rem}.fotobox{position:relative;max-width:894px;aspect-ratio:894/640;background:var(--nacht);border-radius:.5rem;overflow:hidden}.fotobox iframe{position:absolute;inset:0;border:0;width:100%;height:100%;opacity:0;transition:opacity .7s}.fotobox iframe.da{opacity:1}
+.fotoleiste{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.4rem;max-width:894px;margin-top:.7rem;font-size:.95rem}.fotoleiste a{color:#fff}.fotoleiste a:hover{color:var(--gelb)}.fotoleiste button{font:600 1.1rem/1 Kanit,sans-serif;min-width:2.75rem;min-height:2.75rem;color:#fff;background:var(--nacht);border:0;border-radius:.4rem;margin-right:.4rem;cursor:pointer}.fotoleiste button:hover{background:var(--gelb);color:var(--nacht)}.fotoleiste .text{background:none;font:inherit;text-decoration:underline;text-underline-offset:.18em;padding:0;margin-left:auto}.fotoleiste .text:hover{background:none;color:var(--gelb)}
+@media(prefers-reduced-motion:reduce){.fotobox iframe{transition:none}}
+.innen .zeile{margin-top:1rem}@media(max-width:34rem){.inoff{margin-left:0}}

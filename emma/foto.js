@@ -1,8 +1,16 @@
-// Eingebettetes Foto aus dem Red Bull Content Pool: jeden Tag das nächste aus einbettung.json, geladen wird erst nach Klick
+// Fotos aus dem Red Bull Content Pool, nur per Einbettung. Geladen wird erst nach einmaliger Zustimmung, dann wechseln sie durch.
 (function(){'use strict';
-var probe=new URLSearchParams(location.search).get('foto')==='probe';
+var $=function(i){return document.getElementById(i)},l=[],n=0,uhr=0,stopp=matchMedia('(prefers-reduced-motion:reduce)').matches,box=$('fotobox');
+function merk(w){try{if(w===undefined)return localStorage.getItem('fotos');if(w)localStorage.setItem('fotos',w);else localStorage.removeItem('fotos')}catch(e){return null}}
+function weiter(){clearTimeout(uhr);if(!stopp&&l.length>1)uhr=setTimeout(function(){if(document.hidden)weiter();else zeig(n+1)},9000)}
+function zeig(i){n=(i+l.length)%l.length;clearTimeout(uhr);
+ var f=document.createElement('iframe');f.src='https://www.redbullcontentpool.com/embed/photos/'+l[n]+'?mode=light';f.title='Emma Aicher, Red Bull Content Pool ('+(n+1)+'/'+l.length+')';f.referrerPolicy='strict-origin-when-cross-origin';f.allowFullscreen=true;
+ var fertig=false,da=function(){if(fertig||!f.isConnected)return;fertig=true;f.className='da';setTimeout(function(){while(box.firstChild&&box.firstChild!==f)box.firstChild.remove()},800);weiter()};
+ f.onload=function(){setTimeout(da,700)};setTimeout(da,8000);while(box.children.length>1)box.lastChild.remove();box.append(f)}
+function an(){$('fotowahl').hidden=true;document.querySelector('.hang').setAttribute('hidden','');$('emmafoto').hidden=false;$('fotosteuer').hidden=l.length<2;knopf();zeig(n)}
+function aus(){merk('');clearTimeout(uhr);box.textContent='';$('emmafoto').hidden=true;document.querySelector('.hang').removeAttribute('hidden');$('fotowahl').hidden=false}
+function knopf(){var k=$('fotostopp');k.textContent=stopp?'▶':'❚❚';k.setAttribute('aria-pressed',stopp)}
+$('fotoja').onclick=function(){merk('ja');an()};$('fotonein').onclick=aus;$('fotovor').onclick=function(){zeig(n+1)};$('fotozur').onclick=function(){zeig(n-1)};$('fotostopp').onclick=function(){stopp=!stopp;knopf();if(stopp)clearTimeout(uhr);else weiter()};
 fetch('einbettung.json',{cache:'no-cache'}).then(function(a){return a.json()}).then(function(d){
- var l=(d.fotos||[]).filter(function(i){return /^[a-f0-9]{24}$/.test(i)});if(!l.length||!(d.frei||probe))return;
- var id=l[Math.floor(Date.now()/864e5)%l.length];document.getElementById('emmafoto').hidden=false;
- document.getElementById('fotoladen').onclick=function(){var b=document.getElementById('fotobox'),f=document.createElement('iframe');f.src='https://www.redbullcontentpool.com/embed/photos/'+id+'?mode=light';f.title=document.querySelector('#emmafoto h2').textContent+' – Red Bull Content Pool';f.referrerPolicy='strict-origin-when-cross-origin';f.allowFullscreen=true;b.textContent='';b.className='fotobox da';b.append(f)}
-}).catch(function(){})})();
+ l=(d.fotos||[]).filter(function(i,k,a){return /^[a-f0-9]{24}$/.test(i)&&a.indexOf(i)===k});if(!l.length||!d.frei)return;
+ n=Math.floor(Date.now()/864e5)%l.length;if(merk()==='ja')an();else $('fotowahl').hidden=false}).catch(function(){})})();

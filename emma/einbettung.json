@@ -1,7 +1,8 @@
 {
- "hinweis": "Fotos aus dem Red Bull Content Pool, nur per Einbettung. Je Tag das nächste. frei=true zeigt den Bereich für alle, vorher nur mit ?foto=probe.",
+ "hinweis": "Fotos aus dem Red Bull Content Pool, nur per Einbettung. Sie wechseln oben auf der Startseite durch. frei=false blendet alles aus.",
  "frei": true,
  "fotos": [
-  "6b33b72934cf8c471d223231"
+  "6b33b72934cf8c471d223231",
+  "6b33df5bae341dfa08d8ec7c"
  ]
 }

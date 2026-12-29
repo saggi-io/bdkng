@@ -162,7 +162,11 @@
    "ort": "Flachau",
    "land": "AUT",
    "disziplin": "Riesenslalom",
-   "hinweis": "Nachtrennen"
+   "hinweis": "Nachtrennen",
+   "zeiten": [
+    "17:45",
+    "20:45"
+   ]
   },
   {
    "id": "131655",
@@ -170,7 +174,11 @@
    "ort": "Flachau",
    "land": "AUT",
    "disziplin": "Slalom",
-   "hinweis": "Nachtrennen"
+   "hinweis": "Nachtrennen",
+   "zeiten": [
+    "18:00",
+    "21:00"
+   ]
   },
   {
    "id": "131658",

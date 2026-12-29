@@ -24,10 +24,12 @@ var STREAM={'ZDF':['ZDF','https://www.zdf.de/wintersport-livestreams-live-tv-100
 var TICKER={'131608':5017,'131609':5018,'131654':5019};
 function streams(r){var p=$('streams');p.textContent='';Object.keys(STREAM).forEach(function(s){if(((B.tv||{})[r.id]||[]).indexOf(s)<0)return;var a=el('a','knopf','▶ '+STREAM[s][0]);a.href=STREAM[s][1];a.rel='noopener';a.target='_blank';p.append(a)});var c=TICKER[r.id],t=el('a','knopf ticker','⏱ '+T('ticker'));t.href=c?'https://live.fis-ski.com/al/'+c:'https://www.fis-ski.com/DB/alpine-skiing/live.html';t.rel='noopener';t.target='_blank';p.append(t);$('live').hidden=false}
 function sender(r){var s=(B.tv||{})[r.id],b=(B.startnummer||{})[r.id];return (b?' '+T('bib',{n:b.nr}).trim():'')+(s&&s.length?' '+T('live')+s.join(', ')+'.':'')}
+// Datum und Uhrzeit einer Meldung, ohne bekannte Uhrzeit nur das Datum
+function wann(d){if(!d)return'';var t=new Date(d.length>10?d:d+'T12:00:00Z');if(isNaN(t))return'';var o={day:'numeric',month:'long',timeZone:'Europe/Berlin'},s=t.toLocaleDateString(ORTS[L],o);return ' · '+s+(d.length>10?', '+t.toLocaleTimeString(ORTS[L],{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Berlin'})+T('uhr'):'')}
 function bericht(){
  leer('bpunkte','blinks','ltab','high');var H=B.highlights||[];$('hlb').hidden=!H.length;H.forEach(function(x){if(!/^https:\/\//.test(x.url))return;var t=x[L]||x.de,li=el('li'),a=el('a',null,t[0]);a.href=x.url;a.rel='noopener';li.append(a,el('p',null,t[1]),el('small',null,x.quelle+' · '+tag(x.datum,{day:'numeric',month:'long'})));$('high').append(li)});var b=B.bericht,p=b&&(b.punkte[L]||b.punkte.de);$('bericht').hidden=!p;
  if(p){$('btitel').textContent=T(b.phase==='nach'?'nach':'vor')+b.ort;p.forEach(function(x){var k=el('div');k.append(el('dt',null,x[0]),el('dd',null,x[1]));$('bpunkte').append(k)});
-  b.links.forEach(function(x){if(!/^https:\/\//.test(x[2]))return;var li=el('li'),a=el('a',null,x[0]);a.href=x[2];a.rel='noopener';li.append(a,el('small',null,x[1]));$('blinks').append(li)});
+  b.links.forEach(function(x){if(!/^https:\/\//.test(x[2]))return;var li=el('li'),a=el('a',null,x[0]);a.href=x[2];a.rel='noopener';li.append(a,el('small',null,x[1]+wann(x[3])));$('blinks').append(li)});
   $('bstand').textContent=T('bstand')+tag(B.stand.slice(0,10),{day:'numeric',month:'long',year:'numeric'})+'.'}
  var P=B.podest||{},r=D.rennen.filter(function(x){return P[x.id]}).pop();$('letztes').hidden=!r;if(!r)return;
  $('ltitel').textContent=T('letzt')+T(r.disziplin)+T('in_')+r.ort;
@@ -43,7 +45,7 @@ function zeichnen(){
   $('wstand').textContent=T('stand')+tag(D.wertung.stand,{day:'numeric',month:'long',year:'numeric'});
   (D.disziplinen||[]).forEach(function(x){var k=el('div'),o=el('ol','wertung');k.append(el('h3',null,T(x.name)),o);wertung(o,x.liste);if(!x.liste.some(function(y){return y[0]==='Emma Aicher'}))k.append(el('p','klein',(x.emma.punkte?T('emmaP',{p:x.emma.punkte}):T('emma0'))+(x.emma.rang?' ('+rang(x.emma.rang)+')':'')));$('disz').append(k)});
   document.querySelector('.diszh').hidden=!(D.disziplinen||[]).length;
-  D.news.forEach(function(n){if(!/^https:\/\//.test(n.url))return;var li=el('li'),a=el('a',null,n.titel);a.href=n.url;a.rel='noopener';li.append(a,el('small',null,n.quelle+' · '+new Date(n.datum).toLocaleDateString(ORTS[L],{day:'numeric',month:'long',timeZone:'Europe/Berlin'})));$('meldungen').append(li)});
+  D.news.forEach(function(n){if(!/^https:\/\//.test(n.url))return;var li=el('li'),a=el('a',null,n.titel);a.href=n.url;a.rel='noopener';li.append(a,el('small',null,n.quelle+wann(n.datum)));$('meldungen').append(li)});
   $('stand').textContent=T('akt')+new Date(D.stand).toLocaleString(ORTS[L],{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Berlin'})+T('uhr')+T('zeitz')+'.';
   var gez=null;
   function wbox(n){if(gez===n.id)return;gez=n.id;streams(n);var k=$('wetter'),w=wetter(n);k.textContent='';k.hidden=!w;if(!w)return;var b=el('span','bild',w.bild);b.setAttribute('aria-hidden','true');

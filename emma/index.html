@@ -21,10 +21,10 @@
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="app-180.png">
-<link rel="stylesheet" href="stil.css?v=8">
-<script src="sprache.js?v=12" defer></script>
-<script src="app.js?v=8" defer></script>
-<script src="foto.js?v=1" defer></script>
+<link rel="stylesheet" href="stil.css?v=9">
+<script src="sprache.js?v=13" defer></script>
+<script src="app.js?v=9" defer></script>
+<script src="foto.js?v=2" defer></script>
 </head>
 <body>
 <header class="held">
@@ -36,8 +36,11 @@
    <button type="button" data-lang="sv" aria-label="Svenska"><svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#006AA7" d="M0 0h30v20H0z"/><path fill="#FECC02" d="M9 0h4v20H9zM0 8h30v4H0z"/></svg></button></div></div>
  <div class="b innen">
   <h1>GEMMA EMMA!</h1>
-  <p class="zeile"><span class="balken">Emma Aicher Fancommunity</span><span class="stempel" data-i="inoff">INOFFIZIELL</span></p>
+  <p class="zeile"><span class="balken">Emma Aicher Fancommunity</span><span class="inoff" data-i="inoff">inoffiziell</span></p>
  </div>
+ <div class="b fotowahl" id="fotowahl" hidden><button type="button" class="knopf" id="fotoja" data-i="kFoto">Fotos von Emma zeigen</button><p data-i="pFoto">Die Fotos kommen direkt von Red Bull, dabei erhält Red Bull deine IP-Adresse. Einmal zustimmen reicht.</p></div>
+ <div class="b fotozone" id="emmafoto" hidden><div class="fotobox" id="fotobox"></div>
+  <div class="fotoleiste"><span id="fotosteuer" hidden><button type="button" id="fotozur" aria-label="Voriges Foto">‹</button><button type="button" id="fotostopp" aria-label="Wechsel anhalten" aria-pressed="false">❚❚</button><button type="button" id="fotovor" aria-label="Nächstes Foto">›</button></span><a href="https://www.redbullcontentpool.com/" target="_blank" rel="noopener" data-i="qFoto">Quelle: Red Bull Content Pool</a><button type="button" class="text" id="fotonein" data-i="nFoto">Fotos ausblenden</button></div></div>
  <svg class="hang" viewBox="0 0 1440 430" aria-hidden="true"><path d="M560 330 L770 40 L980 300 L1200 430 L560 430 Z" fill="#8FE0FF"/><path d="M770 40 L694 145 L738 166 L776 132 L818 176 L858 149 Z" fill="#fff"/><path d="M0 110 C420 170 860 330 1440 400 L1440 432 L0 432 Z" fill="#fff"/><g transform="translate(860 158) scale(1.05) rotate(14)">
 <path d="M-120 164 C-210 152 -270 118 -345 62 C-322 104 -340 112 -412 104 C-362 132 -380 146 -462 156 C-350 178 -230 180 -120 164 Z" fill="#FFFFFF"></path>
 <g fill="#FFFFFF"><circle cx="-392" cy="70" r="11"></circle><circle cx="-446" cy="122" r="8"></circle><circle cx="-300" cy="58" r="8"></circle></g>
@@ -63,9 +66,6 @@
  <div class="wetter" id="wetter" hidden></div>
  <noscript><p>Für Countdown und Rennkalender braucht die Seite JavaScript.</p></noscript>
 </div></div>
-<section id="emmafoto" class="eis" hidden><div class="b"><h2 data-i="hFoto">Emma im Bild</h2>
- <div class="fotobox" id="fotobox"><p data-i="pFoto">Das Foto kommt direkt vom Red Bull Content Pool. Beim Laden erhält Red Bull deine IP-Adresse.</p><button type="button" class="knopf" id="fotoladen" data-i="kFoto">Foto laden</button></div>
- <p class="klein"><a href="https://www.redbullcontentpool.com/" rel="noopener" data-i="qFoto">Quelle: Red Bull Content Pool</a></p></div></section>
 <section id="bericht" hidden><div class="b"><h2 id="btitel"></h2><dl class="bericht" id="bpunkte"></dl><h3 data-i="hMedien">Das schreiben die Medien</h3><ul class="news" id="blinks"></ul><p class="klein" id="bstand"></p></div></section>
 <section id="rennen" class="eis"><div class="b">
  <h2 data-i="hNext">Die nächsten Rennen</h2>
@@ -86,7 +86,7 @@
   <a class="knopf" href="https://www.facebook.com/61597891839924" rel="noopener" data-i="kFb">Auf Facebook folgen</a>
   <a class="knopf" href="https://www.instagram.com/gemmaemma.fan/" rel="noopener" data-i="kIg">Auf Instagram folgen</a></div>
  <div><h2 data-i="hEmma">Direkt von Emma</h2><p data-i="pEmma">Ihre eigenen Beiträge, Bilder und Storys gibt es auf ihrem offiziellen Konto.</p>
-  <a class="knopf" href="https://www.instagram.com/emmaaicher/" rel="noopener">@emmaaicher</a></div></div></section>
+  <a class="knopf" href="https://www.instagram.com/emmaaicher/" target="_blank" rel="noopener">@emmaaicher</a></div></div></section>
 <section id="app"><div class="b"><h2 data-i="hApp">Als App installieren</h2>
  <p data-i="pApp">GEMMA EMMA! passt auf jeden Startbildschirm. Kostenlos, ohne App Store und ohne Anmeldung.</p>
  <button type="button" class="knopf" id="installieren" hidden data-i="kApp">Jetzt installieren</button>
