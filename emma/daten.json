@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T09:27:59.898+01:00",
+ "stand": "2026-12-29T10:28:01.960+01:00",
  "rennen": [
   {
    "id": "131577",
@@ -150,7 +150,11 @@
    "zeiten": [
     "10:00",
     "13:00"
-   ]
+   ],
+   "platz": null,
+   "ausfall": true,
+   "quelle": "Sportschau",
+   "quelle_url": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co21348/dachstein-west---gosau/ma12539508/liveticker-list"
   },
   {
    "id": "131654",
