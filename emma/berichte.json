@@ -208,5 +208,26 @@
    "nr": 6,
    "url": "https://www.laola1.at/de/red/wintersport/ski-alpin/weltcup-damen/startliste-fuer-den-slalom-der-frauen-in-gosau/"
   }
+ },
+ "zwischenstand": {
+  "131609": {
+   "platz": null,
+   "ausfall": true,
+   "podest": [
+    [
+     "Anna Swenn-Larsson",
+     "SWE"
+    ],
+    [
+     "Mikaela Shiffrin",
+     "USA"
+    ],
+    [
+     "Katharina Truppe",
+     "AUT"
+    ]
+   ],
+   "url": "https://www.laola1.at/de/red/wintersport/ski-alpin/weltcup-damen/ski-weltcup-heute--slalom-der-frauen-in-gosau/"
+  }
  }
 }
