@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T19:27:59.220+01:00",
+ "stand": "2026-12-29T21:27:59.110+01:00",
  "rennen": [
   {
    "id": "131577",
@@ -344,17 +344,22 @@
   }
  ],
  "wertung": {
-  "stand": "2026-12-28",
+  "stand": "2026-12-29",
   "liste": [
    [
     "Lara Colturi",
     "ALB",
-    486
+    526
    ],
    [
     "Camille Rast",
     "SUI",
-    379
+    403
+   ],
+   [
+    "Zrinka Ljutić",
+    "CRO",
+    374
    ],
    [
     "Emma Aicher",
@@ -362,14 +367,9 @@
     340
    ],
    [
-    "Zrinka Ljutić",
-    "CRO",
-    314
-   ],
-   [
-    "Alice Robinson",
-    "NZL",
-    299
+    "Mikaela Shiffrin",
+    "USA",
+    331
    ]
   ]
  },
@@ -532,12 +532,17 @@
     [
      "Lara Colturi",
      "ALB",
-     360
+     400
     ],
     [
      "Camille Rast",
      "SUI",
-     249
+     273
+    ],
+    [
+     "Anna Swenn-Larsson",
+     "SWE",
+     232
     ],
     [
      "Emma Aicher",
@@ -545,24 +550,19 @@
      218
     ],
     [
-     "Anna Swenn-Larsson",
-     "SWE",
-     182
-    ],
-    [
      "Katharina Truppe",
      "AUT",
-     170
+     206
     ]
    ],
    "emma": {
-    "rang": 3,
+    "rang": 4,
     "punkte": 218
    }
   }
  ],
  "wetter": {
-  "stand": "2026-12-29T18:27:58.894+01:00",
+  "stand": "2026-12-29T21:27:59.110+01:00",
   "rennen": {
    "131609": {
     "code": 61,
@@ -575,18 +575,18 @@
    "131654": {
     "code": 71,
     "max": -2,
-    "min": -13,
-    "schnee": 2,
+    "min": -15,
+    "schnee": 1,
     "nass": 92,
-    "wind": 20
+    "wind": 15
    },
    "131655": {
-    "code": 73,
-    "max": -1,
-    "min": -13,
-    "schnee": 4,
+    "code": 2,
+    "max": 1,
+    "min": -17,
+    "schnee": 0,
     "nass": 62,
-    "wind": 20
+    "wind": 15
    }
   }
  }
