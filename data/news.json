@@ -1,5 +1,20 @@
 [
   {
+    "id": "hand-2026-12-29-296873358",
+    "checked": "2026-12-29",
+    "valid_until": "2027-01-08",
+    "categories": [
+      "termine"
+    ],
+    "title": "Power Aqua-Fitness in der Odenwald Therme ab 14. Januar",
+    "paragraphs": [
+      "Die Odenwald Therme bietet einen neuen Aqua-Fitness-Kurs an. Er läuft an zehn Donnerstagen vom 14. Januar bis 18. März 2027, jeweils um 18 Uhr. Eine Einheit dauert 45 Minuten, der Kurs mit zehn Einheiten kostet 150 Euro. Es gibt maximal 25 Plätze, die Anmeldung ist ab sofort an der Thermenkasse möglich. Laut Plakat ist das Training schonend, für jedes Alter und für Einsteiger wie Fortgeschrittene geeignet."
+    ],
+    "source": "Odenwald Therme",
+    "url": "https://bdkng.de",
+    "zeit": "11:08"
+  },
+  {
     "id": "verkehr-live-522293476",
     "checked": "2026-12-29",
     "valid_until": "2027-01-12",
