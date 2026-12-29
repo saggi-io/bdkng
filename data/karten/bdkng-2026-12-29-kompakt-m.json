@@ -1,0 +1,29 @@
+{
+ "rubrik": "aktuell",
+ "titel": "Heute früh in Bad König: 4 Neuigkeiten",
+ "ueber": "Di. 29.12. · 07:30 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Wetter heute: bedeckt, 5 bis 7 °C",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Ärzte-Service Bad König: Anneken & Stier: heute nur Akutsprechstunde 08:30–13:00 Uhr; morgen geschlossen, Vertretung Ärztezentrum Bad …",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "TSG-Silvesterturnier heute · F-Jugend um 09:30 Uhr und D-Jugend um 14:00 Uhr im Sportzentrum Bad König. Kommt zum Anfeuern!",
+   "r": "sport",
+   "k": "Sport"
+  },
+  {
+   "t": "Heute",
+   "r": "termine",
+   "k": "Termine"
+  }
+ ],
+ "quelle": "Praxis Anneken & Stier; Augenarztpraxis (Hinweis)"
+}
