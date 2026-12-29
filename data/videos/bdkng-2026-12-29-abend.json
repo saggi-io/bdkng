@@ -1,0 +1,52 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Di. 29.12. · 18:30 Uhr",
+ "quelle": "hessenschau.de Verkehrsservice, Odenwald Therme",
+ "zeilen": [
+  {
+   "t": "B45: Höchst im Odenwald Michelstadt bei Bad König - Zell",
+   "r": "verkehr",
+   "k": "Verkehr"
+  },
+  {
+   "t": "Power Aqua-Fitness in der Odenwald Therme ab 14. Januar",
+   "r": "termine",
+   "k": "Termine"
+  }
+ ],
+ "morgen_ueber": "Mi. 30.12.",
+ "morgen": [
+  [
+   "🌧️",
+   "Wetter",
+   "Regen, 6 bis 8 °C"
+  ],
+  [
+   "🗑️",
+   "Müll",
+   "Gelber Sack: Kernstadt, Kimbach"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,76 € (Reichelsheim), Diesel ab 2,04 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
