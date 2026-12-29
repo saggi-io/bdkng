@@ -1,13 +1,13 @@
 {
- "aktualisiert": "2026-12-28T23:48",
+ "aktualisiert": "2026-12-29T01:48",
  "ort": "Bad König",
  "quelle": "Wetter Bad König",
  "quelle_url": "https://wetter-badkoenig.de/",
  "jetzt": {
   "temp": 8,
-  "icon": "rain",
-  "wind": 3,
-  "boen": 3,
+  "icon": "cloudy",
+  "wind": 2,
+  "boen": 2,
   "regen_h": 0
  },
  "tage": [
@@ -20,24 +20,24 @@
   },
   {
    "datum": "2026-12-30",
-   "tmin": 6,
+   "tmin": 5,
    "tmax": 8,
    "icon": "rain",
-   "regen": 1.6
+   "regen": 1.4
   },
   {
    "datum": "2026-12-31",
    "tmin": 5,
    "tmax": 7,
    "icon": "rain",
-   "regen": 6.5
+   "regen": 5.8
   },
   {
    "datum": "2027-01-01",
    "tmin": 2,
    "tmax": 6,
    "icon": "rain",
-   "regen": 8.5
+   "regen": 15
   }
  ]
 }
