@@ -1,8 +1,25 @@
 {
- "hinweis": "Fotos aus dem Red Bull Content Pool, nur per Einbettung. Sie wechseln oben auf der Startseite durch. frei=false blendet alles aus.",
+ "hinweis": "Fotos aus dem Red Bull Content Pool, nur per Einbettung. Sie wechseln oben auf der Startseite durch. frei=false blendet alles aus. hoch=true: Hochformat (640x1004).",
  "frei": true,
  "fotos": [
-  "6b33b72934cf8c471d223231",
-  "6b33df5bae341dfa08d8ec7c"
+  {
+   "id": "6b33b72934cf8c471d223231"
+  },
+  {
+   "id": "6b33df5bae341dfa08d8ec7c"
+  },
+  {
+   "id": "6b33e28a34cf8c471d223309"
+  },
+  {
+   "id": "6b33e2b745b30cc26761ba0d"
+  },
+  {
+   "id": "6b33e2c6ae341dfa08d8ec98"
+  },
+  {
+   "id": "6b33e2d9ae341dfa08d8ecd2",
+   "hoch": true
+  }
  ]
 }
