@@ -1,0 +1,19 @@
+@font-face{font-family:K;font-weight:400;src:url(schrift/kanit-400-normal.woff2)}
+@font-face{font-family:K;font-weight:600;src:url(schrift/kanit-600-normal.woff2)}
+@font-face{font-family:K;font-weight:900;font-style:italic;src:url(schrift/kanit-900-italic.woff2)}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font:400 17px/1.45 K,system-ui,sans-serif;color:#071231;background:#EAF3F9}
+header{background:#071231;color:#fff;padding:18px 16px}h1{font:italic 900 32px/1 K;margin:0 0 6px;color:#FFE500}header p{margin:0;max-width:60ch}
+main{display:grid;gap:20px;padding:16px;max-width:1080px;margin:auto}
+@media(min-width:860px){main{grid-template-columns:1fr 440px;align-items:start}}
+section{min-width:0}label,legend{display:block;font-weight:600;margin:0 0 4px;padding:0}
+.feld{margin-bottom:16px}fieldset{border:0;padding:0;margin:0 0 16px;min-width:0}
+input:not([type=file]),select,textarea{width:100%;min-height:46px;font:inherit;color:inherit;background:#fff;border:2px solid #7FA9C6;border-radius:8px;padding:8px 12px;margin-bottom:6px}
+input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
+.knopf{display:block;width:100%;min-height:50px;font:600 19px/1.2 K;text-align:center;color:#fff;background:#0B4DA2;border:0;border-radius:8px;padding:14px;margin:0 0 10px;cursor:pointer}
+.gross{background:#C81E33}.hell{background:#fff;color:#0B4DA2;border:2px solid #0B4DA2;padding:11px}
+.knopf:disabled{opacity:.45;cursor:default}:focus-visible,input:focus-visible+*,#fotofeld:focus-within .knopf{outline:3px solid #C81E33;outline-offset:2px}
+.reihe{display:flex;flex-wrap:wrap;gap:8px}.reihe button{flex:1;min-height:46px;min-width:90px;font:600 17px/1 K;color:#071231;background:#fff;border:2px solid #7FA9C6;border-radius:8px;cursor:pointer}
+.reihe button[aria-pressed=true]{background:#071231;color:#FFE500;border-color:#071231}
+canvas{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 6px 24px rgba(7,18,49,.25)}
+.klein{font-size:15px;margin:0}.alt{color:#C81E33;font-weight:600}#meldung{min-height:26px;margin:10px 0;font-weight:600}

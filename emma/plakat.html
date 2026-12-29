@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Fotoplakat – GEMMA EMMA!</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="plakat.css?v=1">
+<script src="plakat.js?v=1" defer></script>
+</head>
+<body>
+<header><h1>Fotoplakat</h1><p>Das Foto bleibt auf deinem Gerät. Es wird nirgends hochgeladen und nicht verändert.</p></header>
+<main>
+<section class="wahl">
+ <div class="feld" id="fotofeld">
+  <label class="knopf" for="datei" id="dateitext">Foto auswählen</label><input type="file" id="datei" accept="image/*">
+  <p id="fotoinfo" class="klein"></p>
+ </div>
+ <div class="feld"><label for="name">Name des Fotografen</label><input id="name" autocomplete="off" placeholder="steht im Content Pool beim Foto"></div>
+ <div class="feld"><label for="quelle">Quelle</label><input id="quelle" autocomplete="off"></div>
+ <div class="feld"><label for="karte">Beitrag</label><select id="karte"></select></div>
+ <div class="feld" id="eigen" hidden><label for="t1">Überschrift</label><input id="t1" maxlength="26"><label for="t2">Text</label><input id="t2" maxlength="60"></div>
+ <fieldset><legend>Farbe</legend><div class="reihe" id="farben"></div></fieldset>
+ <fieldset><legend>Format</legend><div class="reihe" id="formate"></div></fieldset>
+</section>
+<section class="bild">
+ <canvas id="c" width="1080" height="1350" role="img" aria-label="Vorschau des Plakats"></canvas>
+ <p id="meldung" role="status"></p>
+ <button type="button" class="knopf gross" id="teilen">Plakat teilen</button>
+ <button type="button" class="knopf hell" id="laden">Plakat speichern</button>
+ <label for="text">Text zum Beitrag</label><textarea id="text" rows="11"></textarea>
+ <button type="button" class="knopf hell" id="kopie">Text kopieren</button>
+</section>
+</main>
+</body>
+</html>

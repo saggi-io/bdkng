@@ -6,7 +6,15 @@ W=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));Z=W+'/emma/karten/
 def story(quelle,ziel):
     subprocess.run(['convert','(',quelle,'-resize','270x480^','-gravity','center','-extent','270x480','-blur','0x14','-resize','1080x1920!','-fill','#0A2560','-colorize','78',')',
         '(',quelle,'-resize','1000x',')','-gravity','north','-geometry','+0+285','-composite','-strip','-quality','90',ziel],check=True)
+def liste():
+    """Die letzten Rennkarten als emma/karten/liste.json, für das Fotoplakat (emma/plakat.html)."""
+    art=lambda k:3 if k['typ']=='ergebnis' and not k.get('zwischen') else 2 if k['typ']=='ergebnis' else 1 if k['typ']!='ankuendigung' else -1 if k.get('vorab') else 0
+    l=[dict(json.load(open(W+'/data/emma-karten/'+n)),id=n[:-5]) for n in os.listdir(W+'/data/emma-karten') if re.fullmatch(r'[a-z0-9-]+\.json',n)]
+    l=sorted((k for k in l if k.get('rennen') and k.get('datum','')>='2026-12-28'),key=lambda k:(k['datum'],art(k)),reverse=True)[:16]
+    t=json.dumps(l,ensure_ascii=False,indent=1);z=Z+'liste.json'
+    if not os.path.exists(z) or open(z).read()!=t: open(z,'w').write(t)
 if __name__=='__main__':
+    liste()
     for n in sorted(os.listdir(W+'/data/emma-karten')):
         if not re.fullmatch(r'[a-z0-9-]+\.json',n): continue
         k=json.load(open(W+'/data/emma-karten/'+n));i=n[:-5]

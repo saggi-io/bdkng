@@ -1,0 +1,143 @@
+[
+ {
+  "typ": "ergebnis",
+  "zwischen": true,
+  "rennen": "131609",
+  "datum": "2026-12-29",
+  "disziplin": "Slalom",
+  "ort": "Gosau",
+  "nacht": false,
+  "zeiten": [
+   "10:00",
+   "13:00"
+  ],
+  "podest": [
+   [
+    "Anna Swenn-Larsson",
+    "SWE"
+   ],
+   [
+    "Mikaela Shiffrin",
+    "USA"
+   ],
+   [
+    "Katharina Truppe",
+    "AUT"
+   ]
+  ],
+  "platz": null,
+  "ausfall": true,
+  "quelle": "Kein Endergebnis. Quelle: Medienberichte",
+  "id": "2026-12-29-slalom-zwischenstand"
+ },
+ {
+  "typ": "startnummer",
+  "nr": 6,
+  "rennen": "131609",
+  "datum": "2026-12-29",
+  "disziplin": "Slalom",
+  "ort": "Gosau",
+  "nacht": false,
+  "zeiten": [
+   "10:00",
+   "13:00"
+  ],
+  "id": "2026-12-29-slalom-startnummer"
+ },
+ {
+  "typ": "ankuendigung",
+  "rennen": "131609",
+  "datum": "2026-12-29",
+  "disziplin": "Slalom",
+  "ort": "Gosau",
+  "zeiten": [
+   "10:00",
+   "13:00"
+  ],
+  "tv": [
+   "ZDF",
+   "ORF 1",
+   "SRF zwei",
+   "Eurosport"
+  ],
+  "id": "2026-12-29-slalom"
+ },
+ {
+  "typ": "ankuendigung",
+  "rennen": "131609",
+  "datum": "2026-12-29",
+  "disziplin": "Slalom",
+  "ort": "Gosau",
+  "nacht": false,
+  "vorab": true,
+  "zeiten": [
+   "10:00",
+   "13:00"
+  ],
+  "tv": [
+   "ZDF",
+   "ORF 1",
+   "SRF zwei",
+   "Eurosport"
+  ],
+  "id": "2026-12-29-slalom-morgen"
+ },
+ {
+  "typ": "ergebnis",
+  "rennen": "131608",
+  "datum": "2026-12-28",
+  "disziplin": "Riesenslalom",
+  "ort": "Gosau",
+  "nacht": false,
+  "podest": [
+   [
+    "Zrinka Ljutić",
+    "CRO"
+   ],
+   [
+    "Alice Robinson",
+    "NZL"
+   ],
+   [
+    "Vanessa Kasper",
+    "SUI"
+   ]
+  ],
+  "platz": null,
+  "ausfall": true,
+  "quelle": "Quelle: Sportschau, Wikipedia oder Medienberichte. Alle Ergebnisse: fis-ski.com",
+  "id": "2026-12-28-riesenslalom-ergebnis"
+ },
+ {
+  "typ": "startnummer",
+  "nr": 13,
+  "rennen": "131608",
+  "datum": "2026-12-28",
+  "disziplin": "Riesenslalom",
+  "ort": "Gosau",
+  "nacht": false,
+  "zeiten": [
+   "10:00",
+   "13:00"
+  ],
+  "id": "2026-12-28-riesenslalom-startnummer"
+ },
+ {
+  "typ": "ankuendigung",
+  "rennen": "131608",
+  "datum": "2026-12-28",
+  "disziplin": "Riesenslalom",
+  "ort": "Gosau",
+  "zeiten": [
+   "10:00",
+   "13:00"
+  ],
+  "tv": [
+   "ZDF",
+   "ORF 1",
+   "SRF zwei",
+   "Eurosport"
+  ],
+  "id": "2026-12-28-riesenslalom"
+ }
+]
