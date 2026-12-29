@@ -7,6 +7,13 @@
     <language>de-de</language>
     <atom:link href="https://bdkng.de/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>WETTER · Die nächsten 3 Tage</title>
+      <link>https://bdkng.de/wetter.html#2026-12-29-wetter</link>
+      <guid isPermaLink="true">https://bdkng.de/wetter.html#2026-12-29-wetter</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0100</pubDate>
+      <category>wetter</category>
+    </item>
+    <item>
       <title>Power Aqua-Fitness in der Odenwald Therme ab 14. Januar</title>
       <link>https://bdkng.de/termine.html#hand-2026-12-29-296873358</link>
       <guid isPermaLink="true">https://bdkng.de/termine.html#hand-2026-12-29-296873358</guid>
@@ -207,13 +214,6 @@
       <link>https://bdkng.de/genuss.html#eulbacher-hof-weihnachten-2026</link>
       <guid isPermaLink="true">https://bdkng.de/genuss.html#eulbacher-hof-weihnachten-2026</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0100</pubDate>
-      <category>genuss</category>
-    </item>
-    <item>
-      <title>Weihnachts- und Silvesterbuffet in der Wacht am Rhein</title>
-      <link>https://bdkng.de/genuss.html#wacht-rhein-festtagsbuffets-2026</link>
-      <guid isPermaLink="true">https://bdkng.de/genuss.html#wacht-rhein-festtagsbuffets-2026</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0100</pubDate>
       <category>genuss</category>
     </item>
   </channel>
