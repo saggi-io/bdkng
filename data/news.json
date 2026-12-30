@@ -61,21 +61,6 @@
     "zeit": "20:31"
   },
   {
-    "id": "2026-12-28-wetter",
-    "checked": "2026-12-28",
-    "zeit": "19:00",
-    "valid_until": "2026-12-31",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Dienstag, 29.12.: bedeckt, 5 bis 7 °C  Mittwoch, 30.12.: leichter Regen, 5 bis 8 °C, Regenrisiko 56 % (ca. 1 l/m²)  Donnerstag, 31.12.: Regen, 5 bis 8 °C, Regenrisiko 100 % (ca. 9 l/m²)"
-    ],
-    "source": "Wetter Bad König – wetter-badkoenig.de",
-    "url": "https://bdkng.de"
-  },
-  {
     "id": "medien-2026-12-27-122189058",
     "checked": "2026-12-27",
     "valid_until": "2027-01-06",
@@ -184,32 +169,6 @@
     "source": "Odenwaldkreis / Hessen Mobil",
     "url": "https://www.odenwaldkreis.de/de/dienstleistungen/verkehr/strassensperrungen/",
     "zeit": "08:50"
-  },
-  {
-    "id": "tsg-silvesterturnier-2026",
-    "checked": "2026-12-26",
-    "zeit": "16:49",
-    "valid_until": "2026-12-29",
-    "categories": [
-      "sport"
-    ],
-    "title": "Sechs Jugendturniere in drei Tagen – das TSG-Silvesterturnier in Bad König",
-    "paragraphs": [
-      "Vom 27. bis 29. Dezember rollt der Ball in der Halle am Sportzentrum Bad König, Schwimmbadstraße 38. Kommt vorbei und feuert die Mannschaften an! Für Essen und Getränke ist gesorgt.",
-      "Sonntag, 27. Dezember • G-Jugend 9:30–12:10 Uhr und E-Jugend 13–16:25 Uhr. Um 17:30 Uhr beginnt der Kinnicher Budenzauber.",
-      "Montag, 28. Dezember • C-Jugend 9:30–12:34 Uhr und B-Jugend 13:30–17:10 Uhr.",
-      "Dienstag, 29. Dezember • F-Jugend 9:30–12:47 Uhr und D-Jugend 14–17:40 Uhr."
-    ],
-    "source": "TSG Bad König · Turnierplan bei der Stadt Bad König",
-    "url": "https://www.badkoenig.de/kalender/veranstaltungskalender/2026/2026-12-27-silvesterturnier-der-tsg-bad-koenig-abt.-fussball-foerderverein/",
-    "kompakt_skip": true,
-    "image": "https://bdkng.de/assets/social/tsg-silvesterturnier-2026.webp",
-    "weitere": [
-      {
-        "source": "Die fünf Teams beim Budenzauber",
-        "url": "https://bdkng.de/sport.html#hand-2026-12-22-690274492"
-      }
-    ]
   },
   {
     "id": "sg-hallenturnier-2027",
@@ -490,22 +449,6 @@
     "zeit": "14:00"
   },
   {
-    "id": "hand-2026-12-19-545277313",
-    "checked": "2026-12-19",
-    "valid_until": "2026-12-29",
-    "categories": [
-      "sport"
-    ],
-    "title": "SG Bad König/Zell: Marco und Sven bleiben Trainer bis 2027/28",
-    "paragraphs": [
-      "Die SG Bad König/Zell setzt auf Kontinuität: Marco und Sven bleiben auch in der Saison 2027/28 als Trainer an Bord. Das Duo verkündete die Entscheidung bei der Weihnachtsfeier der Herrenmannschaften am Freitag, 18. Dezember.",
-      "Die Nachricht wurde von Mannschaft und Verantwortlichen mit großer Freude aufgenommen. Gemeinsam wollen sie die sportliche Entwicklung fortsetzen und an die bisherige Arbeit anknüpfen."
-    ],
-    "source": "TSG Bad König – Facebook-Beitrag vom 19.12.2026",
-    "url": "https://bdkng.de/sport.html",
-    "zeit": "18:10"
-  },
-  {
     "id": "strassner-weihnachten-2026",
     "checked": "2026-12-19",
     "valid_until": "2027-01-04",
@@ -521,22 +464,6 @@
     ],
     "source": "Backecke A. Strassner – eigene Bekanntmachung auf Facebook (19.12.2026 geprüft)",
     "url": "https://bdkng.de/genuss.html#wirtschaften"
-  },
-  {
-    "id": "hey-sushi-bento-16-2026-12-19",
-    "checked": "2026-12-19",
-    "valid_until": "2026-12-29",
-    "categories": [
-      "aktuell",
-      "genuss"
-    ],
-    "title": "Hey Sushi stellt das Nigiri Special Bento Nr. 16 vor",
-    "paragraphs": [
-      "Hey Sushi in Bad König präsentiert sein Nigiri Special Bento Nr. 16 mit verschiedenen Nigiri und Sushi-Rollen. Das Gericht ist zum Abholen und zur Lieferung erhältlich.",
-      "Bestellungen laut Anbieter per WhatsApp unter 0152 15486399. Ein Preis wird in der Bekanntmachung nicht genannt. Die Speisekarte ist online einsehbar."
-    ],
-    "source": "Hey Sushi – eigener Facebook-Beitrag (19.12.2026 geprüft)",
-    "url": "https://bdkng.de/speisekarte-hey-sushi.html"
   },
   {
     "id": "eulbacher-hof-weihnachten-2026",
