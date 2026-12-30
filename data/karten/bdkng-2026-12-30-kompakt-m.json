@@ -1,0 +1,24 @@
+{
+ "rubrik": "aktuell",
+ "titel": "Heute früh in Bad König: 3 Neuigkeiten",
+ "ueber": "Mi. 30.12. · 07:30 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Wetter heute: Regen, 6 bis 8 °C",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Ärzte-Service Bad König: Anneken & Stier heute geschlossen; Vertretung Ärztezentrum Bad König (06063 951900).",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Heute",
+   "r": "termine",
+   "k": "Termine"
+  }
+ ],
+ "quelle": "Praxis Anneken & Stier; Augenarztpraxis (Hinweis)"
+}
