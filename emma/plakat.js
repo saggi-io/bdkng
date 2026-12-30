@@ -1,6 +1,7 @@
 // Fotoplakat: läuft nur auf dem Gerät. Das Foto wird ganz und unverändert gezeigt, Text steht nur im Rahmen.
 (function(){'use strict';
 var $=function(i){return document.getElementById(i)},c=$('c'),x=c.getContext('2d'),foto=null,datei=null,karten=[],k=null,farbe='gelb',format='beitrag';
+var FOLGEN={id:'folgen',typ:'folgen'},WUNSCH=new URLSearchParams(location.search).get('k');if(WUNSCH==='folgen')format='story';
 var F={gelb:{g:'#FFE500',t:'#071231',a:'#0B4DA2',n1:'#071231',n2:'#C81E33',z:'#071231',zt:'#FFE500'},blau:{g:'#071231',t:'#fff',a:'#FFE500',n1:'#fff',n2:'#FFE500',z:'#FFE500',zt:'#071231'},weiss:{g:'#fff',t:'#071231',a:'#0B4DA2',n1:'#071231',n2:'#0B4DA2',z:'#FFE500',zt:'#071231'}};
 var TAGE=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'],MON=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
 function tag(d){var t=new Date(d+'T12:00:00');return TAGE[t.getDay()]+', '+t.getDate()+'. '+MON[t.getMonth()]}
@@ -10,10 +11,11 @@ function merk(n,w){try{if(w===undefined)return localStorage.getItem('plakat-'+n)
 function db(f){return new Promise(function(ja,nein){try{var o=indexedDB.open('gemma-plakat',1);o.onupgradeneeded=function(){o.result.createObjectStore('foto')};o.onerror=nein;o.onsuccess=function(){var t=o.result.transaction('foto','readwrite'),r=f(t.objectStore('foto'));t.oncomplete=function(){ja(r.result)};t.onerror=nein}}catch(e){nein(e)}})}
 function meld(t){$('meldung').textContent=t||''}
 function nachweis(){var n=$('name').value.trim(),q=$('quelle').value.trim();return n+(n&&q?' / ':'')+q}
-function name(k){if(!k)return'Eigener Text';var a=k.typ==='ankuendigung'?(k.vorab?'Morgen Rennen':'Renntag'):k.typ==='startnummer'?'Startnummer '+k.nr:k.typ==='ergebnis'?(k.zwischen?'Zwischenstand':'Ergebnis'):k.typ==='abgesagt'?'Abgesagt':'Verschoben';return a+': '+k.disziplin+' '+k.ort+', '+kurz(k.datum)}
+function name(k){if(!k)return'Eigener Text';if(k.typ==='folgen')return'Folgt uns! (WhatsApp-Status)';var a=k.typ==='ankuendigung'?(k.vorab?'Morgen Rennen':'Renntag'):k.typ==='startnummer'?'Startnummer '+k.nr:k.typ==='ergebnis'?(k.zwischen?'Zwischenstand':'Ergebnis'):k.typ==='abgesagt'?'Abgesagt':'Verschoben';return a+': '+k.disziplin+' '+k.ort+', '+kurz(k.datum)}
 // Inhalt der Karte: band, titel, zeilen
 function inhalt(){
  if(!k)return{band:'',titel:$('t1').value.trim()||'Hopp, Emma!',unter:$('t2').value.trim(),zeilen:[]};
+ if(k.typ==='folgen')return{band:'Folgt uns!',titel:'Fancommunity',unter:'für Emma Aicher',zeilen:[['','Instagram','gemmaemma.fan'],['','TikTok','gemmaemma.fan'],['','Facebook','GEMMA EMMA!']]};
  var o={band:tag(k.datum),titel:k.disziplin,unter:'in '+k.ort,zeilen:[]},z=k.zeiten||[];
  if(k.typ==='ergebnis'){if(k.zwischen)o.band='Zwischenstand nach Lauf 1';
   o.zeilen=(k.podest||[]).map(function(p,i){return[i+1+'.',p[0],p[1]]});
@@ -50,6 +52,7 @@ function male(){
 function text(){
  var t='',ht='#redbull #gemmaemma #emmaaicher #skiweltcup',z=(k&&k.zeiten)||[];
  if(!k)t=[$('t1').value.trim()||'Hopp, Emma!',$('t2').value.trim()].filter(Boolean).join('\n\n');
+ else if(k.typ==='folgen'){$('text').value='Ich habe eine Fancommunity für Emma Aicher gestartet! ⛷️💛 Folgt uns und schickt es gern an Ski-Fans weiter:\n\nhttps://www.instagram.com/gemmaemma.fan/\nhttps://www.tiktok.com/@gemmaemma.fan\nhttps://www.facebook.com/61597891839924\n\nFoto: '+(nachweis()||'…')+' #redbull';return}
  else{var wo=k.disziplin+' in '+k.ort;ht+=' #'+k.ort.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'');
   if(k.typ==='ergebnis'){t=k.ausfall?(k.zwischen?'Schade: Emma ist im 1. Lauf ausgeschieden. ':'Diesmal hat es nicht sein sollen: Emma ist ausgeschieden. ')+wo+'.\n\nKopf hoch, Emma!':(k.zwischen?'Zwischenstand nach dem 1. Lauf: ':'')+'Platz '+k.platz+' für Emma! '+wo+'.';}
   else if(k.typ==='startnummer')t='Emma startet mit der Nummer '+k.nr+'! 🎿\n\n'+wo+(z[0]?', '+kurz(k.datum)+' um '+z[0]+' Uhr':'')+'.';
@@ -81,7 +84,7 @@ $('name').value=merk('name');$('quelle').value=merk('quelle')||'Red Bull Content
 wahl('farben',{gelb:'Gelb',blau:'Blau',weiss:'Weiß'},farbe,function(s){farbe=s;merk('farbe',s)});wahl('formate',{beitrag:'Beitrag',story:'Story'},format,function(s){format=s});
 info();
 Promise.all([fetch('karten/liste.json',{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){meld('Die Rennen konnten nicht geladen werden.');return[]}),db(function(s){return s.get('aktuell')}).catch(function(){return null}),document.fonts.load('italic 900 40px K'),document.fonts.load('600 40px K'),document.fonts.load('400 40px K')]).then(function(a){
- karten=a[0];var s=$('karte'),w=new URLSearchParams(location.search).get('k'),i=karten.findIndex(function(y){return y.id===w});
+ karten=a[0].concat(FOLGEN);var s=$('karte'),w=WUNSCH,i=karten.findIndex(function(y){return y.id===w});
  if(w&&i<0)meld('Dieser Beitrag ist noch nicht da. Bitte in ein paar Minuten neu laden.');
  karten.forEach(function(y,n){s.add(new Option(name(y),n))});s.add(new Option('Eigener Text','eigen'));if(i<0)i=0;k=karten[i]||null;s.value=k?i:'eigen';neu();if(a[1])return nimm(a[1])})
 })();
