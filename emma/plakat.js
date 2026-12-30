@@ -78,7 +78,12 @@ $('karte').onchange=function(){k=karten[this.value]||null;neu()};
 $('teilen').onclick=function(){if(!pruef())return;var kp=kopieren();alsDatei().then(function(f){
  if(navigator.canShare&&navigator.canShare({files:[f]}))return navigator.share({files:[f]}).then(function(){return kp}).then(function(o){meld(o?'Der Text ist kopiert, einfach einfügen.':'Den Text bitte unten kopieren.')},function(e){if(e.name!=='AbortError'){speichern(f);meld('Teilen ging nicht, das Plakat ist gespeichert.')}});
  speichern(f);return kp.then(function(o){meld('Plakat gespeichert'+(o?', Text kopiert.':'.'))})})};
-$('laden').onclick=function(){if(pruef())alsDatei().then(function(f){speichern(f);meld('Plakat gespeichert.')})};
+// iPhone und iPad: Webseiten dürfen nicht direkt in die Fotos schreiben, das geht nur über „Bild sichern“ im Teilen-Menü
+var apfel=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+if(apfel){$('laden').textContent='In Fotos sichern';$('fotohilfe').hidden=false}
+$('laden').onclick=function(){if(!pruef())return;meld();alsDatei().then(function(f){
+ if(apfel&&navigator.canShare&&navigator.canShare({files:[f]}))return navigator.share({files:[f]}).then(function(){meld('Fertig. Mit „Bild sichern“ liegt das Plakat in deinen Fotos.')},function(e){if(e.name!=='AbortError'){speichern(f);meld('Das ging nicht, das Plakat liegt jetzt unter „Dateien“.')}});
+ speichern(f);meld('Plakat gespeichert.')})};
 $('kopie').onclick=function(){kopieren().then(function(o){if(!o)$('text').select();meld(o?'Text kopiert.':'Text ist markiert, bitte kopieren.')})};
 $('name').value=merk('name');$('quelle').value=merk('quelle')||'Red Bull Content Pool';farbe=F[merk('farbe')]?merk('farbe'):'gelb';
 wahl('farben',{gelb:'Gelb',blau:'Blau',weiss:'Weiß'},farbe,function(s){farbe=s;merk('farbe',s)});wahl('formate',{beitrag:'Beitrag',story:'Story'},format,function(s){format=s});
