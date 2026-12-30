@@ -13,12 +13,18 @@ logo = Image.open(os.path.join(B, 'assets', 'bdkng-logo-jens.png')).convert('RGB
 STIL = 'fb'  # 'fb' = bisheriger Look (Facebook), 'c' = moderner Stil C (Instagram Reels, TikTok)
 KRONE = Image.open(os.path.join(B, 'assets', 'logos', 'bdkng-krone-gold.png')).convert('RGBA'); KRONE = KRONE.crop(KRONE.getbbox())
 VERLAUF = None
+# Stil C: eigene Farbe je Titel-Rubrik (30.12.2026): Verlauf oben, Verlauf unten
+FARBEN = {'aktuell': ((236, 92, 62), (196, 84, 130)), 'blitzer': ((205, 32, 48), (112, 18, 56)), 'wichtig': ((205, 32, 48), (112, 18, 56)),
+          'polizei': ((205, 32, 48), (112, 18, 56)), 'verkehr': ((212, 98, 12), (142, 48, 20)), 'sport': ((20, 134, 78), (8, 72, 60)),
+          'termine': ((124, 64, 194), (68, 38, 128)), 'wetter': ((32, 120, 200), (20, 58, 138)), 'muell': ((116, 116, 28), (66, 74, 22)),
+          'genuss': ((176, 34, 96), (98, 20, 70)), 'sprit': ((0, 130, 142), (0, 68, 94))}
+FARBE = 'aktuell'
 def verlauf_c():
     global VERLAUF
     if VERLAUF is None:
         im = Image.new('RGB', (W, H)); d = ImageDraw.Draw(im)
         for y in range(H):
-            t = y / H; d.line((0, y, W, y), fill=(int(255 - 40 * t), int(122 + 40 * t), int(89 + 120 * t)))
+            t = y / H; o, u = FARBEN.get(FARBE, FARBEN['aktuell']); d.line((0, y, W, y), fill=tuple(int(a + (b - a) * t) for a, b in zip(o, u)))
         VERLAUF = im
     return VERLAUF.copy()
 def basis_c(t):
@@ -194,6 +200,34 @@ def jung_daten(D):
         z = ' · '.join('%s: %s' % (WT[dt.date.fromisoformat(t['datum']).weekday()], kurz(t.get('titel', ''))) for t in tk)
         out.append(['🎉', 'Events', z])
     return out, hook
+TITEL_LOG = os.path.join(B, 'assets', 'social', 'videos', 'titel-verlauf.json')
+def titel_waehlen(D, vid, hook):
+    """Titelbild Instagram/TikTok: Blitzer und Wichtiges immer zuerst, sonst die Rubrik, die am längsten nicht dran war (30.12.2026)."""
+    try: log = json.load(open(TITEL_LOG, encoding='utf-8'))
+    except Exception: log = {}
+    kand = {}  # Rubrik -> (Etikett, Text, steht nicht unter den Meldungen)
+    if D.get('jung_label') == 'Blitzer & Stau' and hook: kand['blitzer'] = ('Blitzer & Stau', hook, True)
+    for z in D.get('zeilen') or []:
+        if 'Odenwaldbahn' in z['t'] or any(w in z['t'] for w in ('Ergebnisse', 'Termine dieser Woche', 'Termine am Wochenende', 'Rückblick')): continue
+        kand.setdefault(z.get('r', 'aktuell'), (z.get('k', 'Aktuelles'), z['t'], False))
+    for em, kk, txt in D.get('morgen') or []:
+        erst = txt.split(' · ')[0]
+        if kk == 'Termine': kand.setdefault('termine', ('Termine', 'Morgen, ' + erst if ' Uhr: ' in erst else 'Morgen: ' + erst, True))
+        if kk == 'Müll': kand['muell'] = ('Müllabfuhr', 'Morgen ' + erst, True)
+        if kk == 'Wetter': kand['wetter'] = ('Wetter', 'Morgen: ' + ', '.join(erst.split(', ')[:2]), True)
+    if D.get('jung_label') == 'Sprit' and hook: kand['sprit'] = ('Sprit', hook, True)
+    if not kand: return 'aktuell'
+    zuletzt = {}
+    for k in sorted(log):
+        if k < vid: zuletzt[log[k]] = k
+    folge = ['verkehr', 'aktuell', 'sport', 'termine', 'genuss', 'polizei', 'muell', 'wetter', 'sprit']
+    vorrang = [r for r in ('blitzer', 'wichtig') if r in kand]
+    rub = vorrang[0] if vorrang else min(kand, key=lambda r: (zuletzt.get(r, ''), folge.index(r) if r in folge else 99))
+    D['jung_label'], D['jung_hook'], D['jung_extra'] = kand[rub]
+    D['jung_hook'] = ' '.join(''.join(c for c in D['jung_hook'] if not (ord(c) >= 0x1F000 or 0x2600 <= ord(c) <= 0x27BF or ord(c) in (0xFE0F, 0x200D))).split())  # Emojis kann die Titelschrift nicht
+    log[vid] = rub
+    json.dump({k: log[k] for k in sorted(log)[-60:]}, open(TITEL_LOG, 'w', encoding='utf-8'), indent=1)
+    return rub
 def intro_hook(t):  # 2,2 s: ab dem ERSTEN Bild sichtbar – die wichtigste Meldung des Tages groß, Logo klein oben (Hook für Reels)
     im = (verlauf_c().convert('RGBA') if STIL == 'c' else Image.new('RGBA', (W, H), DK + (255,))); d = ImageDraw.Draw(im)
     z0 = data.get('zeilen') or []
@@ -218,13 +252,16 @@ def intro_hook(t):  # 2,2 s: ab dem ERSTEN Bild sichtbar – die wichtigste Meld
     if rub:
         fk = K.f('Inter-Bold.otf', 40); bw = d.textlength(rub.upper(), font=fk) + 60
         d.rounded_rectangle([W / 2 - bw / 2, y0 - 110, W / 2 + bw / 2, y0 - 40], 35, fill=(255, 255, 255) if STIL == 'c' else GOLD)
-        d.text((W // 2, y0 - 75), rub.upper(), font=fk, fill=(214, 84, 60) if STIL == 'c' else DK, anchor='mm')
+        d.text((W // 2, y0 - 75), rub.upper(), font=fk, fill=FARBEN.get(FARBE, FARBEN['aktuell'])[1] if STIL == 'c' else DK, anchor='mm')
     for i, l in enumerate(ls):
         d.text((W // 2, y0 + i * zh + zh // 2), l, font=ft, fill=(255, 255, 255), anchor='mm')
-    rest = max(0, len(z) - 1)
+    rest = max(0, len(z) - (0 if STIL == 'c' and data.get('jung_extra') else 1))
     unten = data.get('unten') or ('+ ' + str(rest) + ' weitere Meldung' + ('en' if rest != 1 else '') + ' · ' if rest else '') + ('Blitzer · Sprit · Wetter · Events' if STIL == 'c' else 'Wetter & Müll morgen')
     a = ease((t - 0.5) / 0.4)
-    if a > 0: text_alpha(im, (W // 2 - d.textlength(unten, font=K.f('Inter-Bold.otf', 46)) // 2, 1450), unten, K.f('Inter-Bold.otf', 46), (255, 255, 255) if STIL == 'c' else (226, 239, 214), a)
+    gu = 46
+    while gu > 28 and d.textlength(unten, font=K.f('Inter-Bold.otf', gu)) > W - 120: gu -= 2
+    fu_ = K.f('Inter-Bold.otf', gu)
+    if a > 0: text_alpha(im, (W // 2 - d.textlength(unten, font=fu_) // 2, 1450), unten, fu_, (255, 255, 255) if STIL == 'c' else (226, 239, 214), a)
     return im.convert('RGB')
 def vorschau(t):
     im, d, TOP = basis(t)
@@ -252,8 +289,8 @@ def vorschau(t):
     return im
 
 def render(D, OUT, tmp):
-    global data
-    data = D
+    global data, FARBE, VERLAUF
+    data = D; VERLAUF = None; FARBE = 'sport' if D.get('typ') == 'sport' else 'aktuell'
     STEP = 1.4
     if D.get('typ') == 'sport':
         # Sport-Reel (Wochenend-Ergebnisse): Hook mit dem Top-Ergebnis, dann je 3 Ergebnisse pro Seite, Abspann
@@ -334,7 +371,7 @@ def render(D, OUT, tmp):
         print('Länge', round(sum(x[1] for x in szenen), 1)); return
     if STIL == 'c':
         # Instagram/TikTok: erst der Check (Blitzer, Sprit, Wetter, Events), dann nur 3 Meldungen
-        J, jh = jung_daten(D); D['jung_hook'] = jh; data['jung_hook'] = jh
+        J, jh = jung_daten(D); D['jung_hook'] = jh; FARBE = titel_waehlen(D, D.get('_id', ''), jh); VERLAUF = None
         def check(t):
             D2 = dict(D); D2['morgen_ueber'] = 'Blitzer · Sprit · Wetter · Events'; D2['morgen'] = J; D2['fussquelle'] = 'Quellen: Melder, Tankerkönig, DWD, Stadt Bad König'
             return vorschau_x(t, D2, 'Dein Check für morgen')
@@ -372,7 +409,7 @@ if __name__ == '__main__':
         if os.path.exists(out): continue
         STIL = stil; VERLAUF = None
         stumm = out + '.stumm.mp4'
-        render(json.load(open(f, encoding='utf-8')), stumm, tmp)
+        render(dict(json.load(open(f, encoding='utf-8')), _id=vid), stumm, tmp)
         # Musik (lizenzfrei, Pixabay) im täglichen Wechsel, leise ausgeblendet; Ton bleibt auch ohne Musik möglich
         titel = sorted(glob.glob(os.path.join(B, 'assets', 'musik', '*.mp3')))
         if titel:
