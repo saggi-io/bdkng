@@ -45,7 +45,7 @@ function bild(t){const w=t/D*T,s=Math.sin(w*2),c=Math.cos(w*2),dx=s*30,dy=-Math.
 </script>'''
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox','--allow-file-access-from-files'])
-    open('s.html','w').write(seite('Slalom-Aff<b>im Ruhemodus</b>','Bitte nicht wecken bis Flachau!'))
+    open('s.html','w').write(seite('<span style="font-size:138px;color:#C81E33;position:relative;top:34px">Im Ruhemodus</span>','Bitte nicht wecken bis Flachau!'))
     g=b.new_page(viewport=dict(width=1080,height=1920));g.on('pageerror',lambda e:print('FEHLER',e));g.goto('file:///home/claude/posts/aff/s.html');g.evaluate('document.fonts.ready');g.wait_for_timeout(400)
     if 'test' in sys.argv:
         for i,t in enumerate([.75,2.6,4.4]): g.evaluate(f'bild({t})');g.screenshot(path=f't{i}.jpg',type='jpeg',quality=88)
