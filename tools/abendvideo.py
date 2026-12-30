@@ -1,7 +1,7 @@
 """BDKNG Abend-Video (9:16): Hook-Intro (Top-Meldung groß ab dem ersten Bild), "Der Tag in Bad König" (bis 6 Meldungen, 2 Seiten),
 "Morgen in Bad König" (Wetter, Müll, Termine, Tanken), "Mach mit", Abspann.
 Rendert jede data/videos/<id>.json ohne fertiges Video nach assets/social/videos/<id>.mp4 und behält nur die letzten Videos."""
-import sys, os, math, json, subprocess, glob
+import sys, os, re, math, json, subprocess, glob
 from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import karte2 as K
@@ -196,8 +196,12 @@ def jung_daten(D):
     tk = [t for t in (lies('termine-kalender.json').get('termine') or []) if t.get('datum', '') >= morgen][:2]
     if tk:
         WT = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So']
-        kurz = lambda x: x if len(x) <= 34 else x[:x.rfind(' ', 0, 34)] + ' …'
-        z = ' · '.join('%s: %s' % (WT[dt.date.fromisoformat(t['datum']).weekday()], kurz(t.get('titel', ''))) for t in tk)
+        kurz = lambda x: x if len(x) <= 34 else re.sub(r'(\s+(der|die|das|des|dem|den|und|im|in|am|an|mit|von|vom|zum|zur|für|–|-))+$', '', x[:x.rfind(' ', 0, 34)]) + ' …'
+        def zeile(t):
+            g = dt.date.fromisoformat(t['datum']); return '%s. %d.%d.: %s' % (WT[g.weekday()], g.day, g.month, kurz(t.get('titel', '')))
+        z = ' · '.join(zeile(t) for t in tk)
+        # im Kasten ist Platz für 3 Zeilen: passen zwei Termine nicht ganz hinein, nur den nächsten zeigen
+        if len(K.wrap(ImageDraw.Draw(Image.new('RGB', (10, 10))), z, K.f('Inter-Bold.otf', 46), W - 170 - 234)) > 3: z = zeile(tk[0])
         out.append(['🎉', 'Events', z])
     return out, hook
 TITEL_LOG = os.path.join(B, 'assets', 'social', 'videos', 'titel-verlauf.json')
@@ -335,7 +339,9 @@ def render(D, OUT, tmp):
             p = ease((t - 0.4 - i * DD.get('schritt', 0.45)) / 0.35)
             if p <= 0: continue
             x0 = int(60 - 120 * (1 - p)); lay = Image.new('RGBA', im.size, (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
-            fz = K.f('Inter-Bold.otf', 54 if gross else 46); zh = 64 if gross else 56; ls = K.wrap(ld, txt, fz, W - 170 - (x0 + 140 + 34))[:3]; h = max(140, 50 + len(ls) * zh) + 30
+            gz = 54 if gross else 46
+            while gz > 34 and max((ld.textlength(w, font=K.f('Inter-Bold.otf', gz)) for w in txt.split()), default=0) > W - 170 - 234: gz -= 2  # lange Wörter ragen sonst aus dem Kasten
+            fz = K.f('Inter-Bold.otf', gz); zh = 64 if gross else 56; ls = K.wrap(ld, txt, fz, W - 170 - (x0 + 140 + 34))[:3]; h = max(140, 50 + len(ls) * zh) + 30
             ld.rounded_rectangle([x0 - 16, y - 12, W - 130, y + h - 22], 30, fill=(255, 255, 255, int(235 * p)))
             ld.rounded_rectangle([x0, y, x0 + 140, y + 140], 28, fill=K.HELL + (int(255 * p),))
             ld.text((x0 + 174, y + 2), kk.upper(), font=K.f('Inter-Bold.otf', 38 if gross else 32), fill=K.GOLD + (int(255 * p),))
