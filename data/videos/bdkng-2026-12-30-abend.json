@@ -1,0 +1,36 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Mi. 30.12. · 18:30 Uhr",
+ "quelle": "BDKNG",
+ "zeilen": [],
+ "morgen_ueber": "Do. 31.12.",
+ "morgen": [
+  [
+   "🌧️",
+   "Wetter",
+   "Regen, 5 bis 7 °C, 4 l/m²"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,76 € (Reichelsheim), Diesel ab 2,02 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
