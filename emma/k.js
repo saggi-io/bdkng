@@ -1,6 +1,7 @@
 // Kommentar-Vorschläge aus dem Link hinter # (base64url, JSON-Liste mit wo, url, text). Nichts wird gespeichert oder verschickt.
-(() => {
+(async () => {
   const l = document.getElementById('l'); let d = [];
+  if (location.hash === '#gruppen') { try { d = await (await fetch('gruppen.json', { cache: 'no-store' })).json(); document.querySelector('.h').textContent = 'Tippen kopiert den Text und öffnet Facebook. Dort die Gruppe wählen, einfügen, posten.'; } catch (e) {} } else
   try { d = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(location.hash.slice(1).replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0)))); } catch (e) {}
   d = (Array.isArray(d) ? d : []).filter(x => /^https:\/\/www\.(instagram|facebook)\.com\//.test(x.url)).slice(0, 5);
   if (!d.length) { l.textContent = 'Gerade gibt es keine Vorschläge. Der nächste kommt vor dem nächsten Rennen.'; return; }
