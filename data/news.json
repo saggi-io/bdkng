@@ -1,5 +1,21 @@
 [
   {
+    "id": "bahn-2026-12-30",
+    "checked": "2026-12-30",
+    "zeit": "10:40",
+    "valid_until": "2026-12-30",
+    "categories": [
+      "verkehr"
+    ],
+    "title": "Odenwaldbahn: Zugausfall ab Bad König",
+    "paragraphs": [
+      "RB 82 (Zug 25172) Bad König → Frankfurt Hbf, 12:19: fällt aus",
+      "Stand: 30.12.2026, 10:40 Uhr. Bitte vor der Fahrt die aktuelle Verbindung prüfen."
+    ],
+    "source": "Echtzeitdaten der Deutschen Bahn",
+    "url": "https://dbf.finalrewind.org/Bad%20K%C3%B6nig"
+  },
+  {
     "id": "2026-12-29-wetter",
     "checked": "2026-12-29",
     "zeit": "19:00",
