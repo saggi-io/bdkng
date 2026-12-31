@@ -1,0 +1,29 @@
+{
+ "rubrik": "verkehr",
+ "titel": "E10 heute ab 1,81⁹ € bei Classic Brombachtal",
+ "ueber": "Do. 31.12. · 07:30 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Classic Brombachtal: E10 1,81⁹ · Diesel 2,10⁹",
+   "e": "⛽"
+  },
+  {
+   "t": "Jet Höchst: E10 1,85⁹ · Diesel 2,02⁹",
+   "e": "⛽"
+  },
+  {
+   "t": "bft Bad König: E5 1,88⁹ · Diesel 2,11⁹",
+   "e": "⛽"
+  },
+  {
+   "t": "Esso Bad König: E10 1,90⁹ · Diesel 2,12⁹",
+   "e": "⛽"
+  },
+  {
+   "t": "Heute: Regen, 6 bis 7 °C, ca. 4 l/m²",
+   "e": "🌧️"
+  }
+ ],
+ "quelle": "MTS-K über Tankerkönig, DWD"
+}
