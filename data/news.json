@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-31-wetter",
+    "checked": "2026-12-31",
+    "zeit": "19:00",
+    "valid_until": "2027-01-03",
+    "categories": [
+      "wetter"
+    ],
+    "title": "WETTER · Die nächsten 3 Tage",
+    "paragraphs": [
+      "Freitag, 01.01.: Regen, 2 bis 6 °C, Regenrisiko 100 % (ca. 17 l/m²), Böen bis 73 km/h  Samstag, 02.01.: Schauer, 1 bis 4 °C, Regenrisiko 100 % (ca. 3 l/m²), Böen bis 63 km/h  Sonntag, 03.01.: leichter Regen, 0 bis 3 °C, Regenrisiko 70 % (ca. 1 l/m²). Frost möglich"
+    ],
+    "source": "Wetter Bad König – wetter-badkoenig.de",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "2026-12-30-wetter",
     "checked": "2026-12-30",
     "zeit": "19:00",
