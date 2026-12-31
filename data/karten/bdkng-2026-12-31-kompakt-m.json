@@ -1,0 +1,29 @@
+{
+ "rubrik": "aktuell",
+ "titel": "Heute früh in Bad König: 4 Neuigkeiten",
+ "ueber": "Do. 31.12. · 07:30 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Wetter heute: Regen, 6 bis 7 °C, ca. 4 l/m² Regen",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Ärzte-Service Bad König: Anneken & Stier heute und am 01.01. geschlossen; ärztlicher Bereitschaftsdienst 116117.",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Heute an Silvester · REWE 7–14 Uhr, ALDI SÜD, EDEKA Löwe und ROSSMANN 8–14 Uhr. PENNY öffnet donnerstags regulär um 7:30 Uhr und …",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Heute",
+   "r": "termine",
+   "k": "Termine"
+  }
+ ],
+ "quelle": "DWD"
+}
