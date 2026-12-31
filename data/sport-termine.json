@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-28T06:00",
+ "stand": "2026-12-31T06:00",
  "quelle": "FUSSBALL.DE, FuPa, nuLiga (HHV/HTV), click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -1340,20 +1340,20 @@
   {
    "date": "2027-05-02",
    "time": "16:00",
-   "liga": "M-BL",
-   "team": "Männer",
-   "home": "HSG Aschafftal II",
-   "away": "HSG Odenwald II",
-   "ort": "Kultur- und Sportpark Hösbach"
-  },
-  {
-   "date": "2027-05-02",
-   "time": "16:00",
    "liga": "F-BOL",
    "team": "Frauen",
    "home": "HSG Kahl/Kleinostheim",
    "away": "HSG Odenwald",
    "ort": "Maingauhalle Kleinostheim"
+  },
+  {
+   "date": "2027-05-02",
+   "time": "16:00",
+   "liga": "M-BL",
+   "team": "Männer",
+   "home": "HSG Aschafftal II",
+   "away": "HSG Odenwald II",
+   "ort": "Kultur- und Sportpark Hösbach"
   },
   {
    "date": "2027-05-02",
@@ -1392,7 +1392,17 @@
    "ort": "Sporthalle Kirchbrombach (Brombachtal)"
   }
  ],
- "handball_ergebnisse": [],
+ "handball_ergebnisse": [
+  {
+   "date": "2026-12-31",
+   "liga": "VE Männer",
+   "team": "Männer",
+   "home": "HSG Odenwald",
+   "away": "SG Rot-Weiß Babenhausen 1",
+   "hg": 31,
+   "ag": 25
+  }
+ ],
  "tischtennis": [
   {
    "date": "2027-01-19",
