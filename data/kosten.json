@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22",
+ "stand": "2027-01-01",
  "hinweis": "Laufende Kosten von BDKNG pro Monat. KI-Kosten: mindestens das geplante Budget, höher, wenn der gemessene Verbrauch darüber liegt.",
  "posten": [
   {
@@ -11,7 +11,7 @@
    "monat": 7.5
   },
   {
-   "name": "KI für Suche, Termine, Sport und Wissen (Budget; gemessen bisher 5,56 €)",
+   "name": "KI für Suche, Termine, Sport und Wissen (Budget; gemessen bisher 2,37 €)",
    "monat": 10.17
   },
   {
@@ -24,7 +24,7 @@
    "ab": "2026-12"
   }
  ],
- "spenden_monat": 60,
- "spenden_stand_monat": "2026-12",
+ "spenden_monat": 0,
+ "spenden_stand_monat": "2027-01",
  "ki_budget": 10.17
 }
