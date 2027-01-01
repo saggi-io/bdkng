@@ -1,29 +1,38 @@
 [
   {
     "checked": "2027-01-01",
-    "zeit": "10:47",
+    "zeit": "11:55",
     "categories": [
       "muell"
     ],
     "id": "2027-01-01-weihnachtsbaum",
     "valid_until": "2027-01-14",
-    "title": "Wohin mit dem Weihnachtsbaum? Brombachtal öffnet wieder am 4. Januar",
+    "title": "Weihnachtsbäume: Abholung am 9. Januar in Zell und Fürstengrund",
     "paragraphs": [
-      "Die Zentralkompostierungsanlage in Brombachtal ist bis einschließlich Sonntag, 3. Januar, geschlossen. In dieser Zeit nimmt sie weder Grünschnitt noch Alttextilien an.",
-      "Weihnachtsbäume bitte vollständig abschmücken und auch Lametta entfernen. Abgabe in Bad König am Bauhof/Festplatz, Schwimmbadstraße 33. Reguläre Annahmezeiten für Grünschnitt sind Montag bis Donnerstag 9 bis 15 Uhr und Freitag 9 bis 11:30 Uhr. Nur für Ortsansässige, höchstens 1 m³ pro Tag und Anlieferung."
+      "Sa., 09.01., 9 bis 13 Uhr · Zell: Die Mini- und Jugendfeuerwehr Zell sammelt die Bäume ein.",
+      "Sa., 09.01., 11 bis 15 Uhr · Fürstengrund: Die Jugendfeuerwehr Fürstengrund sammelt die Bäume ein.",
+      "Bitte stellt die Bäume ohne jeden Schmuck und gut sichtbar an die Straße. Die Abholung ist kostenlos, über eine kleine Spende freut sich die Jugendfeuerwehr.",
+      "Für die Kernstadt und die übrigen Ortsteile haben wir bisher keinen Abholtermin gefunden. Sobald einer bekannt ist, steht er hier.",
+      "Selbst abgeben: Grünschnittannahme am Bauhof/Festplatz, Schwimmbadstraße 33. Montag bis Donnerstag 9 bis 15 Uhr, Freitag 9 bis 11:30 Uhr, samstags alle 14 Tage 9 bis 12 Uhr (Termine am Aushang vor Ort). Nur für Ortsansässige, höchstens 1 m³ pro Tag und Anlieferung, kein gewerblicher Grünschnitt.",
+      "Die Zentralkompostierungsanlage in Brombachtal ist bis einschließlich Sonntag, 3. Januar, geschlossen."
     ],
-    "source": "Stadt Bad König – Feiertagsschließung",
-    "url": "https://www.badkoenig.de/aktuelle-nachrichten/mzvo-schliessung-ueber-die-feiertage/",
+    "source": "Stadt Bad König – Veranstaltungskalender",
+    "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/",
     "weitere": [
       {
         "source": "Grünschnitt am Bauhof",
         "url": "https://www.badkoenig.de/rathaus-service/rathaus-buergerservice/muellentsorgung/"
       },
       {
+        "source": "Schließung Brombachtal",
+        "url": "https://www.badkoenig.de/aktuelle-nachrichten/mzvo-schliessung-ueber-die-feiertage/"
+      },
+      {
         "source": "MZVO Abfall-ABC",
         "url": "https://www.mzvo.de/abfall-abc/"
       }
-    ]
+    ],
+    "kompakt_skip": true
   },
   {
     "checked": "2027-01-01",
@@ -45,31 +54,42 @@
       "Bitte Tonnen und Säcke bis 6 Uhr bereitstellen."
     ],
     "source": "RESO – Abfallkalender 2027",
-    "url": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?jahr=2027&ort=Bad+K%C3%B6nig&ot=Alle&pfad=Deutsch.muellkalender"
+    "url": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?jahr=2027&ort=Bad+K%C3%B6nig&ot=Alle&pfad=Deutsch.muellkalender",
+    "kompakt_skip": true
   },
   {
     "id": "2027-01-01-kinderlabor-hoechst",
     "checked": "2027-01-01",
-    "zeit": "10:47",
+    "zeit": "11:55",
     "valid_until": "2027-01-14",
     "categories": [
       "termine"
     ],
-    "title": "Termine vom 1. bis 14. Januar – Bad König und Umgebung",
+    "title": "Termine vom 1. bis 14. Januar – Bad König, Ortsteile und Umgebung",
     "paragraphs": [
       "Fr., 01.01. · Die Odenwald-Therme öffnet an Neujahr von 13 bis 22 Uhr. Um 17 Uhr lädt die evangelische Kirchengemeinde zum gottesdienstlichen Sektempfang ins Gemeindehaus in Bad König ein.",
       "Sa., 02.01., 10 bis 12:30 Uhr · Einstieg in den 3D-Druck im verrückten Kinderlabor in Höchst. Die Kinder gestalten mit 3D-Stiften und einem 3D-Drucker eigene Objekte und verzieren eine gedruckte Katze oder ein anderes Tier. Teilnahme 24 €.",
       "Sa., 02.01. bis So., 10.01. · Christmas Lights im Kurpark Bad König, täglich ab 17 Uhr. Letzter Einlass um 20 Uhr.",
+      "So., 03.01., 17 Uhr · „Gemeinsam ins Neue Jahr“ in der Hans-Neidig-Halle in Nieder-Kinzig (evangelische Kirche).",
       "Mo., 04.01. · Die Stadtverwaltung Bad König ist wieder zu den regulären Öffnungszeiten erreichbar. Auch die Zentralkompostierungsanlage in Brombachtal öffnet nach der Feiertagspause wieder.",
-      "Für den 4. bis 9. Januar liegt uns derzeit keine aktuelle Bestätigung einer Sperrung der Odenwaldbahn zwischen Bad König und Michelstadt vor.",
-      "Mi., 06.01., 15 bis 16:30 Uhr · Slime-Workshop im verrückten Kinderlabor in Höchst. Die Kinder mischen bunten, fluoreszierenden Schleim mit Glitzer. Teilnahme 15 €.",
-      "Beide Workshops finden im verrückten Kinderlabor in Höchst im Odenwald statt. Infos und Anmeldung unter 0172 6890043.",
-      "Mi., 13.01. · Erster regulärer Schultag nach den hessischen Weihnachtsferien.",
-      "Do., 14.01., 18 Uhr · Power Aqua-Fitness startet in der Odenwald-Therme. Zehn Termine für 150 €. Anmeldung an der Thermenkasse."
+      "Mi., 06.01., 15 bis 16:30 Uhr · Slime-Workshop im verrückten Kinderlabor in Höchst. Die Kinder mischen bunten, fluoreszierenden Schleim mit Glitzer. Teilnahme 15 €. Infos und Anmeldung für beide Workshops unter 0172 6890043.",
+      "Sa., 09.01. · Weihnachtsbaum-Abholung: 9 bis 13 Uhr in Zell (Mini- und Jugendfeuerwehr Zell), 11 bis 15 Uhr in Fürstengrund (Jugendfeuerwehr Fürstengrund).",
+      "So., 10.01. · 9:30 Uhr Gottesdienst und Kinderkirche der evangelischen Kirchengemeinde Bad König. Ab 11 Uhr Neujahrsempfang des OGV Bad König in der Kulturgarage, An den Seen 33. Ab 12:54 Uhr spielt die SG Bad König/Zell beim Hallenturnier in Beerfelden (Zeiten vorläufig).",
+      "Mi., 13.01. · Erster Schultag nach den hessischen Weihnachtsferien. Um 11:30 Uhr Monatstreff 65plus mit Mittagessen im „Zum Grünen Baum“ in Gumpersberg.",
+      "Do., 14.01. · 18 Uhr Start Power Aqua-Fitness in der Odenwald-Therme, zehn Termine für 150 €, Anmeldung an der Thermenkasse. 19:30 Uhr außerordentliche Mitgliederversammlung der TSG Bad König im Sportzentrum.",
+      "Ausblick: So., 24.01., 11 Uhr Neujahrsempfang der Stadt in der Wandelhalle. Di., 26.01., 19 Uhr Vortrag „Landnutzung in Zeiten des Klimawandels“ in der Rentmeisterei, Eintritt frei."
     ],
-    "source": "Das verrückte Kinderlabor (Veranstaltungsflyer)",
-    "url": "https://www.das-verrückte-kinderlabor.de/",
+    "source": "Stadt Bad König – Veranstaltungskalender",
+    "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/",
     "weitere": [
+      {
+        "source": "Stadtnachrichten 51/2026",
+        "url": "https://epaper.wittich.de/frontend/mvc/catalog/by-name/2173/newest"
+      },
+      {
+        "source": "Kinderlabor",
+        "url": "https://www.das-verrückte-kinderlabor.de/"
+      },
       {
         "source": "Therme",
         "url": "https://www.odenwald-therme.de/"
@@ -79,16 +99,52 @@
         "url": "https://christmas-lights.de/"
       },
       {
-        "source": "Stadt Bad König",
-        "url": "https://www.badkoenig.de/"
-      },
-      {
         "source": "Schulferien",
         "url": "https://kultus.hessen.de/schulsystem/ferien/ferientermine"
-      },
+      }
+    ],
+    "kompakt_skip": true
+  },
+  {
+    "id": "2027-01-01-aktuelles",
+    "checked": "2027-01-01",
+    "zeit": "11:55",
+    "valid_until": "2027-01-10",
+    "categories": [
+      "aktuell",
+      "verkehr"
+    ],
+    "title": "Zum Jahresstart: Odenwaldbahn, Therme, Rathaus und Straßen",
+    "paragraphs": [
+      "Odenwaldbahn: Für den 4. bis 9. Januar melden RMV und VIAS derzeit keine Sperrung zwischen Bad König und Michelstadt (Stand 01.01.). Die im Herbst angekündigte Sperrpause war für die Zeit nach der Betonage der Zeller Brücke vorgesehen. Diese Betonage hat Hessen Mobil auf Januar verschoben, der genaue Termin ist offen. Bitte prüft eure Verbindung vor der Fahrt.",
+      "Odenwald-Therme: An Neujahr von 13 bis 22 Uhr geöffnet, ab 2. Januar wieder täglich von 9 bis 22 Uhr. Bade- und Saunaende ist um 21:45 Uhr.",
+      "Rathaus: Ab Montag, 4. Januar, gelten wieder die regulären Öffnungszeiten.",
+      "Straßen: Die Leipziger Straße ist wegen eines Krans bis 21. Mai 2027 für die Durchfahrt gesperrt, die Zufahrt bis zur Baustelle bleibt frei. Die B45 bleibt an der Zeller Brücke gesperrt, die Freigabe ist für Juni 2027 geplant.",
+      "Wahlhelfer gesucht: Die Stadt sucht Helferinnen und Helfer für die Landratswahl am 4. April und eine mögliche Stichwahl am 25. April 2027. Kontakt: Frau Kees, 06063 500922."
+    ],
+    "source": "RMV – Baustellen im Bahnverkehr",
+    "url": "https://www.rmv.de/c/de/ueber-uns/der-rmv/rmv-aktuell/baustellen-im-bahnverkehr",
+    "kompakt_skip": true,
+    "weitere": [
       {
         "source": "VIAS",
-        "url": "https://www.vias-online.de/"
+        "url": "https://www.vias-online.de/fahrplanaenderungen/"
+      },
+      {
+        "source": "Hessen Mobil",
+        "url": "https://mobil.hessen.de/presse/b-45-neubau-der-talbruecke-bei-bad-koenigzell-5"
+      },
+      {
+        "source": "Odenwald-Therme",
+        "url": "https://www.odenwald-therme.de/"
+      },
+      {
+        "source": "Leipziger Straße",
+        "url": "https://www.badkoenig.de/aktuelle-nachrichten/vollsperrung-in-der-leipziger-strasse/"
+      },
+      {
+        "source": "Wahlhelfer",
+        "url": "https://www.badkoenig.de/aktuelle-nachrichten/wahlhelferinnen-und-wahlhelfer-gesucht/"
       }
     ]
   },
