@@ -1,5 +1,53 @@
 [
   {
+    "checked": "2027-01-01",
+    "zeit": "10:47",
+    "categories": [
+      "muell"
+    ],
+    "id": "2027-01-01-weihnachtsbaum",
+    "valid_until": "2027-01-14",
+    "title": "Wohin mit dem Weihnachtsbaum? Brombachtal öffnet wieder am 4. Januar",
+    "paragraphs": [
+      "Die Zentralkompostierungsanlage in Brombachtal ist bis einschließlich Sonntag, 3. Januar, geschlossen. In dieser Zeit nimmt sie weder Grünschnitt noch Alttextilien an.",
+      "Weihnachtsbäume bitte vollständig abschmücken und auch Lametta entfernen. Abgabe in Bad König am Bauhof/Festplatz, Schwimmbadstraße 33. Reguläre Annahmezeiten für Grünschnitt sind Montag bis Donnerstag 9 bis 15 Uhr und Freitag 9 bis 11:30 Uhr. Nur für Ortsansässige, höchstens 1 m³ pro Tag und Anlieferung."
+    ],
+    "source": "Stadt Bad König – Feiertagsschließung",
+    "url": "https://www.badkoenig.de/aktuelle-nachrichten/mzvo-schliessung-ueber-die-feiertage/",
+    "weitere": [
+      {
+        "source": "Grünschnitt am Bauhof",
+        "url": "https://www.badkoenig.de/rathaus-service/rathaus-buergerservice/muellentsorgung/"
+      },
+      {
+        "source": "MZVO Abfall-ABC",
+        "url": "https://www.mzvo.de/abfall-abc/"
+      }
+    ]
+  },
+  {
+    "checked": "2027-01-01",
+    "zeit": "10:47",
+    "categories": [
+      "muell"
+    ],
+    "id": "2027-01-01-abfuhr",
+    "valid_until": "2027-01-14",
+    "title": "Müllabfuhr vom 1. bis 14. Januar in Bad König und den Ortsteilen",
+    "paragraphs": [
+      "Mi., 06.01. · Restmüll in Kernstadt, Kimbach, Momart und Zell.",
+      "Do., 07.01. · Papier in Gumpersberg, Momart, Nieder-Kinzig, Ober-Kinzig und Zell.",
+      "Fr., 08.01. · Restmüll in Gumpersberg, Nieder-Kinzig und Ober-Kinzig.",
+      "Sa., 09.01. · Gelbe Säcke in Etzen-Gesäß, Fürstengrund, Gumpersberg, Momart, Nieder-Kinzig, Ober-Kinzig und Zell.",
+      "Mo., 11.01. · Papier in Kernstadt, Etzen-Gesäß, Fürstengrund und Kimbach.",
+      "Di., 12.01. · Biotonne in der Kernstadt und allen Ortsteilen.",
+      "Mi., 13.01. · Gelbe Säcke in der Kernstadt und Kimbach.",
+      "Bitte Tonnen und Säcke bis 6 Uhr bereitstellen."
+    ],
+    "source": "RESO – Abfallkalender 2027",
+    "url": "https://reso-odenwald.abfallkalender.services/php/Muellkalender.php?jahr=2027&ort=Bad+K%C3%B6nig&ot=Alle&pfad=Deutsch.muellkalender"
+  },
+  {
     "id": "2027-01-01-kinderlabor-hoechst",
     "checked": "2027-01-01",
     "zeit": "10:47",
