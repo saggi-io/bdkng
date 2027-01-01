@@ -61,6 +61,7 @@
       "Sa., 02.01., 10 bis 12:30 Uhr · Einstieg in den 3D-Druck im verrückten Kinderlabor in Höchst. Die Kinder gestalten mit 3D-Stiften und einem 3D-Drucker eigene Objekte und verzieren eine gedruckte Katze oder ein anderes Tier. Teilnahme 24 €.",
       "Sa., 02.01. bis So., 10.01. · Christmas Lights im Kurpark Bad König, täglich ab 17 Uhr. Letzter Einlass um 20 Uhr.",
       "Mo., 04.01. · Die Stadtverwaltung Bad König ist wieder zu den regulären Öffnungszeiten erreichbar. Auch die Zentralkompostierungsanlage in Brombachtal öffnet nach der Feiertagspause wieder.",
+      "Für den 4. bis 9. Januar liegt uns derzeit keine aktuelle Bestätigung einer Sperrung der Odenwaldbahn zwischen Bad König und Michelstadt vor.",
       "Mi., 06.01., 15 bis 16:30 Uhr · Slime-Workshop im verrückten Kinderlabor in Höchst. Die Kinder mischen bunten, fluoreszierenden Schleim mit Glitzer. Teilnahme 15 €.",
       "Beide Workshops finden im verrückten Kinderlabor in Höchst im Odenwald statt. Infos und Anmeldung unter 0172 6890043.",
       "Mi., 13.01. · Erster regulärer Schultag nach den hessischen Weihnachtsferien.",
@@ -84,6 +85,10 @@
       {
         "source": "Schulferien",
         "url": "https://kultus.hessen.de/schulsystem/ferien/ferientermine"
+      },
+      {
+        "source": "VIAS",
+        "url": "https://www.vias-online.de/"
       }
     ]
   },
