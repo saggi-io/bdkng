@@ -1,0 +1,57 @@
+{
+ "titel": "Der Tag in Bad König",
+ "ueber": "Fr. 01.01. · 18:30 Uhr",
+ "quelle": "Stadt Bad König – Veranstaltungskalender",
+ "zeilen": [
+  {
+   "t": "Termine vom 1. bis 14. Januar – Bad König, Ortsteile und Umgebung",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Termine am Wochenende – alle auf bdkng.de",
+   "r": "termine",
+   "k": "Termine"
+  },
+  {
+   "t": "Weihnachtsbäume: Abholung am 9. Januar in Zell und Fürstengrund",
+   "r": "muell",
+   "k": "Müllabfuhr"
+  },
+  {
+   "t": "Müllabfuhr vom 1. bis 14. Januar in Bad König und den Ortsteilen",
+   "r": "muell",
+   "k": "Müllabfuhr"
+  }
+ ],
+ "morgen_ueber": "Sa. 02.01.",
+ "morgen": [
+  [
+   "🌧️",
+   "Wetter",
+   "Regen, 1 bis 4 °C, 4,8 l/m²"
+  ],
+  [
+   "⛽",
+   "Tanken",
+   "E10 ab 1,95 € (Höchst), Diesel ab 2,08 €"
+  ]
+ ],
+ "mitmachen": [
+  [
+   "📣",
+   "Blitzer & Stau",
+   "Gesehen? Auf bdkng.de melden"
+  ],
+  [
+   "🤖",
+   "BDKNG-KI",
+   "Frag einfach: Müll, Termine, Öffnungszeiten"
+  ],
+  [
+   "📅",
+   "Termin melden",
+   "Dein Verein feiert? Einfach eintragen"
+  ]
+ ]
+}
