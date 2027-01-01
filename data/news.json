@@ -1,5 +1,21 @@
 [
   {
+    "id": "2027-01-01-termine",
+    "checked": "2027-01-01",
+    "zeit": "10:00",
+    "valid_until": "2027-01-08",
+    "categories": [
+      "termine"
+    ],
+    "title": "TERMINE & VERANSTALTUNGEN · Das Wochenende",
+    "paragraphs": [
+      "• Freitag, 01.01., 17:00 Uhr: Gottesdienstlicher Sektempfang zum neuen Jahr – Gemeindehaus, Kernstadt (Evangelische Kirchengemeinde Bad König)",
+      "Änderungen bitte beim Veranstalter prüfen. Quellen: Stadt Bad König, Veranstaltungskalender; Bad Königer Stadtnachrichten (meinOrt-App) https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/ https://meinort.de/neues?ort=2307 Stand: 01.01.2027. Automatisch zusammengestellt."
+    ],
+    "source": "Stadt Bad König, Veranstaltungskalender; Bad Königer Stadtnachrichten (meinOrt-App)",
+    "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/"
+  },
+  {
     "id": "2026-12-31-wetter",
     "checked": "2026-12-31",
     "zeit": "19:00",
@@ -90,28 +106,6 @@
     "source": "Echo Online",
     "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/was-bad-koeniger-lesesereihe-2027-bietet-7497287",
     "zeit": "13:00"
-  },
-  {
-    "id": "2026-12-28-termine",
-    "checked": "2026-12-28",
-    "zeit": "09:20",
-    "valid_until": "2027-01-04",
-    "categories": [
-      "termine"
-    ],
-    "title": "TERMINE & VERANSTALTUNGEN · Diese Woche",
-    "paragraphs": [
-      "• Montag, 28.12., 09:30 Uhr: TSG-Silvesterturnier der C-Jugend – Sportzentrum Bad König (TSG Bad König)",
-      "• Montag, 28.12., 13:30 Uhr: TSG-Silvesterturnier der B-Jugend – Sportzentrum Bad König (TSG Bad König)",
-      "• Montag, 28.12., 14:30 Uhr: Hüttenzauber – Piazza vor der Wandelhalle (TSG Bad König, Abt. Handball)",
-      "• Dienstag, 29.12., 09:30 Uhr: TSG-Silvesterturnier der F-Jugend – Sportzentrum Bad König (TSG Bad König)",
-      "• Dienstag, 29.12., 14:00 Uhr: TSG-Silvesterturnier der D-Jugend – Sportzentrum Bad König (TSG Bad König)",
-      "• Dienstag, 29.12., 18:00 Uhr: Jahresabschluss in der KULTurGARAGE33 – KULTurGARAGE33",
-      "• Freitag, 01.01., 17:00 Uhr: Gottesdienstlicher Sektempfang zum neuen Jahr – Evangelisches Gemeindehaus, Kernstadt (Evangelische Kirchengemeinde Bad König)",
-      "Änderungen bitte beim Veranstalter prüfen. Quellen: Stadt Bad König, Veranstaltungskalender; Bad Königer Stadtnachrichten (meinOrt-App) https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/ https://meinort.de/neues?ort=2307 Stand: 28.12.2026. Automatisch zusammengestellt."
-    ],
-    "source": "Stadt Bad König, Veranstaltungskalender; Bad Königer Stadtnachrichten (meinOrt-App)",
-    "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/"
   },
   {
     "id": "2026-12-27-muell",
