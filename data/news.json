@@ -1,5 +1,20 @@
 [
   {
+    "id": "2027-01-01-wetter",
+    "checked": "2027-01-01",
+    "zeit": "19:00",
+    "valid_until": "2027-01-04",
+    "categories": [
+      "wetter"
+    ],
+    "title": "WETTER · Die nächsten 3 Tage",
+    "paragraphs": [
+      "Samstag, 02.01.: leichter Regen, 1 bis 4 °C, Regenrisiko 100 % (ca. 5 l/m²), Böen bis 74 km/h. Frost möglich  Sonntag, 03.01.: Schauer, 1 bis 3 °C, Regenrisiko 61 %. Frost möglich  Montag, 04.01.: Schauer, -1 bis 2 °C, Regenrisiko 30 %. Frost möglich"
+    ],
+    "source": "Wetter Bad König – wetter-badkoenig.de",
+    "url": "https://bdkng.de"
+  },
+  {
     "id": "hand-2027-01-01-411493675",
     "checked": "2027-01-01",
     "valid_until": "2027-01-15",
