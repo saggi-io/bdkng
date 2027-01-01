@@ -51,18 +51,41 @@
     "id": "2027-01-01-kinderlabor-hoechst",
     "checked": "2027-01-01",
     "zeit": "10:47",
-    "valid_until": "2027-01-06",
+    "valid_until": "2027-01-14",
     "categories": [
       "termine"
     ],
-    "title": "Ferien in Höchst – 3D-Druck und Glitzerschleim im Kinderlabor",
+    "title": "Termine vom 1. bis 14. Januar – Bad König und Umgebung",
     "paragraphs": [
-      "Sa., 02.01., 10 bis 12:30 Uhr · Einstieg in den 3D-Druck. Die Kinder gestalten mit 3D-Stiften und einem 3D-Drucker eigene Objekte und verzieren eine gedruckte Katze oder ein anderes Tier. Teilnahme 24 €.",
-      "Mi., 06.01., 15 bis 16:30 Uhr · Slime-Workshop. Die Kinder mischen bunten, fluoreszierenden Schleim mit Glitzer. Teilnahme 15 €.",
-      "Beide Workshops finden im verrückten Kinderlabor in Höchst im Odenwald statt. Infos und Anmeldung unter 0172 6890043."
+      "Fr., 01.01. · Die Odenwald-Therme öffnet an Neujahr von 13 bis 22 Uhr. Um 17 Uhr lädt die evangelische Kirchengemeinde zum gottesdienstlichen Sektempfang ins Gemeindehaus in Bad König ein.",
+      "Sa., 02.01., 10 bis 12:30 Uhr · Einstieg in den 3D-Druck im verrückten Kinderlabor in Höchst. Die Kinder gestalten mit 3D-Stiften und einem 3D-Drucker eigene Objekte und verzieren eine gedruckte Katze oder ein anderes Tier. Teilnahme 24 €.",
+      "Sa., 02.01. bis So., 10.01. · Christmas Lights im Kurpark Bad König, täglich ab 17 Uhr. Letzter Einlass um 20 Uhr.",
+      "Mo., 04.01. · Die Stadtverwaltung Bad König ist wieder zu den regulären Öffnungszeiten erreichbar. Auch die Zentralkompostierungsanlage in Brombachtal öffnet nach der Feiertagspause wieder.",
+      "Mi., 06.01., 15 bis 16:30 Uhr · Slime-Workshop im verrückten Kinderlabor in Höchst. Die Kinder mischen bunten, fluoreszierenden Schleim mit Glitzer. Teilnahme 15 €.",
+      "Beide Workshops finden im verrückten Kinderlabor in Höchst im Odenwald statt. Infos und Anmeldung unter 0172 6890043.",
+      "Mi., 13.01. · Erster regulärer Schultag nach den hessischen Weihnachtsferien.",
+      "Do., 14.01., 18 Uhr · Power Aqua-Fitness startet in der Odenwald-Therme. Zehn Termine für 150 €. Anmeldung an der Thermenkasse."
     ],
     "source": "Das verrückte Kinderlabor (Veranstaltungsflyer)",
-    "url": "https://www.das-verrückte-kinderlabor.de/"
+    "url": "https://www.das-verrückte-kinderlabor.de/",
+    "weitere": [
+      {
+        "source": "Therme",
+        "url": "https://www.odenwald-therme.de/"
+      },
+      {
+        "source": "Christmas Lights",
+        "url": "https://christmas-lights.de/"
+      },
+      {
+        "source": "Stadt Bad König",
+        "url": "https://www.badkoenig.de/"
+      },
+      {
+        "source": "Schulferien",
+        "url": "https://kultus.hessen.de/schulsystem/ferien/ferientermine"
+      }
+    ]
   },
   {
     "id": "2027-01-01-termine",
