@@ -1,5 +1,22 @@
 [
   {
+    "id": "2027-01-01-kinderlabor-hoechst",
+    "checked": "2027-01-01",
+    "zeit": "10:47",
+    "valid_until": "2027-01-06",
+    "categories": [
+      "termine"
+    ],
+    "title": "Ferien in Höchst – 3D-Druck und Glitzerschleim im Kinderlabor",
+    "paragraphs": [
+      "Sa., 02.01., 10 bis 12:30 Uhr · Einstieg in den 3D-Druck. Die Kinder gestalten mit 3D-Stiften und einem 3D-Drucker eigene Objekte und verzieren eine gedruckte Katze oder ein anderes Tier. Teilnahme 24 €.",
+      "Mi., 06.01., 15 bis 16:30 Uhr · Slime-Workshop. Die Kinder mischen bunten, fluoreszierenden Schleim mit Glitzer. Teilnahme 15 €.",
+      "Beide Workshops finden im verrückten Kinderlabor in Höchst im Odenwald statt. Infos und Anmeldung unter 0172 6890043."
+    ],
+    "source": "Das verrückte Kinderlabor (Veranstaltungsflyer)",
+    "url": "https://www.das-verrückte-kinderlabor.de/"
+  },
+  {
     "id": "2027-01-01-termine",
     "checked": "2027-01-01",
     "zeit": "10:00",
@@ -146,23 +163,6 @@
     "source": "Praxis Anneken & Stier (Website); Augenarztpraxis (Hinweis)",
     "url": "https://www.praxis-anneken-stier.de/aktuelles.html",
     "kompakt_skip": true
-  },
-  {
-    "id": "hk-2026-12-27-891206715",
-    "checked": "2026-12-27",
-    "valid_until": "2027-01-10",
-    "categories": [
-      "verkehr",
-      "aktuell"
-    ],
-    "title": "Odenwaldbahn: Sperrung zwischen Bad König und Michelstadt",
-    "paragraphs": [
-      "Wegen der Bauarbeiten an der Zeller Brücke ist die Odenwaldbahn von Montag, 4. Januar, bis Samstag, 9. Januar 2027, zwischen Bad König und Michelstadt gesperrt. In diesem Abschnitt ist ein Schienenersatzverkehr mit Bussen vorgesehen.",
-      "Bitte bei der Reiseplanung zusätzliche Fahrzeit und mögliche Umstiege berücksichtigen. Aktuelle Fahrzeiten und Haltestellen vor der Fahrt bei VIAS oder im RMV-Fahrplan prüfen."
-    ],
-    "source": "Odenwaldkreis / Hessen Mobil",
-    "url": "https://www.odenwaldkreis.de/de/dienstleistungen/verkehr/strassensperrungen/",
-    "zeit": "08:50"
   },
   {
     "id": "sg-hallenturnier-2027",
