@@ -1,0 +1,19 @@
+{
+ "rubrik": "aktuell",
+ "titel": "Heute früh in Bad König: 2 Neuigkeiten",
+ "ueber": "Fr. 01.01. · 07:30 Uhr",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Wetter heute: Regen, 2 bis 6 °C, ca. 17 l/m² Regen",
+   "r": "aktuell",
+   "k": "Aktuelles"
+  },
+  {
+   "t": "Heute",
+   "r": "termine",
+   "k": "Termine"
+  }
+ ],
+ "quelle": "DWD"
+}
