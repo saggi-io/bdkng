@@ -3,22 +3,6 @@
  "quelle": "Von BDKNG eingetragen (z. B. aus Beiträgen von Vereinen und Geschäften)",
  "termine": [
   {
-   "datum": "2026-12-29",
-   "bis": "",
-   "uhrzeit": "18:00",
-   "titel": "Jahresabschluss in der KULTurGARAGE33",
-   "ort": "KULTurGARAGE33",
-   "quelle": "KULTurGARAGE33 (Facebook)"
-  },
-  {
-   "datum": "2026-12-30",
-   "bis": "",
-   "uhrzeit": "15:00",
-   "titel": "Workshop: Flammenfärbungen, Feuer und Kerzen (bis 17:30 Uhr, 25 €)",
-   "ort": "",
-   "quelle": "Das verrückte Kinderlabor (Facebook)"
-  },
-  {
    "datum": "2027-01-02",
    "uhrzeit": "10:00",
    "titel": "Kinderworkshop – Einstieg in den 3D-Druck (bis 12:30 Uhr, 24 €)",
@@ -37,6 +21,14 @@
    "quelle": "Christmas Lights Bad König",
    "hinweis": "Letzter Einlass um 20 Uhr",
    "link": "https://christmas-lights.de/"
+  },
+  {
+   "datum": "2027-01-04",
+   "bis": "2027-01-09",
+   "uhrzeit": "",
+   "titel": "Odenwaldbahn gesperrt, Schienenersatzverkehr Bad König–Michelstadt",
+   "ort": "Bad König (Bahnstrecke Bad König–Michelstadt)",
+   "quelle": "Echo Online (echo-online.de)"
   },
   {
    "datum": "2027-01-06",
