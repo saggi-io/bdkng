@@ -15,21 +15,6 @@
     "url": "https://bdkng.de"
   },
   {
-    "id": "2026-12-30-wetter",
-    "checked": "2026-12-30",
-    "zeit": "19:00",
-    "valid_until": "2027-01-02",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Donnerstag, 31.12.: leichter Regen, 5 bis 7 °C, Regenrisiko 96 % (ca. 4 l/m²), Böen bis 57 km/h  Freitag, 01.01.: Regen, 2 bis 6 °C, Regenrisiko 100 % (ca. 14 l/m²), Böen bis 58 km/h  Samstag, 02.01.: leichter Regen, 1 bis 4 °C, Regenrisiko 100 % (ca. 2 l/m²), Böen bis 58 km/h"
-    ],
-    "source": "Wetter Bad König – wetter-badkoenig.de",
-    "url": "https://bdkng.de"
-  },
-  {
     "id": "hand-2026-12-29-296873358",
     "checked": "2026-12-29",
     "valid_until": "2027-01-08",
@@ -204,63 +189,6 @@
     "kompakt_skip": true
   },
   {
-    "id": "silvester-oeffnungszeiten-2026",
-    "checked": "2026-12-26",
-    "zeit": "17:18",
-    "valid_until": "2026-12-31",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Silvester in Bad König – wann schließen die Geschäfte am 31. Dezember?",
-    "paragraphs": [
-      "Am Donnerstag, 31. Dezember, schließen die Märkte in Bad König früher. Wer bis mittags einkauft, hat noch etwas Zeit bis zum Ladenschluss.",
-      "REWE · Berliner Straße 3a · 7–14 Uhr",
-      "ALDI SÜD · Frankfurter Straße 72 · 8–14 Uhr. Laut ALDI SÜD öffnen die Filialen an Silvester regulär und schließen in Hessen um 14 Uhr.",
-      "EDEKA Löwe · Frankfurter Straße 74–76 · 8–14 Uhr",
-      "ROSSMANN · Frankfurter Straße 70 · 8–14 Uhr",
-      "PENNY · Magdeburger Straße 8 · Regulärer Beginn am Donnerstag um 7:30 Uhr. An Silvester ist in Hessen spätestens um 14 Uhr Schluss. Die Sonderzeiten für Bad König sind noch nicht bestätigt. Bitte auf den Aushang am Markt achten.",
-      "Das Rathaus und die Odenwald-Therme bleiben an Silvester geschlossen. An Neujahr öffnet die Therme von 13 bis 22 Uhr.",
-      "Stand 26. Dezember 2026."
-    ],
-    "source": "REWE Bad König",
-    "url": "https://www.rewe.de/marktseite/bad-koenig/240788/rewe-markt-berliner-strasse-3a/",
-    "kompakt_skip": true,
-    "weitere": [
-      {
-        "source": "ALDI SÜD Bad König",
-        "url": "https://www.aldi-sued.de/filialen/l/bad-koenig/frankfurter-strasse-72/b704"
-      },
-      {
-        "source": "ALDI SÜD · Silvester in Hessen",
-        "url": "https://www.aldi-sued.de/newsroom/alle-pressemitteilungen/unternehmen/2026/aldi-sued-oeffnungszeiten-weihnachten"
-      },
-      {
-        "source": "EDEKA Löwe",
-        "url": "https://www.edeka.de/maerkte/045182/"
-      },
-      {
-        "source": "ROSSMANN Bad König",
-        "url": "https://www.rossmann.de/de/filialen/hessen/bad-koenig/frankfurter-str--70.html"
-      },
-      {
-        "source": "PENNY Bad König",
-        "url": "https://www.penny.de/markt/bad-koenig/830741/penny-bad-koenig-magdeburger-str-8"
-      },
-      {
-        "source": "Land Hessen · Ladenschluss",
-        "url": "https://verwaltungsportal.hessen.de/leistung?leistung_id=L100001_8965640"
-      },
-      {
-        "source": "Stadt Bad König",
-        "url": "https://meinort.de/bad-koenig/neues/stadtverwaltung-in-der-zeit-vom-24-dezember-2026-bis-einschliesslich-01-januar-2173-2027-1-0-47470263"
-      },
-      {
-        "source": "Odenwald-Therme",
-        "url": "https://www.odenwald-therme.de/"
-      }
-    ]
-  },
-  {
     "id": "abfallkalender-2027",
     "checked": "2026-12-26",
     "zeit": "08:59",
@@ -404,51 +332,6 @@
     "zeit": "05:13"
   },
   {
-    "id": "hand-2026-12-21-787855149",
-    "checked": "2026-12-21",
-    "valid_until": "2026-12-31",
-    "categories": [
-      "genuss"
-    ],
-    "title": "Weihnachtsmenü im Ristorante Wandelhalle am 25.12.",
-    "paragraphs": [
-      "Das Ristorante Wandelhalle lädt am 25. Dezember zu einem festlichen Weihnachtsmenü ein. Gäste können an dem Tag zwischen 13:00 und 16:00 Uhr teilnehmen. Ein Tisch muss vorher reserviert werden, und zwar telefonisch unter 01516-8593998. Der Beitrag nennt dafür eine knappe Frist."
-    ],
-    "source": "Wandelhalle Apuliaexperience (Facebook)",
-    "url": "https://bdkng.de",
-    "zeit": "15:27"
-  },
-  {
-    "id": "hand-2026-12-21-218507913",
-    "checked": "2026-12-21",
-    "valid_until": "2026-12-31",
-    "categories": [
-      "genuss"
-    ],
-    "title": "Weihnachtsumtrunk im Ristorante Wandelhalle am 24.12.",
-    "paragraphs": [
-      "Das Ristorante Wandelhalle lädt am 24. Dezember von 12:00 bis 18:00 Uhr zu einem gemeinsamen Weihnachtsumtrunk ein. Die American Bar ist geöffnet, es gibt Cocktails, Bier, Prosecco und Wein. Die Küche bleibt an diesem Tag geschlossen."
-    ],
-    "source": "Wandelhalle Apuliaexperience (Facebook)",
-    "url": "https://bdkng.de",
-    "zeit": "15:26"
-  },
-  {
-    "id": "medien-2026-12-21-166080125",
-    "checked": "2026-12-21",
-    "valid_until": "2026-12-31",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Weihnachtskugel-Wettbewerb der CWS",
-    "paragraphs": [
-      "Auf dem Schulhof der CWS in Bad König hat der Schulförderverein die Preise im Weihnachtskugel-Wettbewerb verliehen. Gesucht war die Klasse mit der schönsten selbstgebastelten Weihn"
-    ],
-    "source": "Echo Online",
-    "url": "https://www.echo-online.de/lokales/odenwaldkreis/bad-koenig-odenwaldkreis/weihnachtskugel-wettbewerb-der-cws-7486105",
-    "zeit": "12:00"
-  },
-  {
     "id": "strassner-weihnachten-2026",
     "checked": "2026-12-19",
     "valid_until": "2027-01-04",
@@ -481,21 +364,6 @@
     ],
     "source": "Eulbacher Hof – eigene Bekanntmachung auf Facebook (19.12.2026 geprüft)",
     "url": "https://eulbacherhof.de"
-  },
-  {
-    "id": "wacht-rhein-festtagsbuffets-2026",
-    "checked": "2026-12-10",
-    "valid_until": "2026-12-31",
-    "categories": [
-      "genuss"
-    ],
-    "title": "Weihnachts- und Silvesterbuffet in der Wacht am Rhein",
-    "paragraphs": [
-      "Das Restaurant Wacht am Rhein bietet am 25. und 26. Dezember ein Weihnachtsbuffet und am 31. Dezember ein Silvesterbuffet an. Beide kosten 24,90 € pro Person und werden ab 20 Personen angeboten.",
-      "Für Weihnachten wird um Vorreservierung bis 22. Dezember gebeten, für Silvester bis 27. Dezember. Reservierung unter 06063 9518727. Die Speisen und weitere Angaben stehen in der Speisekarte."
-    ],
-    "source": "Restaurant Wacht am Rhein – Speisekarte auf BDKNG",
-    "url": "https://bdkng.de/speisekarte-wacht-am-rhein.html#termine"
   },
   {
     "id": "genuss-hinweise",
