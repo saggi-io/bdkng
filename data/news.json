@@ -1,5 +1,21 @@
 [
   {
+    "id": "hand-2027-01-01-411493675",
+    "checked": "2027-01-01",
+    "valid_until": "2027-01-15",
+    "categories": [
+      "verkehr",
+      "aktuell"
+    ],
+    "title": "Odenwaldbahn: Keine Züge Bad König–Michelstadt vom 4. bis 9.1.",
+    "paragraphs": [
+      "Wegen des Neubaus der B45-Brücke bei Zell wird die Odenwaldbahn zu Jahresbeginn noch einmal gesperrt. Von Montag, 4. Januar, bis Samstag, 9. Januar, fahren zwischen Bad König und Michelstadt keine Züge. Stattdessen ist ein Schienenersatzverkehr mit Bussen eingerichtet, wie die Vias mitteilt. Fahrgäste sollten laut Bericht mit zusätzlichen Umstiegen und längeren Fahrzeiten rechnen."
+    ],
+    "source": "Echo Online (echo-online.de)",
+    "url": "https://bdkng.de",
+    "zeit": "15:33"
+  },
+  {
     "id": "medien-2027-01-01-187292281",
     "checked": "2027-01-01",
     "valid_until": "2027-01-08",
