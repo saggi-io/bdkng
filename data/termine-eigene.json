@@ -29,16 +29,6 @@
    "link": "https://www.das-verrückte-kinderlabor.de/"
   },
   {
-   "datum": "2027-01-06",
-   "uhrzeit": "15:00",
-   "titel": "Kinderworkshop – Slime mit Glitzer und Leuchteffekt (bis 16:30 Uhr, 15 €)",
-   "bis": "",
-   "ort": "Das verrückte Kinderlabor, Höchst im Odenwald",
-   "quelle": "Das verrückte Kinderlabor (Facebook)",
-   "hinweis": "Infos und Anmeldung unter 0172 6890043",
-   "link": "https://www.das-verrückte-kinderlabor.de/"
-  },
-  {
    "datum": "2027-01-02",
    "bis": "2027-01-10",
    "uhrzeit": "17:00",
@@ -47,6 +37,16 @@
    "quelle": "Christmas Lights Bad König",
    "hinweis": "Letzter Einlass um 20 Uhr",
    "link": "https://christmas-lights.de/"
+  },
+  {
+   "datum": "2027-01-06",
+   "uhrzeit": "15:00",
+   "titel": "Kinderworkshop – Slime mit Glitzer und Leuchteffekt (bis 16:30 Uhr, 15 €)",
+   "bis": "",
+   "ort": "Das verrückte Kinderlabor, Höchst im Odenwald",
+   "quelle": "Das verrückte Kinderlabor (Facebook)",
+   "hinweis": "Infos und Anmeldung unter 0172 6890043",
+   "link": "https://www.das-verrückte-kinderlabor.de/"
   },
   {
    "datum": "2027-01-13",
@@ -63,6 +63,25 @@
    "titel": "Power Aqua-Fitness",
    "ort": "Odenwald Therme, Bad König",
    "quelle": "Odenwald Therme"
+  },
+  {
+   "datum": "2027-01-16",
+   "bis": "",
+   "uhrzeit": "",
+   "titel": "Ehrungsabend der Leichtathleten für 2026",
+   "ort": "Wandelhalle Bad König",
+   "quelle": "HLV Kreis Odenwald",
+   "hinweis": "Uhrzeit noch offen",
+   "link": "https://odenwald.hlv.de/home/veranstaltungen/alle-veranstaltungen-1-4"
+  },
+  {
+   "datum": "2027-01-16",
+   "bis": "",
+   "uhrzeit": "18:00",
+   "titel": "Lange Saunanacht (bis 1 Uhr)",
+   "ort": "Odenwald-Therme, Bad König",
+   "quelle": "Odenwald-Therme",
+   "link": "https://www.odenwald-therme.de/"
   },
   {
    "datum": "2027-01-21",

@@ -1,0 +1,33 @@
+{
+ "rubrik": "muell",
+ "titel": "Weihnachtsbaum-Abholung am 9. Januar",
+ "ueber": "Fr. 01.01. · Service",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Zell: 9 bis 13 Uhr",
+   "e": "🎄"
+  },
+  {
+   "t": "Fürstengrund: 11 bis 15 Uhr",
+   "e": "🎄"
+  },
+  {
+   "t": "Ohne Schmuck gut sichtbar an die Straße stellen",
+   "e": "🚒"
+  },
+  {
+   "t": "Selbst abgeben: Bauhof, Mo–Do 9–15, Fr 9–11:30 Uhr",
+   "e": "🌿"
+  },
+  {
+   "t": "Kompostierung Brombachtal bis 03.01. geschlossen",
+   "e": "⚠️"
+  },
+  {
+   "t": "Mi., 06.01.: Restmüll in Kernstadt, Kimbach, Momart, Zell",
+   "e": "⚫"
+  }
+ ],
+ "quelle": "Stadt Bad König, MZVO, RESO"
+}

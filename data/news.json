@@ -13,7 +13,7 @@
       "Sa., 09.01., 11 bis 15 Uhr · Fürstengrund: Die Jugendfeuerwehr Fürstengrund sammelt die Bäume ein.",
       "Bitte stellt die Bäume ohne jeden Schmuck und gut sichtbar an die Straße. Die Abholung ist kostenlos, über eine kleine Spende freut sich die Jugendfeuerwehr.",
       "Für die Kernstadt und die übrigen Ortsteile haben wir bisher keinen Abholtermin gefunden. Sobald einer bekannt ist, steht er hier.",
-      "Selbst abgeben: Grünschnittannahme am Bauhof/Festplatz, Schwimmbadstraße 33. Montag bis Donnerstag 9 bis 15 Uhr, Freitag 9 bis 11:30 Uhr, samstags alle 14 Tage 9 bis 12 Uhr (Termine am Aushang vor Ort). Nur für Ortsansässige, höchstens 1 m³ pro Tag und Anlieferung, kein gewerblicher Grünschnitt.",
+      "Selbst abgeben: Grünschnittannahme am Bauhof/Festplatz, Schwimmbadstraße 33. Montag bis Donnerstag 9 bis 15 Uhr, Freitag 9 bis 11:30 Uhr. Nur für Ortsansässige, höchstens 1 m³ pro Tag und Anlieferung, kein gewerblicher Grünschnitt.",
       "Die Zentralkompostierungsanlage in Brombachtal ist bis einschließlich Sonntag, 3. Januar, geschlossen."
     ],
     "source": "Stadt Bad König – Veranstaltungskalender",
@@ -58,7 +58,7 @@
     "kompakt_skip": true
   },
   {
-    "id": "2027-01-01-kinderlabor-hoechst",
+    "id": "2027-01-01-termine-bis-14-januar",
     "checked": "2027-01-01",
     "zeit": "11:55",
     "valid_until": "2027-01-14",
@@ -76,8 +76,7 @@
       "Sa., 09.01. · Weihnachtsbaum-Abholung: 9 bis 13 Uhr in Zell (Mini- und Jugendfeuerwehr Zell), 11 bis 15 Uhr in Fürstengrund (Jugendfeuerwehr Fürstengrund).",
       "So., 10.01. · 9:30 Uhr Gottesdienst und Kinderkirche der evangelischen Kirchengemeinde Bad König. Ab 11 Uhr Neujahrsempfang des OGV Bad König in der Kulturgarage, An den Seen 33. Ab 12:54 Uhr spielt die SG Bad König/Zell beim Hallenturnier in Beerfelden (Zeiten vorläufig).",
       "Mi., 13.01. · Erster Schultag nach den hessischen Weihnachtsferien. Um 11:30 Uhr Monatstreff 65plus mit Mittagessen im „Zum Grünen Baum“ in Gumpersberg.",
-      "Do., 14.01. · 18 Uhr Start Power Aqua-Fitness in der Odenwald-Therme, zehn Termine für 150 €, Anmeldung an der Thermenkasse. 19:30 Uhr außerordentliche Mitgliederversammlung der TSG Bad König im Sportzentrum.",
-      "Ausblick: So., 24.01., 11 Uhr Neujahrsempfang der Stadt in der Wandelhalle. Di., 26.01., 19 Uhr Vortrag „Landnutzung in Zeiten des Klimawandels“ in der Rentmeisterei, Eintritt frei."
+      "Do., 14.01. · 18 Uhr Start Power Aqua-Fitness in der Odenwald-Therme, zehn Termine für 150 €, Anmeldung an der Thermenkasse. 19:30 Uhr außerordentliche Mitgliederversammlung der TSG Bad König im Sportzentrum."
     ],
     "source": "Stadt Bad König – Veranstaltungskalender",
     "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/",

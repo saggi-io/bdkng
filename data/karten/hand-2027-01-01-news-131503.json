@@ -1,0 +1,29 @@
+{
+ "rubrik": "aktuell",
+ "titel": "Kurz und knapp zum Jahresstart",
+ "ueber": "Fr. 01.01. · Aktuelles",
+ "art": "liste",
+ "zeilen": [
+  {
+   "t": "Odenwaldbahn: 4.–9. Januar aktuell keine Sperrung gemeldet",
+   "e": "🚆"
+  },
+  {
+   "t": "Therme: heute 13–22 Uhr, ab morgen täglich 9–22 Uhr",
+   "e": "💦"
+  },
+  {
+   "t": "Rathaus: ab Montag wieder regulär geöffnet",
+   "e": "🏛️"
+  },
+  {
+   "t": "Leipziger Straße: bis 21. Mai keine Durchfahrt",
+   "e": "🚧"
+  },
+  {
+   "t": "Wahlhelfer für die Landratswahl am 4. April gesucht",
+   "e": "🗳️"
+  }
+ ],
+ "quelle": "RMV, VIAS, Therme, Stadt Bad König"
+}
