@@ -1,5 +1,21 @@
 [
   {
+    "id": "medien-2027-01-01-187292281",
+    "checked": "2027-01-01",
+    "valid_until": "2027-01-08",
+    "categories": [
+      "verkehr",
+      "aktuell"
+    ],
+    "title": "Wegen Brückenbau: Odenwaldbahn zwischen Bad König und Michelstadt gesperrt",
+    "paragraphs": [
+      "Ab 4. Januar wird die Odenwaldbahn wegen des Brückenbaus bei Zell zwischen Michelstadt und Bad König gesperrt. Anschließend steht der Baufirma viel Nachtarbeit ins Haus."
+    ],
+    "source": "Echo Online",
+    "url": "https://www.echo-online.de/lokales/odenwaldkreis/landkreis-odenwaldkreis/sperrung-zeller-bruecke-schienenersatzverkehr-odenwaldbahn-7505208",
+    "zeit": "15:00"
+  },
+  {
     "checked": "2027-01-01",
     "zeit": "11:55",
     "categories": [
