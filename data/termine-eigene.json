@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29",
+ "stand": "2027-01-01",
  "quelle": "Von BDKNG eingetragen (z. B. aus Beiträgen von Vereinen und Geschäften)",
  "termine": [
   {
@@ -17,6 +17,26 @@
    "titel": "Workshop: Flammenfärbungen, Feuer und Kerzen (bis 17:30 Uhr, 25 €)",
    "ort": "",
    "quelle": "Das verrückte Kinderlabor (Facebook)"
+  },
+  {
+   "datum": "2027-01-02",
+   "uhrzeit": "10:00",
+   "titel": "Kinderworkshop – Einstieg in den 3D-Druck (bis 12:30 Uhr, 24 €)",
+   "bis": "",
+   "ort": "Das verrückte Kinderlabor, Höchst im Odenwald",
+   "quelle": "Das verrückte Kinderlabor (Facebook)",
+   "hinweis": "Infos und Anmeldung unter 0172 6890043",
+   "link": "https://www.das-verrückte-kinderlabor.de/"
+  },
+  {
+   "datum": "2027-01-06",
+   "uhrzeit": "15:00",
+   "titel": "Kinderworkshop – Slime mit Glitzer und Leuchteffekt (bis 16:30 Uhr, 15 €)",
+   "bis": "",
+   "ort": "Das verrückte Kinderlabor, Höchst im Odenwald",
+   "quelle": "Das verrückte Kinderlabor (Facebook)",
+   "hinweis": "Infos und Anmeldung unter 0172 6890043",
+   "link": "https://www.das-verrückte-kinderlabor.de/"
   },
   {
    "datum": "2027-01-14",
@@ -108,6 +128,16 @@
    "titel": "Power Aqua-Fitness",
    "ort": "Odenwald Therme, Bad König",
    "quelle": "Odenwald Therme"
+  }
+ ],
+ "nurHomepage": [
+  {
+   "datum": "2027-01-23",
+   "uhrzeit": "13:00",
+   "titel": "Kreativtag für Alt und Jung – Malen, Stricken, Sticken und Nähen (bis 17 Uhr)",
+   "ort": "Gemeindehaus Hummetroth",
+   "hinweis": "Fürs Nähen ist eine Anmeldung bei Birgit unter 0174 2021309 erforderlich.",
+   "quelle": "Veranstaltungsflyer Kreativtag Hummetroth"
   }
  ]
 }
