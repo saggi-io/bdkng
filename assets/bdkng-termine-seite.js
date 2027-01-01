@@ -32,7 +32,7 @@
       A.push({ datum: t.datum, bis: t.bis || '', uhrzeit: t.uhrzeit || '', titel: t.titel, ort: t.ort || '', art: t.art==='sport' ? 'sport' : fl ? 'freilicht' : (/Gottesdienst|Messe|Andacht|Kirche/i.test(t.titel) ? 'kirche' : 'veranstaltung'), link: t.link || (m ? m[0] : (fl ? '#freilicht' : STADT)), quelle: fl ? 'Freilichtbühne' : 'Stadt Bad König', hinweis: t.hinweis || '', reservierung: t.reservierung || '' });
     });
     ki.forEach(function (t) { A.push({ datum: t.datum, uhrzeit: t.uhrzeit || '', titel: t.titel + (t.gemeinde === 'ev' ? ' (ev.)' : t.gemeinde === 'kath' ? ' (kath.)' : ''), ort: t.ort || '', info: t.info || '', art: 'kirche', link: t.link || (r[1] && r[1].url) || '', quelle: t.quelle || 'Stadtnachrichten' }); });
-    ((r[3] && r[3].termine) || []).forEach(function (t) { A.push({ datum: t.datum, bis: t.bis || '', uhrzeit: t.uhrzeit || '', titel: t.titel, ort: t.ort || '', info: t.info || '', hinweis: t.hinweis || '', art: t.art==='sport' ? 'sport' : 'veranstaltung', link: t.link || '/termine.html', quelle: t.quelle || 'BDKNG' }); });
+    ((r[3] && r[3].termine) || []).concat((r[3] && r[3].nurHomepage) || []).forEach(function (t) { A.push({ datum: t.datum, bis: t.bis || '', uhrzeit: t.uhrzeit || '', titel: t.titel, ort: t.ort || '', info: t.info || '', hinweis: t.hinweis || '', art: t.art==='sport' ? 'sport' : 'veranstaltung', link: t.link || '/termine.html', quelle: t.quelle || 'BDKNG' }); });
     var sport=r[2]||{};
     [['handball','Handball','sp-handball',/Odenwald/],['tischtennis','Tischtennis','sp-tt',/Bad König|Kimbach|Fürstengrund/],['tennis','Tennis','sp-tennis',/Bad König/]].forEach(function(cfg){
       (sport[cfg[0]]||[]).forEach(function(s){
