@@ -1,10 +1,10 @@
 {
- "aktualisiert": "2027-01-02T13:50",
+ "aktualisiert": "2027-01-02T15:56",
  "ort": "Bad König",
  "quelle": "Wetter Bad König",
  "quelle_url": "https://wetter-badkoenig.de/",
  "jetzt": {
-  "temp": 4,
+  "temp": 3,
   "icon": "partly-cloudy-day",
   "wind": 0,
   "boen": 0,
