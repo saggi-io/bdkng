@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T06:00",
+ "stand": "2027-01-02T17:40",
  "quelle": "FUSSBALL.DE, FuPa, nuLiga (HHV/HTV), click-TT, HLV Kreis Odenwald",
  "spiele": [
   {
@@ -2306,6 +2306,14 @@
    "veranstalter": "",
    "ort": "Wandelhalle Bad König",
    "url": "https://odenwald.hlv.de/home/veranstaltungen/alle-veranstaltungen-1-4"
+  },
+  {
+   "date": "2027-02-20",
+   "time": "09:30",
+   "titel": "Hallen-Kreismeisterschaften Teil 1 mit KiLa",
+   "veranstalter": "",
+   "ort": "Sportzentum (Halle) Bad König",
+   "url": "https://odenwald.hlv.de/home/veranstaltungen/sportveranstaltungen"
   }
  ]
 }
