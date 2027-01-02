@@ -1,0 +1,201 @@
+{
+ "name": "El Greco Grillimbiss",
+ "untertitel": "Griechischer Imbiss · Gyros, Souvlaki, Bifteki & Hähnchen",
+ "adresse": "Erbacher Straße 17, 64732 Bad König",
+ "telefon": "0163 9189180",
+ "zeiten": "Dienstag–Sonntag 11:30–21 Uhr, Montag Ruhetag",
+ "liefer": "Lieferung ab 24 € Bestellwert frei Haus, 12–20 Uhr, nach Bad König, Etzen-Gesäß, Nieder-Kinzig und Mümling-Grumbach. Laut Flyer vom 03.11.2026 bis Ende April 2027. Alle Speisen auch zum Mitnehmen. Weitere Nummer: 0160 96530865.",
+ "aktion": "Neu im Angebot: halbes Hähnchen mit Pommes 8,50 €.",
+ "stand": "Speisekarte (Flyer), auf Facebook veröffentlicht am 02.01.2027 – Druckfehler und Preisänderungen vorbehalten, Angaben ohne Gewähr.",
+ "hinweis": "Allergene laut Karte: A = glutenhaltiges Getreide (Weizen), G = Milch. Zusatzstoffe: 5 = mit Konservierungsstoff(en), 10 = mit Süßungsmittel. Bei Allergien bitte vor Ort nachfragen.",
+ "genuss_name": "Restaurant El Greco",
+ "emoji": "🥙",
+ "gruppen": [
+  {
+   "titel": "🥙 Pita",
+   "hinweis": "",
+   "spalten": [
+    "Preis"
+   ],
+   "liste": [
+    [
+     "",
+     "Gyros Pita",
+     "A, G",
+     "6,00"
+    ],
+    [
+     "",
+     "Souvlaki Pita",
+     "A, G",
+     "6,00"
+    ],
+    [
+     "",
+     "Souzoukakia Pita",
+     "A, G",
+     "6,50"
+    ],
+    [
+     "",
+     "Putenspieß Pita",
+     "A, G",
+     "6,00"
+    ],
+    [
+     "",
+     "Vegetarische Pita mit Feta-Käse",
+     "A, G",
+     "5,00"
+    ],
+    [
+     "",
+     "Extra Feta-Käse auf Pita",
+     "G",
+     "1,00"
+    ]
+   ]
+  },
+  {
+   "titel": "🍽️ Teller",
+   "hinweis": "",
+   "spalten": [
+    "Preis"
+   ],
+   "liste": [
+    [
+     "",
+     "Gyros Teller",
+     "mit Tzatziki und Pommes frites (G)",
+     "12,50"
+    ],
+    [
+     "",
+     "Souvlaki Teller",
+     "mit Tzatziki und Pommes frites (G)",
+     "12,50"
+    ],
+    [
+     "",
+     "Souzoukakia Teller",
+     "mit Tzatziki und Pommes frites (G)",
+     "13,00"
+    ],
+    [
+     "",
+     "Putenspieß Teller",
+     "mit Tzatziki und Pommes frites (G)",
+     "13,00"
+    ],
+    [
+     "",
+     "Bifteki",
+     "Hackfleisch gefüllt mit Schafskäse, dazu Pommes frites und Tzatziki (G)",
+     "13,50"
+    ],
+    [
+     "",
+     "Athen Teller",
+     "1 Souvlaki, Gyros, Pommes frites und Tzatziki (G)",
+     "12,50"
+    ],
+    [
+     "",
+     "Niko Teller",
+     "1 Souvlaki, 2 Souzoukakia, Pommes frites und Tzatziki (G)",
+     "12,50"
+    ],
+    [
+     "",
+     "Marianna Teller",
+     "2 Souzoukakia, Gyros, Pommes frites und Tzatziki (G)",
+     "12,50"
+    ],
+    [
+     "",
+     "El Greco Teller",
+     "1 Souvlaki, 2 Souzoukakia, Gyros, Pommes frites und Tzatziki (G)",
+     "14,50"
+    ]
+   ]
+  },
+  {
+   "titel": "🍗 Hähnchen",
+   "hinweis": "",
+   "spalten": [
+    "Preis"
+   ],
+   "liste": [
+    [
+     "",
+     "NEU Halbes Hähnchen mit Pommes",
+     "Angebot",
+     "8,50"
+    ],
+    [
+     "",
+     "Halbes Hähnchen",
+     "",
+     "6,00"
+    ],
+    [
+     "",
+     "Ganzes Hähnchen",
+     "",
+     "12,00"
+    ]
+   ]
+  },
+  {
+   "titel": "🍟 Beilagen & Salate",
+   "hinweis": "",
+   "spalten": [
+    "Preis"
+   ],
+   "liste": [
+    [
+     "",
+     "Pommes frites klein",
+     "",
+     "3,50"
+    ],
+    [
+     "",
+     "Pommes frites groß",
+     "",
+     "4,50"
+    ],
+    [
+     "",
+     "Krautsalat",
+     "10",
+     "2,50"
+    ],
+    [
+     "",
+     "Farmersalat",
+     "5, 10",
+     "2,50"
+    ],
+    [
+     "",
+     "Tzatziki",
+     "G",
+     "2,50"
+    ],
+    [
+     "",
+     "Griechische Peperoni",
+     "",
+     "4,00"
+    ],
+    [
+     "",
+     "Pita-Brot",
+     "A",
+     "1,50"
+    ]
+   ]
+  }
+ ]
+}

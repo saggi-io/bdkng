@@ -32,6 +32,16 @@
    "stand": "Stand 01.12.2026."
   },
   {
+   "slug": "el-greco",
+   "name": "El Greco Grillimbiss",
+   "url": "/speisekarte-el-greco.html",
+   "extern": false,
+   "emoji": "🥙",
+   "telefon": "0163 9189180",
+   "mittagstisch": null,
+   "stand": "Speisekarte (Flyer), auf Facebook veröffentlicht am 02.01.2027 – Druckfehler und Preisänderungen vorbehalten, Angaben ohne Gewähr."
+  },
+  {
    "slug": "fafnirkeller",
    "name": "Fafnirkeller – BannenBerger Brauereiausschank",
    "url": "/speisekarte-fafnirkeller.html",
