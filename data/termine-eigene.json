@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01",
+ "stand": "2027-01-02",
  "quelle": "Von BDKNG eingetragen (z. B. aus Beiträgen von Vereinen und Geschäften)",
  "termine": [
   {
@@ -41,6 +41,28 @@
    "link": "https://www.das-verrückte-kinderlabor.de/"
   },
   {
+   "datum": "2027-01-09",
+   "bis": "",
+   "uhrzeit": "11:00",
+   "titel": "Weihnachtsbaum-Sammelaktion der Feuerwehr Kinzigtal",
+   "ort": "Gumpersberg · Ober-Kinzig · Nieder-Kinzig · Etzen-Gesäß",
+   "veranstalter": "Feuerwehr Kinzigtal",
+   "quelle": "Feuerwehr Kinzigtal",
+   "hinweis": "Ab 11 Uhr. Über eine kleine Spende freut sich die Jugendfeuerwehr.",
+   "link": "https://bdkng.de/muell.html#2027-01-01-weihnachtsbaum"
+  },
+  {
+   "datum": "2027-01-09",
+   "bis": "",
+   "uhrzeit": "16:00",
+   "titel": "Verfeuern der Weihnachtsbäume",
+   "ort": "Feuerwehrhaus Kinzigtal",
+   "veranstalter": "Feuerwehr Kinzigtal",
+   "quelle": "Feuerwehr Kinzigtal",
+   "hinweis": "Mit Erbsensuppe, Glühwein und weiteren Getränken.",
+   "link": "https://bdkng.de/termine.html#2027-01-02-feuerwehr-kinzigtal"
+  },
+  {
    "datum": "2027-01-13",
    "bis": "",
    "uhrzeit": "11:30",
@@ -59,12 +81,13 @@
   {
    "datum": "2027-01-16",
    "bis": "",
-   "uhrzeit": "",
-   "titel": "Ehrungsabend der Leichtathleten für 2026",
-   "ort": "Wandelhalle Bad König",
-   "quelle": "HLV Kreis Odenwald",
-   "hinweis": "Uhrzeit noch offen",
-   "link": "https://odenwald.hlv.de/home/veranstaltungen/alle-veranstaltungen-1-4"
+   "uhrzeit": "17:00",
+   "titel": "16. Glühwein-Kerb der Feuerwehr Ober-Kinzig",
+   "ort": "Gemeindehaus Ober-Kinzig",
+   "veranstalter": "Feuerwehr Ober-Kinzig",
+   "quelle": "Feuerwehr Ober-Kinzig",
+   "hinweis": "Ab 17 Uhr, für das leibliche Wohl ist gesorgt.",
+   "link": "https://bdkng.de/termine.html#2027-01-02-feuerwehr-kinzigtal"
   },
   {
    "datum": "2027-01-16",
@@ -74,6 +97,16 @@
    "ort": "Odenwald-Therme, Bad König",
    "quelle": "Odenwald-Therme",
    "link": "https://www.odenwald-therme.de/"
+  },
+  {
+   "datum": "2027-01-16",
+   "bis": "",
+   "uhrzeit": "",
+   "titel": "Ehrungsabend der Leichtathleten für 2026",
+   "ort": "Wandelhalle Bad König",
+   "quelle": "HLV Kreis Odenwald",
+   "hinweis": "Uhrzeit noch offen",
+   "link": "https://odenwald.hlv.de/home/veranstaltungen/alle-veranstaltungen-1-4"
   },
   {
    "datum": "2027-01-21",

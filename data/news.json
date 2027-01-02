@@ -1,5 +1,23 @@
 [
   {
+    "id": "2027-01-02-feuerwehr-kinzigtal",
+    "checked": "2027-01-02",
+    "zeit": "08:35",
+    "valid_until": "2027-01-16",
+    "categories": [
+      "termine"
+    ],
+    "title": "Feuerwehr im Kinzigtal: Bäume abholen, Baumfeuer und Glühwein-Kerb",
+    "paragraphs": [
+      "Sa., 09.01.: ab 11 Uhr Baum-Abholung in Gumpersberg, Ober-Kinzig, Nieder-Kinzig, Etzen-Gesäß; ab 16 Uhr Baumfeuer am Feuerwehrhaus Kinzigtal. Sa., 16.01., ab 17 Uhr: Glühwein-Kerb im Gemeindehaus Ober-Kinzig.",
+      "Abholung: Über eine kleine Spende freut sich die Jugendfeuerwehr.",
+      "Beim Verfeuern der Weihnachtsbäume gibt es Erbsensuppe, Glühwein und weitere Getränke.",
+      "Zur 16. Glühwein-Kerb lädt die Feuerwehr Ober-Kinzig ein, für das leibliche Wohl ist gesorgt."
+    ],
+    "source": "Feuerwehr Kinzigtal / Feuerwehr Ober-Kinzig (Aushänge)",
+    "url": "https://bdkng.de/termine.html"
+  },
+  {
     "id": "2027-01-01-wetter",
     "checked": "2027-01-01",
     "zeit": "19:00",
@@ -47,23 +65,25 @@
     "zeit": "15:00"
   },
   {
-    "checked": "2027-01-01",
-    "zeit": "11:55",
+    "checked": "2027-01-02",
+    "zeit": "08:35",
     "categories": [
       "muell"
     ],
     "id": "2027-01-01-weihnachtsbaum",
     "valid_until": "2027-01-14",
-    "title": "Weihnachtsbäume: Abholung am 9. Januar in Zell und Fürstengrund",
+    "title": "Weihnachtsbäume: Abholung am 9. Januar in Zell, Fürstengrund und im Kinzigtal",
     "paragraphs": [
       "Sa., 09.01., 9 bis 13 Uhr · Zell: Die Mini- und Jugendfeuerwehr Zell sammelt die Bäume ein.",
+      "Sa., 09.01., ab 11 Uhr · Gumpersberg, Ober-Kinzig, Nieder-Kinzig und Etzen-Gesäß: Die Feuerwehr Kinzigtal sammelt die Bäume ein.",
       "Sa., 09.01., 11 bis 15 Uhr · Fürstengrund: Die Jugendfeuerwehr Fürstengrund sammelt die Bäume ein.",
-      "Bitte stellt die Bäume ohne jeden Schmuck und gut sichtbar an die Straße. Die Abholung ist kostenlos, über eine kleine Spende freut sich die Jugendfeuerwehr.",
-      "Für die Kernstadt und die übrigen Ortsteile haben wir bisher keinen Abholtermin gefunden. Sobald einer bekannt ist, steht er hier.",
+      "Bitte stellt die Bäume ohne jeden Schmuck und gut sichtbar an die Straße. Über eine kleine Spende freuen sich die Jugendfeuerwehren.",
+      "Sa., 09.01., ab 16 Uhr · Verfeuern der Weihnachtsbäume am Feuerwehrhaus Kinzigtal, mit Erbsensuppe, Glühwein und weiteren Getränken.",
+      "Für die Kernstadt, Kimbach und Momart haben wir bisher keinen Abholtermin gefunden. Sobald einer bekannt ist, steht er hier.",
       "Selbst abgeben: Grünschnittannahme am Bauhof/Festplatz, Schwimmbadstraße 33. Montag bis Donnerstag 9 bis 15 Uhr, Freitag 9 bis 11:30 Uhr. Nur für Ortsansässige, höchstens 1 m³ pro Tag und Anlieferung, kein gewerblicher Grünschnitt.",
       "Die Zentralkompostierungsanlage in Brombachtal ist bis einschließlich Sonntag, 3. Januar, geschlossen."
     ],
-    "source": "Stadt Bad König – Veranstaltungskalender",
+    "source": "Stadt Bad König – Veranstaltungskalender; Aushänge der Feuerwehr Kinzigtal",
     "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/",
     "weitere": [
       {
@@ -120,7 +140,7 @@
       "So., 03.01., 17 Uhr · „Gemeinsam ins Neue Jahr“ in der Hans-Neidig-Halle in Nieder-Kinzig (evangelische Kirche).",
       "Mo., 04.01. · Die Stadtverwaltung Bad König ist wieder zu den regulären Öffnungszeiten erreichbar. Auch die Zentralkompostierungsanlage in Brombachtal öffnet nach der Feiertagspause wieder.",
       "Mi., 06.01., 15 bis 16:30 Uhr · Slime-Workshop im verrückten Kinderlabor in Höchst. Die Kinder mischen bunten, fluoreszierenden Schleim mit Glitzer. Teilnahme 15 €. Infos und Anmeldung für beide Workshops unter 0172 6890043.",
-      "Sa., 09.01. · Weihnachtsbaum-Abholung: 9 bis 13 Uhr in Zell (Mini- und Jugendfeuerwehr Zell), 11 bis 15 Uhr in Fürstengrund (Jugendfeuerwehr Fürstengrund).",
+      "Sa., 09.01. · Weihnachtsbaum-Abholung: 9 bis 13 Uhr in Zell, ab 11 Uhr in Gumpersberg, Ober-Kinzig, Nieder-Kinzig und Etzen-Gesäß (Feuerwehr Kinzigtal), 11 bis 15 Uhr in Fürstengrund. Ab 16 Uhr Verfeuern der Weihnachtsbäume am Feuerwehrhaus Kinzigtal.",
       "So., 10.01. · 9:30 Uhr Gottesdienst und Kinderkirche der evangelischen Kirchengemeinde Bad König. Ab 11 Uhr Neujahrsempfang des OGV Bad König in der Kulturgarage, An den Seen 33. Ab 12:54 Uhr spielt die SG Bad König/Zell beim Hallenturnier in Beerfelden (Zeiten vorläufig).",
       "Mi., 13.01. · Erster Schultag nach den hessischen Weihnachtsferien. Um 11:30 Uhr Monatstreff 65plus mit Mittagessen im „Zum Grünen Baum“ in Gumpersberg.",
       "Do., 14.01. · 18 Uhr Start Power Aqua-Fitness in der Odenwald-Therme, zehn Termine für 150 €, Anmeldung an der Thermenkasse. 19:30 Uhr außerordentliche Mitgliederversammlung der TSG Bad König im Sportzentrum."
@@ -162,7 +182,7 @@
     ],
     "title": "Zum Jahresstart: Odenwaldbahn, Therme, Rathaus und Straßen",
     "paragraphs": [
-      "Odenwaldbahn: Für den 4. bis 9. Januar melden RMV und VIAS derzeit keine Sperrung zwischen Bad König und Michelstadt (Stand 01.01.). Die im Herbst angekündigte Sperrpause war für die Zeit nach der Betonage der Zeller Brücke vorgesehen. Diese Betonage hat Hessen Mobil auf Januar verschoben, der genaue Termin ist offen. Bitte prüft eure Verbindung vor der Fahrt.",
+      "Odenwaldbahn: Vom 4. bis 9. Januar fahren laut Echo Online (Bericht vom 01.01., unter Berufung auf die Vias) zwischen Bad König und Michelstadt keine Züge, es fahren Ersatzbusse. Unser früherer Hinweis, es sei keine Sperrung gemeldet, ist damit überholt. Bitte prüft eure Verbindung vor der Fahrt.",
       "Odenwald-Therme: An Neujahr von 13 bis 22 Uhr geöffnet, ab 2. Januar wieder täglich von 9 bis 22 Uhr. Bade- und Saunaende ist um 21:45 Uhr.",
       "Rathaus: Ab Montag, 4. Januar, gelten wieder die regulären Öffnungszeiten.",
       "Straßen: Die Leipziger Straße ist wegen eines Krans bis 21. Mai 2027 für die Durchfahrt gesperrt, die Zufahrt bis zur Baustelle bleibt frei. Die B45 bleibt an der Zeller Brücke gesperrt, die Freigabe ist für Juni 2027 geplant.",
