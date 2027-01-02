@@ -1,61 +1,8 @@
 {
- "stand": "2026-12-31",
+ "stand": "2027-01-02",
  "quelle": "Bad Königer Stadtnachrichten (Kirchliche Nachrichten), LINUS WITTICH",
  "url": "https://epaper.wittich.de/frontend/mvc/catalog/by-name/2173/newest",
  "termine": [
-  {
-   "datum": "2026-12-31",
-   "uhrzeit": "18:00",
-   "titel": "Hl. Messe",
-   "ort": "Bad König",
-   "gemeinde": "kath",
-   "art": "gottesdienst",
-   "info": "",
-   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
-   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
-  },
-  {
-   "datum": "2026-12-31",
-   "uhrzeit": "18:00",
-   "titel": "Jahresschlussgottesdienst",
-   "ort": "Evangelische Kirche, Bad König",
-   "gemeinde": "ev",
-   "art": "gottesdienst",
-   "info": "mit Kirchenchor und Posaunenchor",
-   "ausgabe": "2173_51_2026"
-  },
-  {
-   "datum": "2026-12-31",
-   "uhrzeit": "18:00",
-   "titel": "Jahresschlussgottesdienst",
-   "ort": "Kirche, Zell",
-   "gemeinde": "ev",
-   "art": "gottesdienst",
-   "info": "",
-   "ausgabe": "2173_51_2026"
-  },
-  {
-   "datum": "2027-01-01",
-   "uhrzeit": "17:00",
-   "titel": "Gottesdienstlicher Sektempfang zum neuen Jahr",
-   "ort": "Evangelisches Gemeindehaus Bad König",
-   "gemeinde": "ev",
-   "art": "gottesdienst",
-   "info": "",
-   "link": "https://meinort.de/bad-koenig/neues/evangelische-kirchengemeinde-bad-koenig-veranstaltungsuebersicht-2173-2026-51-0-56190636",
-   "quelle": "Evangelische Kirchengemeinde Bad König · Stadtnachrichten"
-  },
-  {
-   "datum": "2027-01-01",
-   "uhrzeit": "18:00",
-   "titel": "Hl. Messe",
-   "ort": "Bad König",
-   "gemeinde": "kath",
-   "art": "gottesdienst",
-   "info": "",
-   "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
-   "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
-  },
   {
    "datum": "2027-01-02",
    "uhrzeit": "10:00",
@@ -66,6 +13,16 @@
    "info": "",
    "link": "https://bistummainz.de/region-suedhessen/pfarrei/odenwaldkreis/aktuell/gottesdienste/vi-bkoe.html",
    "quelle": "Pfarrei Guter Hirte im Odenwaldkreis"
+  },
+  {
+   "datum": "2027-01-02",
+   "uhrzeit": "10:00",
+   "titel": "Hl. Messe",
+   "ort": "Kirche, Bad König",
+   "gemeinde": "kath",
+   "art": "gottesdienst",
+   "info": "Holy Mass, Father Rev. Cruz",
+   "ausgabe": "2173_51_2026"
   },
   {
    "datum": "2027-01-03",
@@ -81,11 +38,11 @@
   {
    "datum": "2027-01-03",
    "uhrzeit": "17:00",
-   "titel": "Gemeinsam ins Neue Jahr",
+   "titel": "Gottesdienst zum Jahreswechsel",
    "ort": "Hans-Neidig-Halle, Nieder-Kinzig",
    "gemeinde": "ev",
    "art": "gottesdienst",
-   "info": "Ute Karl",
+   "info": "Gemeinsam ins Neue Jahr, Ute Karl",
    "ausgabe": "2173_51_2026"
   },
   {
@@ -152,6 +109,16 @@
    "info": "",
    "link": "https://meinort.de/bad-koenig/neues/evangelische-kirchengemeinde-bad-koenig-veranstaltungsuebersicht-2173-2026-51-0-56190636",
    "quelle": "Evangelische Kirchengemeinde Bad König · Stadtnachrichten"
+  },
+  {
+   "datum": "2027-01-10",
+   "uhrzeit": "09:30",
+   "titel": "Gottesdienst",
+   "ort": "Ev. Kirche, Bad König",
+   "gemeinde": "ev",
+   "art": "gottesdienst",
+   "info": "mit Kinderkirche",
+   "ausgabe": "2173_51_2026"
   },
   {
    "datum": "2027-01-10",
