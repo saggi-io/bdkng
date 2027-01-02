@@ -211,21 +211,6 @@
     "url": "https://www.badkoenig.de/kultur-freizeit/veranstaltungen/veranstaltungskalender/"
   },
   {
-    "id": "2026-12-31-wetter",
-    "checked": "2026-12-31",
-    "zeit": "19:00",
-    "valid_until": "2027-01-03",
-    "categories": [
-      "wetter"
-    ],
-    "title": "WETTER · Die nächsten 3 Tage",
-    "paragraphs": [
-      "Freitag, 01.01.: Regen, 2 bis 6 °C, Regenrisiko 100 % (ca. 17 l/m²), Böen bis 73 km/h  Samstag, 02.01.: Schauer, 1 bis 4 °C, Regenrisiko 100 % (ca. 3 l/m²), Böen bis 63 km/h  Sonntag, 03.01.: leichter Regen, 0 bis 3 °C, Regenrisiko 70 % (ca. 1 l/m²). Frost möglich"
-    ],
-    "source": "Wetter Bad König – wetter-badkoenig.de",
-    "url": "https://bdkng.de"
-  },
-  {
     "id": "hand-2026-12-29-296873358",
     "checked": "2026-12-29",
     "valid_until": "2027-01-08",
@@ -444,36 +429,6 @@
     ]
   },
   {
-    "id": "q-2026-12-22-867297729",
-    "checked": "2026-12-22",
-    "zeit": "14:00",
-    "valid_until": "2027-01-01",
-    "categories": [
-      "aktuell"
-    ],
-    "title": "Abschließende Worte zum Jahresende 2026",
-    "paragraphs": [
-      "Vom Ausländerbeirat der Stadt Bad König Liebe Mitbürgerinnen und Mitbürger, sehr geehrte Damen und Herren, ein ereignisreiches Jahr 2026 neigt sich dem Ende zu. Dies möchten wir zum Anlass nehmen, um auf das vergangene Jahr zurückzublicken und uns bei allen Menschen herzlich zu bedanken, die sich für ein friedliches, respektvolles und gemeinschaftliches Miteinander in unserer Stadt eingesetzt haben."
-    ],
-    "source": "Stadt Bad König",
-    "url": "https://www.badkoenig.de/aktuelle-nachrichten/abschliessende-worte-zum-jahresende/"
-  },
-  {
-    "id": "hand-2026-12-22-881191038",
-    "checked": "2026-12-22",
-    "valid_until": "2027-01-01",
-    "categories": [
-      "genuss"
-    ],
-    "title": "La Calabrisella: Öffnungszeiten in der Weihnachtswoche",
-    "paragraphs": [
-      "Das Feinkostgeschäft und die Geschenkeboutique La Calabrisella hat seine Zeiten für die Weihnachtswoche bekannt gegeben. Dienstag und Mittwoch gilt jeweils 9 bis 12 Uhr und 13 bis 18 Uhr. Am Heiligabend ist von 9 bis 12 Uhr geöffnet."
-    ],
-    "source": "La Calabrisella Feinkost-Paradiso",
-    "url": "https://bdkng.de",
-    "zeit": "13:00"
-  },
-  {
     "id": "hand-2026-12-22-965273209",
     "checked": "2026-12-22",
     "valid_until": "2027-01-15",
@@ -487,21 +442,6 @@
     "source": "Fafnirkeller (Facebook)",
     "url": "https://bdkng.de",
     "zeit": "11:39"
-  },
-  {
-    "id": "hk-2026-12-22-308343336",
-    "checked": "2026-12-22",
-    "valid_until": "2027-01-01",
-    "categories": [
-      "genuss"
-    ],
-    "title": "Pizzeria Odenwald: Weihnachtspause bis 31. Dezember",
-    "paragraphs": [
-      "Die Pizzeria Odenwald in Bad König legt über die Weihnachtsfeiertage eine Pause ein. Vom 23. bis zum 31. Dezember bleibt das Lokal geschlossen. Das Team wünscht seinen Gästen frohe Weihnachten."
-    ],
-    "source": "Pizzeria Odenwald (Facebook)",
-    "url": "https://bdkng.de",
-    "zeit": "05:13"
   },
   {
     "id": "strassner-weihnachten-2026",
